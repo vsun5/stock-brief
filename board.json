@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-22 01:35",
+  "sections": [
+    {
+      "id": "news",
+      "icon": "📌",
+      "title": "今日要聞",
+      "items": [
+        {"text": "12/21 台股大漲 1,083 點收 39,520.69，站回月線，短線轉強；外資現貨買超 505.6 億，但期貨淨空單增至 107,488 口。", "link": null},
+        {"text": "12/22 看 39,500 守不守得住、能否過 39,621 往 40,000 靠；月線約 39,105 是第一道防線。盤前分析 08:30 推送。", "link": null},
+        {"text": "本週：12/23 美國 PCE+GDP，12/25 台美股都休市。", "link": null}
+      ]
+    },
+    {
+      "id": "reminders",
+      "icon": "⏰",
+      "title": "提醒",
+      "items": [
+        {"text": "LiveContainer 每 7 天要 Refresh All（約 12/28 前），SideStore 登入還差最後一步，明天完成。", "link": null},
+        {"text": "12/22 是長週末前賣股、週四拿到交割款的最後一天。", "link": null},
+        {"text": "血壓 App 已備好，解壓按 Ctrl+Option+I 就能裝進 LiveContainer。", "link": null}
+      ]
+    },
+    {
+      "id": "fresh",
+      "icon": "✨",
+      "title": "新鮮事",
+      "items": [
+        {"text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。", "link": "https://github.com/MrKai77/Loop"},
+        {"text": "12/20：Spinn Radio — 3D 地球上 5 萬個電台，轉一下隨機降落一座城市聽當地廣播。", "link": "https://spinnradio.com/guide"}
+      ]
+    },
+    {
+      "id": "flights",
+      "icon": "✈️",
+      "title": "特價機票",
+      "items": [
+        {"text": "今日最殺明天起每天更新；即時排行看桌面 FlightRadar 面板。", "link": null}
+      ]
+    },
+    {
+      "id": "hongguo",
+      "icon": "🍎",
+      "title": "紅果短劇",
+      "items": [
+        {"text": "十八歲太奶奶駕到，重整家族榮耀5（穿越家族復仇）", "link": null},
+        {"text": "聚寶仙盆之雜靈根才是真BOSS（男頻仙俠逆襲）", "link": null},
+        {"text": "港魔（中式恐怖玄學，評分 9.0）", "link": null},
+        {"text": "完整 26 部在桌面 HongguoPanel，每週更新新推薦。", "link": null}
+      ]
+    }
+  ]
+}
