@@ -1,0 +1,18 @@
+{
+  "books": [
+    {
+      "id": "nexus",
+      "title": "連結",
+      "author": "哈拉瑞",
+      "status": "reading",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "《連結》哈拉瑞 第1章「資訊是什麼？」（詳版）",
+          "file": "books/nexus/chapter-01.json",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
