@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 08:26",
+  "updatedAt": "2026-12-22 09:22",
   "sections": [
     {
       "id": "news",
@@ -44,6 +44,10 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
+        {
+          "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
+          "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
+        },
         {
           "text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。",
           "link": "https://github.com/MrKai77/Loop"
