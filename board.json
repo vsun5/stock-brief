@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 13:37",
+  "updatedAt": "2026-12-22 14:28",
   "sections": [
     {
       "id": "news",
@@ -26,7 +26,11 @@
       "title": "提醒",
       "items": [
         {
-          "text": "LiveContainer 約 12/28 前要 Refresh：可用 iloader 從 Mac 重裝一次（同 App 蓋上去、資料保留），不必等 SideStore 登入。建議提前一兩天先試。",
+          "text": "12/23 試 SideStore 登入（WireGuard 開著）→ Refresh All → LiveContainer 設定「從 SideStore 載入證書」→ 免 JIT 診斷變綠，客體 App 就能跑。",
+          "link": null
+        },
+        {
+          "text": "LiveContainer 約 12/28 前要 Refresh：iloader 從 Mac 蓋裝一次即可（資料保留）。",
           "link": null
         },
         {
