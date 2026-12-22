@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 09:22",
+  "updatedAt": "2026-12-22 09:25",
   "sections": [
     {
       "id": "news",
@@ -177,32 +177,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "12/21 TIME 精選（每天更新，點標題看原文）",
-          "link": null
+          "text": "川普將首度會晤以色列新總理：從伊朗到加薩，中東和平承諾面對新談判對手",
+          "link": "https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/"
         },
         {
-          "text": "【AI】AI 未來的核心悖論：2026 年 AI 產業狂飆、技術大勝，卻同時引發越來越大的反彈。另一篇直言「AI 奇蹟是神話」——多數人對 AI 不是驚嘆，而是焦慮甚至敵意。",
+          "text": "AI 未來的核心悖論：2026 年技術大躍進，同時引發越來越強的反彈",
           "link": "https://time.com/article/2026/12/21/ai-industry-backlash-future/"
         },
         {
-          "text": "【健康】2026 是癌症治療的里程碑年：難治癌症、GLP-1 減肥藥等領域都有突破。",
+          "text": "衣索比亞總理阿比的危險賭局：憲法與提格雷戰爭陰影下的豪賭",
+          "link": "https://time.com/article/2026/12/21/abiy-ahmed-ethiopia-constitution-tigray-war-gamble/"
+        },
+        {
+          "text": "美國人想要怎樣的下一任總統？民調看 2028 大選選民真正看重什麼",
+          "link": "https://time.com/article/2026/12/21/2028-presidential-race-americans-looking-for-candidate-polls/"
+        },
+        {
+          "text": "癌症治療的里程碑之年：2026 年醫療進展回顧，值得一看",
           "link": "https://time.com/article/2026/12/21/a-milestone-year-for-cancer-and-more/"
         },
         {
-          "text": "【天文】平安夜有罕見的超級月亮，天空送的聖誕禮物。",
-          "link": "https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/"
-        },
-        {
-          "text": "【社會】一位中學老師寫為什麼給女兒用摺疊手機：和太太早就決定，女兒大一點之前不給智慧型手機。",
-          "link": "https://time.com/article/2026/12/21/i-teach-middle-school-here-s-why-my-daughter-has-a-flip-phone/"
-        },
-        {
-          "text": "【隱私】你的雇主可能知道你昂貴的健康問題——自辦健康保險的公司，拿到的員工健康資訊可能太多。",
-          "link": "https://time.com/article/2026/12/21/your-employer-might-know-too-much-about-your-health/"
-        },
-        {
-          "text": "【國際】衣索比亞總理阿比的危險賭局：修憲可能讓各族群認為他只想鞏固權力、不是推動民主。",
-          "link": "https://time.com/article/2026/12/21/abiy-ahmed-ethiopia-constitution-tigray-war-gamble/"
+          "text": "為什麼 Dario Amodei 是 TIME 2026 年度風雲人物：總編輯親自說明選擇理由",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
         }
       ]
     }
