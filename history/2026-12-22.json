@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 10:00",
+  "updatedAt": "2026-12-22 13:37",
   "sections": [
     {
       "id": "news",
@@ -26,11 +26,7 @@
       "title": "提醒",
       "items": [
         {
-          "text": "LiveContainer 每 7 天要 Refresh All（約 12/28 前），SideStore 登入還差最後一步，明天完成。",
-          "link": null
-        },
-        {
-          "text": "12/22 是長週末前賣股、週四拿到交割款的最後一天。",
+          "text": "LiveContainer 約 12/28 前要 Refresh：可用 iloader 從 Mac 重裝一次（同 App 蓋上去、資料保留），不必等 SideStore 登入。建議提前一兩天先試。",
           "link": null
         },
         {
