@@ -17,6 +17,12 @@
           "title": "《連結》第2章〈故事──無限的連結〉",
           "file": "books/nexus/chapter-02.json",
           "date": "2026-12-22"
+        },
+        {
+          "n": 3,
+          "title": "《連結》哈拉瑞 第3章〈文件——紙老虎也會咬人〉",
+          "file": "books/nexus/chapter-03.json",
+          "date": "2026-12-23"
         }
       ]
     }
