@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 09:22",
+  "updatedAt": "2026-12-23 09:23",
   "sections": [
     {
       "id": "news",
@@ -37,10 +37,6 @@
       "title": "新鮮事",
       "items": [
         {
-          "link": "https://ulpaso.app",
-          "text": "12/23：ulpaso — 12/18 新上線的 AI 音樂工作室，生成歌曲後還能逐軌改（鼓太吵壓兩小節、加鋼琴／八聲部合唱），免費每天 15 點＋註冊送 100 點、免綁卡"
-        },
-        {
           "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
           "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
         },
@@ -60,12 +56,12 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$3,989",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261222/"
+          "text": "台北 → 馬尼拉 來回 NT$3,871",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261223/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$3,989",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261222/"
+          "text": "高雄 → 東京 來回 NT$3,871",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261223/"
         },
         {
           "text": "台北桃園 → 濟州 來回 NT$4,333",
