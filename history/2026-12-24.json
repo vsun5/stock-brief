@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 13:06",
+  "updatedAt": "2026-12-24 15:17",
   "sections": [
     {
       "id": "news",
@@ -221,6 +221,29 @@
         },
         {
           "text": "玩法：每天早上球球給判斷與區間，收盤對答案記一筆。看的不是單日運氣，是推理系統的性格——哪種盤最容易錯。Sun 的倉位是 ETF 定期定額，分析純屬闖關娛樂。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "icon": "📌",
+      "title": "story",
+      "items": [
+        {
+          "text": "📖 每日小故事 Daily Story — The Lighthouse Keeper's Last Night 燈塔守夜人的最後一夜",
+          "link": null
+        },
+        {
+          "text": "For forty years, old Thomas climbed the lighthouse stairs every evening at six. He lit the lamp, polished the glass, and wrote the weather in a leather notebook. Ships he would never see passed safely because of a light he tended alone. When the company told him the lighthouse would become automatic, Thomas did not argue. On his last night, he climbed slower than usual, touching each cold step. At midnight, a small fishing boat blinked its light three times — the old signal for thank you. Thomas blinked back. Then he wrote in his notebook: \"The light will stay. That is enough.\" He walked down into the dark, and for the first time in forty years, someone else's light guided him home.",
+          "link": null
+        },
+        {
+          "text": "四十年來，老湯瑪斯每天傍晚六點爬上燈塔。他點亮燈、擦亮玻璃，把天氣寫進皮面筆記本。那些他永遠不會見到的船，因為他獨自守護的一盞燈而平安通過。當公司告訴他燈塔將改為自動化，湯瑪斯沒有爭辯。最後一夜，他爬得比平常慢，摸著每一級冰冷的台階。午夜時，一艘小漁船閃了三下燈——那是古老的「謝謝」信號。湯瑪斯回閃了燈。然後他在筆記本寫下：「燈會留下來。這就夠了。」他走下塔進入黑暗，四十年來第一次，是別人的燈照他回家。",
+          "link": null
+        },
+        {
+          "text": "💡 生詞：lighthouse 燈塔／automatic 自動化的／signal 信號／guide 引導。想一想：你守護過什麼「燈」，即使沒人看見？",
           "link": null
         }
       ]
