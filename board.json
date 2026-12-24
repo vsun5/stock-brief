@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 08:43",
+  "updatedAt": "2026-12-24 09:23",
   "sections": [
     {
       "id": "news",
@@ -36,6 +36,10 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
+        {
+          "link": "https://yearoftravel.com",
+          "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
+        },
         {
           "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
           "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
