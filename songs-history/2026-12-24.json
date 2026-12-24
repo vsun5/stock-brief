@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24 19:30",
+  "songs": [
+    {
+      "title": "愛情毒藥",
+      "artist": "岑野 Senya（心嶼音樂站）",
+      "link": "https://youtu.be/EJt-r9MKLGA",
+      "note": "收藏第一首，你昨晚搶先報的新歌，今晚公開",
+      "tag": "收藏"
+    },
+    {
+      "title": "如果風還記得",
+      "artist": "一個人的演唱會（無名歌手）",
+      "link": "https://www.youtube.com/watch?v=9cwCMxfCSH0",
+      "note": "現場版搖滾，你的AI界張惠妹，爆發力方向",
+      "tag": "收藏"
+    },
+    {
+      "title": "擦肩",
+      "artist": "夏然 Sara Xiaran",
+      "link": "https://www.youtube.com/watch?v=ynww7fosgT0",
+      "note": "愛情五部曲第一章，收藏歌手補齊起點",
+      "tag": "收藏"
+    },
+    {
+      "title": "蘭陵入陣",
+      "artist": "唯夏 VXYA",
+      "link": "https://youtu.be/JOlA4YL8E6Q",
+      "note": "古風戰歌，唯夏昨日兩首全中後追新作",
+      "tag": "收藏"
+    },
+    {
+      "title": "宿命",
+      "artist": "唯夏 VXYA",
+      "link": "https://youtu.be/6NpEDJV9I6Q",
+      "note": "三國古風，諸葛亮與周瑜的故事歌",
+      "tag": "收藏"
+    },
+    {
+      "title": "戇戇等一個無可能",
+      "artist": "聲未完",
+      "link": "https://www.youtube.com/watch?v=4Y7U9DejHlg",
+      "note": "台語傷感搖滾，成熟女聲失戀悲歌，小魚記得備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "真心換絕情",
+      "artist": "把日子唱成歌",
+      "link": "https://www.youtube.com/watch?v=0nD-My2B1og",
+      "note": "失戀悲歌，昨日命中頻道的新作，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "偏偏對你動了心（煙嗓版）",
+      "artist": "沈若霜（音若流光）",
+      "link": "https://www.youtube.com/watch?v=maswWJiQLRA",
+      "note": "煙嗓女聲懷舊傷情，略沙質感對味，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "失去的愛",
+      "artist": "艾蕾",
+      "link": "https://www.youtube.com/watch?v=kzEVoi_LKCA",
+      "note": "撕心裂肺式失戀悲歌，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "蠻橫玫瑰",
+      "artist": "拖鞋 SOLO",
+      "link": "https://www.youtube.com/watch?v=Ecgt0k_RYsI",
+      "note": "沙啞煙嗓EMO女聲，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "悲傷的人影",
+      "artist": "芬芬（Genichi Music）",
+      "link": "https://www.youtube.com/watch?v=Ud2HWxkQRBw",
+      "note": "台語情歌AI重詮，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "斬月刀",
+      "artist": "Σ-AI玩音樂 Weber",
+      "link": "https://www.youtube.com/watch?v=sbXcBWkJ0hw",
+      "note": "古風意象斬斷舊緣，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "落雨的時陣",
+      "artist": "林語薇（心內有歌）",
+      "link": "https://www.youtube.com/watch?v=QH3H_DzjT5M",
+      "note": "台語悲情×抒情搖滾，高亢爆發聲線，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "明明知影你無情",
+      "artist": "江雅雯",
+      "link": "https://www.youtube.com/watch?v=cxvcTxbmsnM",
+      "note": "台語傷感情歌，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "不是不在意",
+      "artist": "末班車音樂室",
+      "link": "https://www.youtube.com/watch?v=pnNc2OGgwu4",
+      "note": "失戀深夜悲歌，小魚備份",
+      "tag": "小魚"
+    },
+    {
+      "title": "貂蟬之歌（呂布與貂蟬版）",
+      "artist": "DreamWave AI Music",
+      "link": "https://www.youtube.com/watch?v=WgOaiRiMXzo",
+      "note": "古風三國故事歌，探索",
+      "tag": "探索"
+    },
+    {
+      "title": "飛天引",
+      "artist": "聽見畫面 See the Song",
+      "link": "https://www.youtube.com/watch?v=ieIge1AF0t0",
+      "note": "敦煌飛天國風，琵琶古箏笛子，探索",
+      "tag": "探索"
+    },
+    {
+      "title": "青史無名",
+      "artist": "阿璃姑娘 Ahli Girl",
+      "link": "https://www.youtube.com/watch?v=05-BVgu-7E4",
+      "note": "燃系輕搖滾AI歌手，中式搖滾邊緣，探索",
+      "tag": "探索"
+    },
+    {
+      "title": "上李邕",
+      "artist": "國風搖滾女團（張心柔主唱）",
+      "link": "https://www.youtube.com/watch?v=DrMxxQwnTpg",
+      "note": "李白詩國樂×搖滾女聲，探索",
+      "tag": "探索"
+    },
+    {
+      "title": "愛將",
+      "artist": "KRISTY（AI虛擬樂隊）",
+      "link": "https://www.youtube.com/watch?v=CDMe2iYKEGs",
+      "note": "梅艷芳經典搖滾cover，探索",
+      "tag": "探索"
+    }
+  ]
+}
