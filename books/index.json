@@ -23,6 +23,12 @@
           "title": "《連結》哈拉瑞 第3章〈文件——紙老虎也會咬人〉",
           "file": "books/nexus/chapter-03.json",
           "date": "2026-12-23"
+        },
+        {
+          "n": 4,
+          "title": "《連結》哈拉瑞 第4章〈錯誤──絕對正確是一種幻想〉",
+          "file": "books/nexus/chapter-04.json",
+          "date": "2026-12-24"
         }
       ]
     }
