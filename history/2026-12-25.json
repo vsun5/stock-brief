@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 08:44",
+  "updatedAt": "2026-12-25 09:25",
   "sections": [
     {
       "id": "news",
@@ -36,6 +36,10 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
+        {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        },
         {
           "link": "https://yearoftravel.com",
           "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
