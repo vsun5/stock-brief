@@ -29,6 +29,12 @@
           "title": "《連結》哈拉瑞 第4章〈錯誤──絕對正確是一種幻想〉",
           "file": "books/nexus/chapter-04.json",
           "date": "2026-12-24"
+        },
+        {
+          "n": 5,
+          "title": "《連結》哈拉瑞 第5章〈決擇──民主與極權制度簡史〉",
+          "file": "books/nexus/chapter-05.json",
+          "date": "2026-12-25"
         }
       ]
     }
