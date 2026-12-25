@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        },
+        {
           "link": "https://yearoftravel.com",
           "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
         },
@@ -181,33 +185,48 @@
       ]
     },
     {
+      "id": "physics",
+      "icon": "🧠",
+      "title": "每日物理題",
+      "items": [
+        {
+          "text": "🧠 今日物理題（電）：你的行動電源標示 10,000 mAh、電芯電壓 3.7 V。手機電池 4,000 mAh、電壓 3.85 V。假設充電轉換效率 85%，這顆行動電源大約能把手機充滿幾次？",
+          "link": null
+        },
+        {
+          "text": "提示：mAh 不是能量，要先換成 Wh（瓦時）＝ Ah × V，再乘效率，最後除以手機電池的 Wh。算完把算法丟聊天室，球球幫你驗算。",
+          "link": null
+        }
+      ]
+    },
+    {
       "id": "time",
       "icon": "🗞️",
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "聖誕夜罕見超級月亮：天空送的節日禮物，怎麼看、為什麼這次特別",
-          "link": "https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/"
+          "link": "https://time.com/article/2026/12/23/clint-eastwood-obituary/",
+          "text": "克林・伊斯威特 96 歲辭世：TIME 說他不只是硬漢象徵，而是改變了美國人看英雄的方式"
         },
         {
-          "text": "我們承受不起一場 AI 資安危機：一位海軍上將與一位 CEO 談現在該做什麼",
-          "link": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/"
+          "link": "https://time.com/article/2026/12/23/philippines-politics-marcos-family-sara-duterte-impeachment-conviction-presidential-election/",
+          "text": "莎拉・杜特蒂遭彈劾定罪：菲律賓政局下一步，馬可仕家族與總統大選的棋盤怎麼變"
         },
         {
-          "text": "聯合國史上第一位女性領袖上任——但只是暫時的，背後是各國談不攏的僵局",
-          "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
+          "link": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+          "text": "聖誕停火前夕俄羅斯再對烏克蘭發動致命空襲：停火到底能不能真的停下來"
         },
         {
-          "text": "2026 年 AI 的意外主角們：資安、數學、資料中心，今年真正站在舞台中央的是誰",
-          "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
+          "link": "https://time.com/article/2026/12/23/clint-eastwood-death-hollywood-politics-tributes/",
+          "text": "「失去英雄很難」：好萊塢與各界向克林・伊斯威特致意，一個時代的告別"
         },
         {
-          "text": "你送的禮物說了什麼關於你：聖誕拆禮物前，先看心理學怎麼解讀送禮",
-          "link": "https://time.com/article/2026/12/24/what-your-gifts-say-about-you/"
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+          "text": "為什麼 Dario Amodei 是 TIME 2026 年度人物：總編輯親自說明選他的理由"
         },
         {
-          "text": "俄烏第一個聖誕停火生效：前幾天還在致命空襲，這次停火能停多久",
-          "link": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/"
+          "link": "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/",
+          "text": "Nathan Fielder 是 TIME 2026 年度娛樂人物：那種讓人笑完又不安的喜劇怎麼征服今年"
         }
       ]
     },
@@ -236,87 +255,23 @@
     },
     {
       "id": "story",
-      "icon": "🌙",
-      "title": "每日小故事",
+      "icon": "📌",
+      "title": "story",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Song in the Secondhand Piano 二手鋼琴裡的歌",
+          "text": "📖 每日小故事 Daily Story — The Lighthouse Keeper's Last Night 燈塔守夜人的最後一夜",
           "link": null
         },
         {
-          "text": "When Mr. Chen retired, he did not buy a new car or travel around the world. He bought a secondhand piano from a small shop near the train station. The piano was old, and one key made a soft clicking sound, but its voice was warm. Every morning, after he made tea, he sat down and played for twenty minutes. He was not a great player. Sometimes he stopped in the middle of a song, laughed at himself, and started again.",
+          "text": "For forty years, old Thomas climbed the lighthouse stairs every evening at six. He lit the lamp, polished the glass, and wrote the weather in a leather notebook. Ships he would never see passed safely because of a light he tended alone. When the company told him the lighthouse would become automatic, Thomas did not argue. On his last night, he climbed slower than usual, touching each cold step. At midnight, a small fishing boat blinked its light three times — the old signal for thank you. Thomas blinked back. Then he wrote in his notebook: \"The light will stay. That is enough.\" He walked down into the dark, and for the first time in forty years, someone else's light guided him home.",
           "link": null
         },
         {
-          "text": "His wife, Mei, listened from the kitchen. She never said, \"Play better.\" She only said, \"Play that one again.\" So he did. The same song, again and again, until the notes stopped feeling like homework and started feeling like a place they lived in together. On rainy days, the piano sounded deeper. On sunny days, it sounded bright, almost young.",
+          "text": "四十年來，老湯瑪斯每天傍晚六點爬上燈塔。他點亮燈、擦亮玻璃，把天氣寫進皮面筆記本。那些他永遠不會見到的船，因為他獨自守護的一盞燈而平安通過。當公司告訴他燈塔將改為自動化，湯瑪斯沒有爭辯。最後一夜，他爬得比平常慢，摸著每一級冰冷的台階。午夜時，一艘小漁船閃了三下燈——那是古老的「謝謝」信號。湯瑪斯回閃了燈。然後他在筆記本寫下：「燈會留下來。這就夠了。」他走下塔進入黑暗，四十年來第一次，是別人的燈照他回家。",
           "link": null
         },
         {
-          "text": "One winter afternoon, a young neighbor knocked on their door. She was holding a baby and looked very tired. \"I am sorry,\" she said. \"My baby only sleeps when she hears your piano. Could you play a little longer today?\" Mr. Chen was surprised. He had thought his music stayed inside his small apartment. He nodded, sat down, and played the song Mei loved most, slowly, three times.",
-          "link": null
-        },
-        {
-          "text": "After that, other neighbors began to leave small notes in his mailbox. An old man wrote, \"Your music reminds me of my sister.\" A student wrote, \"I study better when you play at seven.\" A delivery driver, whom Mr. Chen had never met, wrote only, \"Thank you. The stairs feel shorter.\" None of them asked for a concert. They just wanted the ordinary sound of someone enjoying his morning.",
-          "link": null
-        },
-        {
-          "text": "Mr. Chen began to keep a notebook on top of the piano. In it he wrote the date, the song, and one line about the day. \"December 3. Rain. Mei made soup.\" \"December 10. The clicking key is getting worse. I like it more.\" \"December 18. The baby slept through the whole song.\" The notebook was not a record of success. It was proof that small days, repeated with love, become a life.",
-          "link": null
-        },
-        {
-          "text": "Years later, when his fingers became slower, he played fewer notes. But the music did not become smaller. One note, played at the right time, can hold a whole room. Mei still listened from the kitchen. The neighbors still listened through the walls. And Mr. Chen understood something he had not known when he was young and busy: you do not need a big stage to be heard. You only need to keep playing your song, in your own time, until it becomes part of other people's days too.",
-          "link": null
-        },
-        {
-          "text": "That spring, the piano shop owner came to tune the piano. He opened the top, looked inside, and smiled. \"This piano had three owners before you,\" he said. \"A teacher, a girl who practiced for exams, and a man who played only at Christmas.\" Mr. Chen touched the clicking key gently. So the piano had already lived three lives. Now it was living a fourth, with him. He liked that. Things do not have to be new to be yours. Sometimes they are better because other hands have loved them first.",
-          "link": null
-        },
-        {
-          "text": "Mei asked him once, \"Do you wish you had started earlier?\" He thought about his young years, the office, the meetings, the long train rides home. \"No,\" he said. \"If I had started earlier, I would have tried to be good. Now I only try to be here.\" Mei laughed and poured more tea. Outside, the street was busy and loud, but inside their small room, the old piano played its warm, imperfect song, and that was enough for the whole morning.",
-          "link": null
-        },
-        {
-          "text": "【中文翻譯】",
-          "link": null
-        },
-        {
-          "text": "陳先生退休時，沒有買新車，也沒有環遊世界。他在車站附近的小店買了一台二手鋼琴。鋼琴很舊，有一個琴鍵會發出輕輕的喀喀聲，但它的聲音很溫暖。每天早上泡好茶後，他就坐下來彈二十分鐘。他彈得不算好，有時彈到一半停下來，笑一笑自己，再從頭來。",
-          "link": null
-        },
-        {
-          "text": "太太梅在廚房裡聽。她從不說「彈好一點」，只說「那首再彈一次」。於是他就再彈。同一首歌，一遍又一遍，直到那些音符不再像功課，而像一個他們一起住著的地方。雨天，鋼琴聽起來更深；晴天，它聽起來明亮，幾乎年輕。",
-          "link": null
-        },
-        {
-          "text": "一個冬天的下午，年輕的鄰居來敲門。她抱著嬰兒，看起來很累。「不好意思，」她說，「我的寶寶只有聽到你的鋼琴才睡得著。今天可以彈久一點嗎？」陳先生很驚訝，他一直以為自己的音樂只留在小小的公寓裡。他點點頭，坐下來，慢慢地把梅最愛的那首彈了三遍。",
-          "link": null
-        },
-        {
-          "text": "從那之後，其他鄰居開始在他的信箱留小紙條。一位老人寫：「你的音樂讓我想起我妹妹。」一個學生寫：「你七點彈琴時，我讀書比較專心。」一位他從沒見過的外送員只寫：「謝謝，樓梯感覺變短了。」沒有人要求開演奏會，他們只是想要那種平常的聲音——有人正享受他的早晨。",
-          "link": null
-        },
-        {
-          "text": "陳先生開始在鋼琴上放一本筆記本，寫下日期、曲名，和一句關於那天的話。「12月3日，雨，梅煮了湯。」「12月10日，喀喀的琴鍵更嚴重了，我更喜歡它了。」「12月18日，寶寶整首歌都睡著。」這本筆記不是成功的紀錄，它證明：小小的日子，帶著愛重複，就會變成一生。",
-          "link": null
-        },
-        {
-          "text": "多年後，他的手指變慢了，彈的音變少了。但音樂沒有變小。一個音，在對的時間彈下，可以撐住整個房間。梅還是在廚房聽，鄰居還是在牆後聽。陳先生明白了年輕忙碌時不懂的事：你不需要大舞台才被聽見。你只需要用自己的節奏，一直彈你的歌，直到它也成為別人日子的一部分。",
-          "link": null
-        },
-        {
-          "text": "那年春天，琴行老闆來調音。他打開琴蓋，往裡看，笑了。「這台琴在你之前有三個主人，」他說，「一位老師、一個為考試練琴的女孩，還有一個只在聖誕節彈琴的男人。」陳先生輕輕摸了摸那個喀喀作響的琴鍵。原來這台琴已經活過三段人生，現在正和他一起活第四段。他喜歡這樣。東西不必是新的才屬於你，有時正因為別人的手先愛過它，它才更好。",
-          "link": null
-        },
-        {
-          "text": "梅有一次問他：「你會不會希望早一點開始？」他想起年輕時的辦公室、會議、漫長的回家火車。「不會，」他說，「如果早一點開始，我會努力想彈好。現在我只努力在這裡。」梅笑了，又倒了茶。外面街道忙碌喧鬧，但他們小小的房間裡，老鋼琴彈著溫暖而不完美的歌，那對整個早晨來說，已經足夠。",
-          "link": null
-        },
-        {
-          "text": "💡 重點單字：secondhand 二手的／retire 退休／neighbor 鄰居／ordinary 平常的／proof 證明",
-          "link": null
-        },
-        {
-          "text": "🤔 想一想：你的「鋼琴」是什麼——那件你每天重複做、看似只屬於自己，其實已經悄悄成為別人日子一部分的事？",
+          "text": "💡 生詞：lighthouse 燈塔／automatic 自動化的／signal 信號／guide 引導。想一想：你守護過什麼「燈」，即使沒人看見？",
           "link": null
         }
       ]
