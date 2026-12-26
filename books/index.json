@@ -35,6 +35,12 @@
           "title": "《連結》哈拉瑞 第5章〈決擇──民主與極權制度簡史〉",
           "file": "books/nexus/chapter-05.json",
           "date": "2026-12-25"
+        },
+        {
+          "n": 6,
+          "title": "《連結》哈拉瑞 第6章〈新成員──電腦與印刷機不同之處〉",
+          "file": "books/nexus/chapter-06.json",
+          "date": "2026-12-26"
         }
       ]
     }
