@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 08:45",
+  "updatedAt": "2026-12-26 09:23",
   "sections": [
     {
       "id": "news",
@@ -36,6 +36,10 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
+        {
+          "text": "12/26：Swaydio — 昨天才上 Hacker News 的瀏覽器節奏遊戲，用 webcam 追蹤身體動作跟著音樂動，還能載入自己電腦裡的歌；影像和歌曲都只留在本機、不上傳，Chrome 效果最好",
+          "link": "https://swaydio.com"
+        },
         {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
