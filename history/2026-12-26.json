@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 09:23",
+  "updatedAt": "2026-12-26 09:24",
   "sections": [
     {
       "id": "news",
@@ -36,10 +36,6 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
-        {
-          "text": "12/26：Swaydio — 昨天才上 Hacker News 的瀏覽器節奏遊戲，用 webcam 追蹤身體動作跟著音樂動，還能載入自己電腦裡的歌；影像和歌曲都只留在本機、不上傳，Chrome 效果最好",
-          "link": "https://swaydio.com"
-        },
         {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
@@ -274,39 +270,43 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Song in the Secondhand Piano 二手鋼琴裡的歌",
+          "text": "📖 每日小故事 Daily Story — The Umbrella at the Station 車站的那把傘",
           "link": null
         },
         {
-          "text": "When Mr. Chen retired, he did not buy a new car or travel around the world. He bought a secondhand piano from a small shop near the train station. The piano was old, and one key made a soft clicking sound, but its voice was warm. Every morning, after he made tea, he sat down and played for twenty minutes. He was not a great player. Sometimes he stopped in the middle of a song, laughed at himself, and started again.",
+          "text": "Every evening at six, Mr. Lin walked to the small train station near his house. He was not going anywhere. He only liked to watch people come home. Students ran with heavy bags. Workers talked on their phones. Mothers held the hands of sleepy children. Mr. Lin sat on the same bench, drank warm tea from his bottle, and smiled at nobody in particular.",
           "link": null
         },
         {
-          "text": "His wife, Mei, listened from the kitchen. She never said, \"Play better.\" She only said, \"Play that one again.\" So he did. The same song, again and again, until the notes stopped feeling like homework and started feeling like a place they lived in together. On rainy days, the piano sounded deeper. On sunny days, it sounded bright, almost young.",
+          "text": "One rainy evening, he saw a young woman standing under the roof of the station. She had no umbrella. Her shoes were already wet, and she kept looking at the sky, as if the rain might stop if she waited politely. Mr. Lin opened his own umbrella, a large dark blue one, and said, \"Take this. I live very close.\" She shook her head. \"How will I give it back?\" He laughed. \"Leave it here tomorrow. Umbrellas know the way.\"",
           "link": null
         },
         {
-          "text": "One winter afternoon, a young neighbor knocked on their door. She was holding a baby and looked very tired. \"I am sorry,\" she said. \"My baby only sleeps when she hears your piano. Could you play a little longer today?\" Mr. Chen was surprised. He had thought his music stayed inside his small apartment. He nodded, sat down, and played the song Mei loved most, slowly, three times.",
+          "text": "The next evening, the blue umbrella was standing beside his bench. There was a small note tied to it: \"Thank you. I got home dry.\" Mr. Lin read the note twice. Then he left the umbrella by the bench again, just in case someone else needed it. He told himself it was only for one more day.",
           "link": null
         },
         {
-          "text": "After that, other neighbors began to leave small notes in his mailbox. An old man wrote, \"Your music reminds me of my sister.\" A student wrote, \"I study better when you play at seven.\" A delivery driver, whom Mr. Chen had never met, wrote only, \"Thank you. The stairs feel shorter.\" None of them asked for a concert. They just wanted the ordinary sound of someone enjoying his morning.",
+          "text": "But the umbrella began to travel. Some evenings it was gone. Some evenings it came back with a different note. \"Sorry, I kept it two days. My baby was sick.\" \"I used it to walk my father to the clinic.\" \"It is a good umbrella. It does not turn inside out.\" Once, it returned with a small bag of oranges hanging from the handle. Another time, someone had repaired a loose part with careful stitches.",
           "link": null
         },
         {
-          "text": "Mr. Chen began to keep a notebook on top of the piano. In it he wrote the date, the song, and one line about the day. \"December 3. Rain. Mei made soup.\" \"December 10. The clicking key is getting worse. I like it more.\" \"December 18. The baby slept through the whole song.\" The notebook was not a record of success. It was proof that small days, repeated with love, become a life.",
+          "text": "Mr. Lin never saw most of the people who borrowed it. He only read their short notes and imagined their rainy walks home. The station staff began to call it \"the station umbrella.\" A cleaner put a small sign on the wall: \"Borrow if you need it. Bring it back when you can.\" Nobody signed a form. Nobody paid money. Yet the umbrella kept coming back, month after month.",
           "link": null
         },
         {
-          "text": "Years later, when his fingers became slower, he played fewer notes. But the music did not become smaller. One note, played at the right time, can hold a whole room. Mei still listened from the kitchen. The neighbors still listened through the walls. And Mr. Chen understood something he had not known when he was young and busy: you do not need a big stage to be heard. You only need to keep playing your song, in your own time, until it becomes part of other people's days too.",
+          "text": "In winter, Mr. Lin caught a bad cold and stayed home for two weeks. When he finally returned to the station, thinner and slower, he found the blue umbrella by his bench. Three notes were tied to it. \"We missed you.\" \"Are you well now?\" \"The bench looked empty.\" He sat down and held the umbrella with both hands. For a long time, he could not drink his tea.",
           "link": null
         },
         {
-          "text": "That spring, the piano shop owner came to tune the piano. He opened the top, looked inside, and smiled. \"This piano had three owners before you,\" he said. \"A teacher, a girl who practiced for exams, and a man who played only at Christmas.\" Mr. Chen touched the clicking key gently. So the piano had already lived three lives. Now it was living a fourth, with him. He liked that. Things do not have to be new to be yours. Sometimes they are better because other hands have loved them first.",
+          "text": "He had thought he was only lending an umbrella. In fact, he had been lending people a reason to be gentle with strangers. And they, without knowing his name, had been keeping an eye on an old man who sat alone every evening. The rain that day was soft. Mr. Lin opened the umbrella, not because he needed it, but because walking home under it felt like walking with many quiet friends.",
           "link": null
         },
         {
-          "text": "Mei asked him once, \"Do you wish you had started earlier?\" He thought about his young years, the office, the meetings, the long train rides home. \"No,\" he said. \"If I had started earlier, I would have tried to be good. Now I only try to be here.\" Mei laughed and poured more tea. Outside, the street was busy and loud, but inside their small room, the old piano played its warm, imperfect song, and that was enough for the whole morning.",
+          "text": "On the first sunny day of spring, a schoolboy left the umbrella with a drawing instead of a note. The drawing showed a big blue umbrella, and under it, many small people standing close together, all of them dry, all of them smiling. Mr. Lin took the drawing home and put it on his wall, next to a photograph of his late wife. \"Look,\" he said to the photograph. \"Our family got bigger.\"",
+          "link": null
+        },
+        {
+          "text": "Now, if you pass that station on a rainy evening, you may see a dark blue umbrella by the bench. Take it if you need it. Bring it back when you can. And if you have a moment, leave a note. Somewhere nearby, an old man is drinking warm tea, reading your words, and feeling that the world is still a kind place.",
           "link": null
         },
         {
@@ -314,43 +314,47 @@
           "link": null
         },
         {
-          "text": "陳先生退休時，沒有買新車，也沒有環遊世界。他在車站附近的小店買了一台二手鋼琴。鋼琴很舊，有一個琴鍵會發出輕輕的喀喀聲，但它的聲音很溫暖。每天早上泡好茶後，他就坐下來彈二十分鐘。他彈得不算好，有時彈到一半停下來，笑一笑自己，再從頭來。",
+          "text": "每天傍晚六點，林先生會走到家附近的小火車站。他哪裡也不去，只是喜歡看人們回家。學生背著沉重的包跑過，上班族講著電話，媽媽牽著想睡的孩子。林先生坐在同一張長椅上，喝著保溫瓶裡的熱茶，對著空氣微笑。",
           "link": null
         },
         {
-          "text": "太太梅在廚房裡聽。她從不說「彈好一點」，只說「那首再彈一次」。於是他就再彈。同一首歌，一遍又一遍，直到那些音符不再像功課，而像一個他們一起住著的地方。雨天，鋼琴聽起來更深；晴天，它聽起來明亮，幾乎年輕。",
+          "text": "一個下雨的傍晚，他看見一位年輕女子站在車站屋簷下。她沒有傘，鞋子已經濕了，一直望著天空，好像只要有禮貌地等，雨就會停。林先生打開自己那把深藍色的大傘，說：「拿去吧，我住得很近。」她搖頭：「我要怎麼還你？」他笑了：「明天放在這裡就好，傘自己認得路。」",
           "link": null
         },
         {
-          "text": "一個冬天的下午，年輕的鄰居來敲門。她抱著嬰兒，看起來很累。「不好意思，」她說，「我的寶寶只有聽到你的鋼琴才睡得著。今天可以彈久一點嗎？」陳先生很驚訝，他一直以為自己的音樂只留在小小的公寓裡。他點點頭，坐下來，慢慢地把梅最愛的那首彈了三遍。",
+          "text": "第二天傍晚，那把藍傘立在他的長椅旁，上面綁著一張小紙條：「謝謝，我乾乾地到家了。」林先生把紙條讀了兩遍。然後他又把傘留在長椅邊，以防有人需要。他告訴自己，只再放一天就好。",
           "link": null
         },
         {
-          "text": "從那之後，其他鄰居開始在他的信箱留小紙條。一位老人寫：「你的音樂讓我想起我妹妹。」一個學生寫：「你七點彈琴時，我讀書比較專心。」一位他從沒見過的外送員只寫：「謝謝，樓梯感覺變短了。」沒有人要求開演奏會，他們只是想要那種平常的聲音——有人正享受他的早晨。",
+          "text": "但這把傘開始旅行。有些傍晚它不見了，有些傍晚它帶著不同的紙條回來。「抱歉，我借了兩天，我的寶寶生病了。」「我用它陪爸爸走到診所。」「這是把好傘，不會被風吹翻。」有一次，它回來時傘柄上掛著一小袋橘子。另一次，有人用細心的針線修好了鬆掉的地方。",
           "link": null
         },
         {
-          "text": "陳先生開始在鋼琴上放一本筆記本，寫下日期、曲名，和一句關於那天的話。「12月3日，雨，梅煮了湯。」「12月10日，喀喀的琴鍵更嚴重了，我更喜歡它了。」「12月18日，寶寶整首歌都睡著。」這本筆記不是成功的紀錄，它證明：小小的日子，帶著愛重複，就會變成一生。",
+          "text": "林先生從沒見過大多數借傘的人。他只讀他們短短的紙條，想像他們雨中回家的路。車站人員開始叫它「車站的傘」。一位清潔員在牆上貼了小牌子：「需要就借，能還時再還。」沒有人簽表單，沒有人付錢。可是這把傘一個月又一個月，總是回來。",
           "link": null
         },
         {
-          "text": "多年後，他的手指變慢了，彈的音變少了。但音樂沒有變小。一個音，在對的時間彈下，可以撐住整個房間。梅還是在廚房聽，鄰居還是在牆後聽。陳先生明白了年輕忙碌時不懂的事：你不需要大舞台才被聽見。你只需要用自己的節奏，一直彈你的歌，直到它也成為別人日子的一部分。",
+          "text": "冬天，林先生重感冒，在家休息了兩週。當他終於回到車站，人瘦了、步子慢了，他發現藍傘就在長椅旁，上面綁著三張紙條。「我們想你。」「你好一點了嗎？」「長椅看起來空空的。」他坐下來，雙手握著傘。好長一段時間，他喝不下茶。",
           "link": null
         },
         {
-          "text": "那年春天，琴行老闆來調音。他打開琴蓋，往裡看，笑了。「這台琴在你之前有三個主人，」他說，「一位老師、一個為考試練琴的女孩，還有一個只在聖誕節彈琴的男人。」陳先生輕輕摸了摸那個喀喀作響的琴鍵。原來這台琴已經活過三段人生，現在正和他一起活第四段。他喜歡這樣。東西不必是新的才屬於你，有時正因為別人的手先愛過它，它才更好。",
+          "text": "他以為自己只是借出一把傘。事實上，他借給人們的，是一個對陌生人溫柔的理由。而他們，在不知道他名字的情況下，一直默默留意著這個每晚獨坐的老人。那天的雨很柔。林先生打開傘，不是因為需要，而是因為撐著它走回家，像是和許多安靜的朋友一起走。",
           "link": null
         },
         {
-          "text": "梅有一次問他：「你會不會希望早一點開始？」他想起年輕時的辦公室、會議、漫長的回家火車。「不會，」他說，「如果早一點開始，我會努力想彈好。現在我只努力在這裡。」梅笑了，又倒了茶。外面街道忙碌喧鬧，但他們小小的房間裡，老鋼琴彈著溫暖而不完美的歌，那對整個早晨來說，已經足夠。",
+          "text": "現在，如果你在雨天的傍晚經過那個車站，你可能會在長椅旁看見一把深藍色的傘。需要就拿去，能還時再還。如果你有一點時間，留張紙條吧。附近某處，一位老人正喝著熱茶，讀著你的字，覺得這個世界仍然是個溫柔的地方。",
           "link": null
         },
         {
-          "text": "💡 重點單字：secondhand 二手的／retire 退休／neighbor 鄰居／ordinary 平常的／proof 證明",
+          "text": "春天第一個晴天，一個小學生還傘時留下的不是紙條，而是一幅畫。畫裡有一把大大的藍傘，傘下站著許多小小的人，靠得很近，每個人都乾乾的，每個人都在笑。林先生把畫帶回家，貼在牆上亡妻的照片旁邊。「你看，」他對照片說，「我們的家人變多了。」",
           "link": null
         },
         {
-          "text": "🤔 想一想：你的「鋼琴」是什麼——那件你每天重複做、看似只屬於自己，其實已經悄悄成為別人日子一部分的事？",
+          "text": "💡 重點單字：platform 月台／borrow 借用／stranger 陌生人／repair 修理／gentle 溫柔的",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：你生活裡有沒有一把「車站的傘」——一樣你願意借出去、不急著收回，卻慢慢把陌生人連起來的東西？",
           "link": null
         }
       ]
