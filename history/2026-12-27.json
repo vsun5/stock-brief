@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 08:45",
+  "updatedAt": "2026-12-27 09:25",
   "sections": [
     {
       "id": "news",
@@ -36,6 +36,10 @@
       "icon": "✨",
       "title": "新鮮事",
       "items": [
+        {
+          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
+          "link": "https://freenet.org"
+        },
         {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
