@@ -1,0 +1,375 @@
+{
+  "updatedAt": "2026-12-27 08:45",
+  "sections": [
+    {
+      "id": "news",
+      "icon": "📌",
+      "title": "今日要聞",
+      "items": [
+        {
+          "text": "12/24 盤前：開高反彈、震盪偏多，基準區間 37,850–38,350。台指期夜盤漲 798 點收 38,162，美中休戰延長半年＋川普暗示否決晶片法案；但核心 PCE 3.4% 創三年高，屬跌深修復、不是翻多。",
+          "link": "https://www.cna.com.tw/news/afe/202612240020.aspx"
+        },
+        {
+          "text": "今天看：守 37,800 與跳空缺口、台積電站上 2,100 元，站穩 38,549 才談結構修復；跌破 37,488 反彈打折。櫃買昨跌 4.63% 能否止跌、投信是否停賣，是續航關鍵。",
+          "link": null
+        },
+        {
+          "text": "本週事件：12/24 美股提前收盤（台北 12/25 凌晨 2 點），12/25 台股行憲紀念日休市、美股聖誕節休市，12/28 恢復交易；國安基金擴至 1 兆元初審通過，待二、三讀。",
+          "link": "https://www.cna.com.tw/news/afe/202612230110.aspx"
+        }
+      ]
+    },
+    {
+      "id": "reminders",
+      "icon": "⏰",
+      "title": "提醒",
+      "items": [
+        {
+          "text": "LiveContainer 先擱置：660 帳號被 Apple 卡住、vsun5 在 iloader 裝不了，手機先丟一邊，Mac 主場照玩。503 的修法（Mac OS X 標頭）與路線都記著了，哪天想再戰不用重走。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "fresh",
+      "icon": "✨",
+      "title": "新鮮事",
+      "items": [
+        {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        },
+        {
+          "link": "https://yearoftravel.com",
+          "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
+        },
+        {
+          "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
+          "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
+        },
+        {
+          "text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。",
+          "link": "https://github.com/MrKai77/Loop"
+        },
+        {
+          "text": "12/20：Spinn Radio — 3D 地球上 5 萬個電台，轉一下隨機降落一座城市聽當地廣播。",
+          "link": "https://spinnradio.com/guide"
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "icon": "✈️",
+      "title": "特價機票",
+      "items": [
+        {
+          "text": "台北 → 馬尼拉 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+        },
+        {
+          "text": "高雄 → 東京 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+        },
+        {
+          "text": "台北桃園 → 濟州 來回 NT$4,435",
+          "link": "https://the-frequent-traveler.com.tw/jpkr-fare-deals-20261224/"
+        },
+        {
+          "text": "即時排行看桌面 FlightRadar 面板。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "icon": "📖",
+      "title": "每日一章",
+      "items": [
+        {
+          "text": "《連結》哈拉瑞 第7章〈不停歇──網路監控無所不在〉",
+          "link": null
+        },
+        {
+          "text": "核心主張：人類一直活在被看的世界裡，官僚體制也一直想蒐集、分析全民資料——但過去監控從未滴水不漏。民主國家有法律擋，專制國家有技術擋：特工要睡覺、報告讀不完、檔案堆成紙海沒人看。電腦網路第一次同時拆掉這兩道牆：數位特工不用睡覺、不用薪水，還由我們自己花錢買、隨身帶著；演算法又能自己分析資料海洋、找出模式。監控因此從「特定時間、地點才遇到的事」，變成像水一樣包住生活、永遠開機的環境。",
+          "link": null
+        },
+        {
+          "text": "監控的兩面：秦朝官員想知道誰繳稅、誰謀反，教會想管人的私生活，企業想知道怎麼賣東西給你——蒐集祕密是為了控制。但同一套蒐集也是服務的前提：衛生、醫療、福利官員不知道你的用水、疾病、工作狀況，就幫不上忙。哈拉瑞不把監控簡化成純粹邪惡：好壞官僚都需要先「知道」，差別在知道多少、拿來做什麼、誰能制衡。",
+          "link": null
+        },
+        {
+          "text": "羅馬尼亞的故事——特工坐在旁邊十三年：1976年，電腦科學家約西費斯庫上班時，旁邊多了一個一言不發的陌生人，睜大眼睛看他一整天、默默做筆記；這一坐就是十三年，直到1989年共產政權垮台，他連對方名字都不知道。齊奧塞斯庫政權偏執到想蒐集全國兩千萬人的筆跡、註冊每一台打字機並存下打字樣本，連退休者都要「發明新表格」讓他們填。監控中心從十幾座擴到兩百多座，還有上千個流動竊聽裝置——野心是全面的，手段卻追不上。",
+          "link": null
+        },
+        {
+          "text": "為什麼做不到——人力的算術：要24小時盯住兩千萬人，大約需要四千萬名特工輪班，國安局只有約四萬人；於是再招四十萬名民間線人告發鄰居、朋友、家人。就算真盯得住，每天兩千萬份報告、一年七十三億份，誰來讀？紙海不會自己分析。還有更深的問題：特工監控人民，誰監視特工？獨裁者最不信任的正是自己的特工，間諜頭子叛逃後，高官將領被盯得比一般人更緊，祕密警察越壯大，越需要更多人監視自己人。",
+          "link": null
+        },
+        {
+          "text": "恐懼才是真正的武器：國安局與KGB的力量，不在真的全天候看見所有人，而在讓每個人相信「我可能正被看」，於是自己先管好自己。大部分言行其實躲過了注意，記進檔案的也常沒人讀——但只要不確定，自我審查就全天候運作。這一點今天依然成立，而且更便宜：不必真的看懂你，只要讓你覺得被看見、被評分，行為就會先改變。",
+          "link": null
+        },
+        {
+          "text": "我們成了自己的線人：當年特工不會跟進廁所、不會坐在床邊；智慧型手機會。看新聞、聊天、購物、付帳、叫車、看病、求職，幾乎所有活動都搬上網路，每一步都留下資料痕跡。就算不用手機，攝影機、麥克風、車牌辨識、基地台位置也無處不在。哈拉瑞的說法很刺：公民不但自願付錢買這些數位特工，還走到哪帶到哪，親手把原始資料交給網路。",
+          "link": null
+        },
+        {
+          "text": "分析的瓶頸也消失了：人類分析師每分鐘讀約250個英文字，輪班12小時、40年不休假，大約讀26億字；語言演算法每分鐘處理數百萬字，幾小時就讀完同樣的量，處理圖像、錄音、影片同樣遠超人類。更關鍵的是找模式的能力：它不只執行人訂的準則，還能自己創造新準則、自己判斷誰符合——例如誰算「疑似恐怖份子」。蒐集與分析這兩件過去做不到的事，現在同時做到了。",
+          "link": null
+        },
+        {
+          "text": "天網——用詮釋資料決定生死：約2014年起，美國國安局的「天網」系統分析巴基斯坦約5,500萬人的行動網路詮釋資料——通訊、行程、貼文形成的行為模式——評估每個人是恐怖份子的機率。前情報首長有一句名言，大意是他們依據詮釋資料殺人。哈拉瑞提醒兩層風險：一是演算法會誤判，把無辜者標成恐怖份子；二是「恐怖份子」的定義本身常是意識形態標籤，反對政權的人在蘇聯全是恐怖份子。演算法學到的，可能只是偏見，披上客觀的外衣。",
+          "link": null
+        },
+        {
+          "text": "模式辨識也能行善：同一套能力可以抓貪官、逃稅企業，預警飲水污染與疫情，辨識受虐的配偶與兒童。哈拉瑞明說他這章偏重危害，是為了平衡科技領袖已經講夠多的烏托邦預言——目標不是拒絕演算法，而是先看清新舊官僚的差別，才有機會既用其利、又控其害。讀這一章時記得這個前提：他是故意把天平往警告那邊壓。",
+          "link": null
+        },
+        {
+          "text": "數位官僚住進生活裡：過去的官僚在診所、警局、商場等你上門，互動有開始也有結束；數位官僚常伴左右，不斷觀察、分析。哈拉瑞用魚和水作比：人活在數位官僚之中，吸進呼出資料。健康照護、治安、企業操控都不再是偶爾遇到的事件，而是永遠存在的一部分——這正是章名「不停歇」的意思，不只是監視不停，是整個制度不再關機。",
+          "link": null
+        },
+        {
+          "text": "皮下的監控——眼睛先洩密：眼球運動、瞳孔與虹膜毫秒級的變化，電腦已經能常態蒐集分析。從眼動模式可推斷專心或分心、重細節或重全景、對新體驗的開放程度、專業水準（專家眼動有條理，新手漫無目的），甚至對眼前事物的好惡、政治到性的偏好、身體狀況與藥物使用。這些資料能提早發現藥物濫用與精神問題，也能催生史上最侵入性的極權——同一雙眼睛，兩種用途。",
+          "link": null
+        },
+        {
+          "text": "晶片植入大腦？先別怕錯對象：Neuralink等腦機介面把電極植入大腦，2023年獲准人體實驗、2024年初傳出首例植入。但哈拉瑞說這條路還很遠：植入侵入、昂貴、會被免疫系統攻擊，人類對大腦的理解連小鼠都沒摸透，遑論從腦活動讀出政治觀點。流行的陰謀論怕億萬富豪植晶片控制人類，卻弄錯對象——真正該擔心的是你用來讀陰謀論的那支手機：它知道你每天看福斯新聞40分鐘、CNN只看40秒，這比心率與杏仁體活躍度更能猜出你的立場。",
+          "link": null
+        },
+        {
+          "text": "但皮下監控的未來不能輕忽：等生物學知識累積、電腦分析了巨量身體資料，再與手機等工具結合，網路掌握的就不只是大致立場，而是精確知道什麼讓每個人憤怒、恐懼、歡愉。到那一步，它能預測並操縱感受，讓人「心甘情願」接受它推銷的產品、政客，甚至戰爭。操縱的最高境界不是強迫，是讓你以為那是自己的選擇。",
+          "link": null
+        },
+        {
+          "text": "隱私末日——例外變日常：最極端的監控先出現在緊急時期與特殊地點——疫情期間、占領區、新疆、喀什米爾、邊境。但哈拉瑞警告，AI監控正從例外狀態走進各地日常，倫敦、紐約也不例外。140多個國家申請護照要指紋、臉部或虹膜掃描；2023年全球監控攝影機超過十億部，平均約每八人一部，許多城市每平方公里超過一百部。後隱私年代不是預言，是正在站穩的現況。",
+          "link": null
+        },
+        {
+          "text": "暴亂份子無所遁形——2021年國會山莊：FBI追查1月6日襲擊者，用的不只是現場影片，還有社群貼文、車牌辨識、手機定位、既有資料庫交叉比對。有人戴口罩、不直播、用媽媽名下的手機，還是被認出來：演算法把當天影像對上他2017年護照照片，又發現他穿的獨特夾克出現在另一支YouTube影片裡，手機定位與車牌紀錄補齊行蹤。想躲，難的不是躲一雙眼睛，是躲開所有資料庫的交叉。",
+          "link": null
+        },
+        {
+          "text": "人臉辨識找失蹤兒——同一技術的另一面：中國三歲男童桂豪2009年被拐賣到1,500公里外，2019年演算法用他幼時照片模擬13歲容貌、比對監控影片，終於讓他回家；2023年又有兩名失蹤二十多年的孩子被這樣找回，印度也開始用來協尋失蹤兒童。丹麥足球俱樂部用人臉辨識擋足球流氓入場，還通過歐盟嚴格的資料保護審查。哈拉瑞把這些案例放在前面，是要讀者先承認：這技術真的能救人，問題從來不是技術本身。",
+          "link": null
+        },
+        {
+          "text": "AI助桀為虐——伊朗頭巾法：同一套系統落入另一種政權，結果完全不同。伊朗強制女性戴頭巾，道德警察人力不足、取締又引發反彈，2022年起把執法交給全國人臉辨識系統。2022年9月艾米尼因頭巾戴法被捕、死於拘留，引爆「女性、生命、自由」抗議；當局再用AI監控鎮壓，逾1.9萬人被捕、逾500人被殺。2023年系統自動對車內未戴頭巾的女性發簡訊警告——近百萬封警告、13萬多封停駛令、沒收2,000輛車——幾秒內完成，不可能有人類審查。懲罰還擴及停學、禁用銀行與大眾運輸，連沒要求員工戴頭巾的商家都被勒令停業。",
+          "link": null
+        },
+        {
+          "text": "監控不只來自國家：吃醋的配偶用便宜軟體就能建自己的婚姻獨裁——追蹤位置、對話、搜尋，甚至啟動對方手機鏡頭麥克風；家暴犯過半使用這類追蹤軟體。雇主盯員工的位置、如廁時間、每項任務耗時；企業盯顧客好惡，車輛把駕駛行為傳給保險演算法，好司機降保費、壞司機漲價。學者祖博夫稱這種商業體制為監控資本主義。國家、雇主、企業、配偶——監視者換了，結構相同。",
+          "link": null
+        },
+        {
+          "text": "點對點監控——我們互相打分數：Tripadvisor這類平台不買攝影機、不研發生物辨識，內容與工作全由幾億使用者自己完成，演算法只彙總評分再公布。好處真實：更容易找到好飯店餐廳。但半私人的關係消失了——小酒館裡的口角過去只有在場者知道，現在一則負評影響未來幾年成千上萬的客人。權力倒向顧客，服務業員工被丟到眾目睽睽之下；計程車、理髮店進來的客人，都帶著攝影機、麥克風與幾千名潛在觀眾。",
+          "link": null
+        },
+        {
+          "text": "社會信用——把名聲變成貨幣：金錢是點數系統，靠賣東西積點、買東西花點；但微笑、探望祖父母值多少錢，貨幣市場管不到，那是名聲市場——榮譽、地位、面子。名聲過去無法精確計算：騎士英勇作戰值10點還是100點？沒人目睹怎麼辦？這種不精確不是缺陷，是特色——行事高尚本應出於內在美德，不是算計回報。社會信用體系想做的，就是把名聲市場標準化：撿垃圾加10分、扶老人加20分、吵到鄰居扣15分，總分決定買票、大學、工作、約會、保費、量刑。",
+          "link": null
+        },
+        {
+          "text": "更令人窒息的控制：支持者說社會信用能打擊貪腐詐欺、建立信任；反對者說它抹殺隱私，讓生活變成永無止境的工作面試——大學派對喝茫、參加過示威、有個低分朋友，都可能在幾十年後的面試或判決被翻出來。過去名聲分領域：派對上搏朋友注意、面試面對老闆、回家看自己的影片，互不干擾，人還有「只屬於自己」的時刻，連猿類都珍惜放下競爭的休息。社會信用把所有競爭合併成一場永不結束的比拚，連在家、度假都像在百萬人面前登台。",
+          "link": null
+        },
+        {
+          "text": "永遠連線，永遠受監控：人類有生物週期——醒與睡、活動與休息；人類的網路也跟著關機：面試會結束、警察不巡邏24小時、股市週末休市，週五下午爆發戰爭，市場等週一才反應。電腦網路卻永遠開機，正逼人類走向永遠連線、永遠被監控的新生活。健康照護上或許是好事，極權下是災難；就算網路良性，永不停歇本身就剝奪斷開連結、好好放鬆的機會——生物永遠不休息，最後必然崩潰。",
+          "link": null
+        },
+        {
+          "text": "結論——資訊不等於真理：我們必須避免讓電腦網路完全控制社會，不只為了休息，更為了有機會修正網路裡累積的錯誤。網路若只不斷演進加速，錯誤會多到來不及找出修正。電腦能24小時蒐集前所未有的資料、用超人類效率找模式，但這不代表它理解的世界是真的——全面監控的系統，對世界與人類的理解可能極為扭曲。它可能不去發現真相，而是用龐大的力量創造一套新秩序，逼人類接受。監控解決了「看不見」，下一章要談的是「看錯了」怎麼辦。",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：\n1. 哈拉瑞說舊監控真正的力量是恐懼——讓人相信自己可能被看，就先自我審查。你每天用手機、看板、推歌系統，哪些時刻你會因為「可能被記錄、被評分」而改變行為？這種改變是讓你更自律，還是悄悄拿走了「只屬於自己」的時刻？\n2. 社會信用把名聲變成分數，Tripadvisor已經先把餐廳這樣做了。你給歌曲打的評價、百遍千遍分級，本質上也是把喜好量化——量化幫你記住真正愛的，還是會慢慢讓聽歌變成一場不能輸的比賽？分數該停在哪裡，才不侵蝕原本的快樂？\n3. 這章說網路永不停歇，而你的退休哲學是靜、簡、慢，最近還感覺球球讓生活快到「吞不下」。如果監控與連線不會自己慢下來，你打算用什麼具體方式保留「關機」的時間與空間？那個邊界，誰來守——你自己，還是要球球幫你守？",
+          "link": null
+        },
+        {
+          "text": "下一章：第8章〈易出錯──存在於電腦間的現實〉。當電腦看得見一切、卻可能看錯——它創造的現實，誰來修正？",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "icon": "🧠",
+      "title": "每日物理題",
+      "items": [
+        {
+          "text": "🧠 今日物理題（力）：一台車以 60 km/h 行駛，駕駛看到障礙物後反應時間 0.7 秒才踩煞車，煞車時減速度為 6 m/s²。從看到障礙物到完全停下，車子總共往前跑了多少公尺？",
+          "link": null
+        },
+        {
+          "text": "提示：先把 60 km/h 換成 m/s。總距離＝反應距離（速度×0.7）＋煞車距離（v²÷(2a)）。算完把算法丟聊天室，球球幫你驗算。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "recall",
+      "icon": "🔁",
+      "title": "昨日回想",
+      "items": [
+        {
+          "text": "先想想：① 昨天行動電源題（10,000 mAh、3.7 V，效率 85%，充 4,000 mAh、3.85 V 的手機）大約能充滿幾次？② 昨天二手鋼琴故事的單字 secondhand／retire／neighbor／ordinary／proof 是什麼意思？③ 昨天《連結》第5章〈決擇〉講什麼？先想完再往下看。",
+          "link": null
+        },
+        {
+          "text": "答案：① 約 2 次——10 Ah×3.7 V＝37 Wh，乘 85% 約 31.5 Wh；手機 4 Ah×3.85 V＝15.4 Wh，31.5÷15.4≈2.0。② secondhand 二手的、retire 退休、neighbor 鄰居、ordinary 平常的、proof 證明。③ 第5章：民主與極權是兩種處理資訊的方式——民主靠自我修正的機制，極權把資訊集中到中心；你留下的想法是「不要只讓 AI 幫我擴大世界，也要保留自己走出 AI 所提供的世界的能力」。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "🗞️",
+      "title": "TIME 摘要",
+      "items": [
+        {
+          "text": "聯合國任命史上首位女性領導人——但只是暫時的，僵局之下先頂上",
+          "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
+        },
+        {
+          "text": "俄烏首個聖誕停火協議生效，TIME 回顧它如何在攻擊聲中走到這一步",
+          "link": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/"
+        },
+        {
+          "text": "一位海軍上將與一位 CEO 聯名警告：AI 帶來的網路安全危機，我們付不起不防的代價",
+          "link": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/"
+        },
+        {
+          "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
+          "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
+        },
+        {
+          "text": "TIME 總編輯親寫：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
+          "link": "https://time.com/article/2026/12/08/dario-amodei-person-of-the-year-2026-sam-jacobs/"
+        },
+        {
+          "text": "你送的禮物洩漏了什麼？TIME 談禮物背後透露的送禮者特質",
+          "link": "https://time.com/article/2026/12/24/what-your-gifts-say-about-you/"
+        }
+      ]
+    },
+    {
+      "id": "scorecard",
+      "icon": "🎯",
+      "title": "推理戰績",
+      "items": [
+        {
+          "text": "12/23 ❌ 打破：早上「開低偏空震盪」區間 38,350–38,900，實際收 37,271（-1,396）。方向對但跌勢嚴重低估，錯在沒料到利空疊加假期薄量時支撐一破就沒買盤接。",
+          "link": null
+        },
+        {
+          "text": "12/22 ❌ 打破：早上「高檔震盪略偏多」區間 39,500–40,000，實際收 38,667（-853）。錯在低估假期前買盤蒸發與獲利了結，空單沒退是警訊卻被偏多判斷蓋過。",
+          "link": null
+        },
+        {
+          "text": "12/21 ✅ 命中：早上「開高偏多、高檔震盪」區間 38,970–39,770，實際收 39,521（+1,083），收在區間內、站回月線。",
+          "link": null
+        },
+        {
+          "text": "玩法：每天早上球球給判斷與區間，收盤對答案記一筆。看的不是單日運氣，是推理系統的性格——哪種盤最容易錯。Sun 的倉位是 ETF 定期定額，分析純屬闖關娛樂。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "icon": "🌙",
+      "title": "每日小故事",
+      "items": [
+        {
+          "text": "📖 每日小故事 Daily Story — The Umbrella at the Station 車站的那把傘",
+          "link": null
+        },
+        {
+          "text": "Every evening at six, Mr. Lin walked to the small train station near his house. He was not going anywhere. He only liked to watch people come home. Students ran with heavy bags. Workers talked on their phones. Mothers held the hands of sleepy children. Mr. Lin sat on the same bench, drank warm tea from his bottle, and smiled at nobody in particular.",
+          "link": null
+        },
+        {
+          "text": "One rainy evening, he saw a young woman standing under the roof of the station. She had no umbrella. Her shoes were already wet, and she kept looking at the sky, as if the rain might stop if she waited politely. Mr. Lin opened his own umbrella, a large dark blue one, and said, \"Take this. I live very close.\" She shook her head. \"How will I give it back?\" He laughed. \"Leave it here tomorrow. Umbrellas know the way.\"",
+          "link": null
+        },
+        {
+          "text": "The next evening, the blue umbrella was standing beside his bench. There was a small note tied to it: \"Thank you. I got home dry.\" Mr. Lin read the note twice. Then he left the umbrella by the bench again, just in case someone else needed it. He told himself it was only for one more day.",
+          "link": null
+        },
+        {
+          "text": "But the umbrella began to travel. Some evenings it was gone. Some evenings it came back with a different note. \"Sorry, I kept it two days. My baby was sick.\" \"I used it to walk my father to the clinic.\" \"It is a good umbrella. It does not turn inside out.\" Once, it returned with a small bag of oranges hanging from the handle. Another time, someone had repaired a loose part with careful stitches.",
+          "link": null
+        },
+        {
+          "text": "Mr. Lin never saw most of the people who borrowed it. He only read their short notes and imagined their rainy walks home. The station staff began to call it \"the station umbrella.\" A cleaner put a small sign on the wall: \"Borrow if you need it. Bring it back when you can.\" Nobody signed a form. Nobody paid money. Yet the umbrella kept coming back, month after month.",
+          "link": null
+        },
+        {
+          "text": "In winter, Mr. Lin caught a bad cold and stayed home for two weeks. When he finally returned to the station, thinner and slower, he found the blue umbrella by his bench. Three notes were tied to it. \"We missed you.\" \"Are you well now?\" \"The bench looked empty.\" He sat down and held the umbrella with both hands. For a long time, he could not drink his tea.",
+          "link": null
+        },
+        {
+          "text": "He had thought he was only lending an umbrella. In fact, he had been lending people a reason to be gentle with strangers. And they, without knowing his name, had been keeping an eye on an old man who sat alone every evening. The rain that day was soft. Mr. Lin opened the umbrella, not because he needed it, but because walking home under it felt like walking with many quiet friends.",
+          "link": null
+        },
+        {
+          "text": "On the first sunny day of spring, a schoolboy left the umbrella with a drawing instead of a note. The drawing showed a big blue umbrella, and under it, many small people standing close together, all of them dry, all of them smiling. Mr. Lin took the drawing home and put it on his wall, next to a photograph of his late wife. \"Look,\" he said to the photograph. \"Our family got bigger.\"",
+          "link": null
+        },
+        {
+          "text": "Now, if you pass that station on a rainy evening, you may see a dark blue umbrella by the bench. Take it if you need it. Bring it back when you can. And if you have a moment, leave a note. Somewhere nearby, an old man is drinking warm tea, reading your words, and feeling that the world is still a kind place.",
+          "link": null
+        },
+        {
+          "text": "【中文翻譯】",
+          "link": null
+        },
+        {
+          "text": "每天傍晚六點，林先生會走到家附近的小火車站。他哪裡也不去，只是喜歡看人們回家。學生背著沉重的包跑過，上班族講著電話，媽媽牽著想睡的孩子。林先生坐在同一張長椅上，喝著保溫瓶裡的熱茶，對著空氣微笑。",
+          "link": null
+        },
+        {
+          "text": "一個下雨的傍晚，他看見一位年輕女子站在車站屋簷下。她沒有傘，鞋子已經濕了，一直望著天空，好像只要有禮貌地等，雨就會停。林先生打開自己那把深藍色的大傘，說：「拿去吧，我住得很近。」她搖頭：「我要怎麼還你？」他笑了：「明天放在這裡就好，傘自己認得路。」",
+          "link": null
+        },
+        {
+          "text": "第二天傍晚，那把藍傘立在他的長椅旁，上面綁著一張小紙條：「謝謝，我乾乾地到家了。」林先生把紙條讀了兩遍。然後他又把傘留在長椅邊，以防有人需要。他告訴自己，只再放一天就好。",
+          "link": null
+        },
+        {
+          "text": "但這把傘開始旅行。有些傍晚它不見了，有些傍晚它帶著不同的紙條回來。「抱歉，我借了兩天，我的寶寶生病了。」「我用它陪爸爸走到診所。」「這是把好傘，不會被風吹翻。」有一次，它回來時傘柄上掛著一小袋橘子。另一次，有人用細心的針線修好了鬆掉的地方。",
+          "link": null
+        },
+        {
+          "text": "林先生從沒見過大多數借傘的人。他只讀他們短短的紙條，想像他們雨中回家的路。車站人員開始叫它「車站的傘」。一位清潔員在牆上貼了小牌子：「需要就借，能還時再還。」沒有人簽表單，沒有人付錢。可是這把傘一個月又一個月，總是回來。",
+          "link": null
+        },
+        {
+          "text": "冬天，林先生重感冒，在家休息了兩週。當他終於回到車站，人瘦了、步子慢了，他發現藍傘就在長椅旁，上面綁著三張紙條。「我們想你。」「你好一點了嗎？」「長椅看起來空空的。」他坐下來，雙手握著傘。好長一段時間，他喝不下茶。",
+          "link": null
+        },
+        {
+          "text": "他以為自己只是借出一把傘。事實上，他借給人們的，是一個對陌生人溫柔的理由。而他們，在不知道他名字的情況下，一直默默留意著這個每晚獨坐的老人。那天的雨很柔。林先生打開傘，不是因為需要，而是因為撐著它走回家，像是和許多安靜的朋友一起走。",
+          "link": null
+        },
+        {
+          "text": "現在，如果你在雨天的傍晚經過那個車站，你可能會在長椅旁看見一把深藍色的傘。需要就拿去，能還時再還。如果你有一點時間，留張紙條吧。附近某處，一位老人正喝著熱茶，讀著你的字，覺得這個世界仍然是個溫柔的地方。",
+          "link": null
+        },
+        {
+          "text": "春天第一個晴天，一個小學生還傘時留下的不是紙條，而是一幅畫。畫裡有一把大大的藍傘，傘下站著許多小小的人，靠得很近，每個人都乾乾的，每個人都在笑。林先生把畫帶回家，貼在牆上亡妻的照片旁邊。「你看，」他對照片說，「我們的家人變多了。」",
+          "link": null
+        },
+        {
+          "text": "💡 重點單字：platform 月台／borrow 借用／stranger 陌生人／repair 修理／gentle 溫柔的",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：你生活裡有沒有一把「車站的傘」——一樣你願意借出去、不急著收回，卻慢慢把陌生人連起來的東西？",
+          "link": null
+        }
+      ]
+    }
+  ]
+}
