@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
+          "link": "https://freenet.org"
+        },
+        {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
         },
@@ -198,11 +202,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（力）：一台車以 60 km/h 行駛，駕駛看到障礙物後反應時間 0.7 秒才踩煞車，煞車時減速度為 6 m/s²。從看到障礙物到完全停下，車子總共往前跑了多少公尺？",
+          "text": "🧠 今日物理題（熱）：冬天洗澡，你把 50 公升的水從 20°C 加熱到 40°C。水的比熱是 4,200 J/(kg·°C)，1 公升水約 1 公斤。請問需要多少能量？換算成「度電」（1 度＝1 kWh＝3.6×10⁶ J）大約是幾度？",
           "link": null
         },
         {
-          "text": "提示：先把 60 km/h 換成 m/s。總距離＝反應距離（速度×0.7）＋煞車距離（v²÷(2a)）。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：先用 Q＝m×c×ΔT 算出焦耳，再除以 3.6×10⁶ 換成度。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -228,28 +232,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴駐聯合國大使說已準備自衛、但仍推動外交",
-          "link": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
-        },
-        {
           "text": "聯合國任命史上首位女性領導人——但只是暫時的，僵局之下先頂上",
           "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
         },
         {
-          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
-          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+          "text": "俄烏首個聖誕停火協議生效，TIME 回顧它如何在攻擊聲中走到這一步",
+          "link": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/"
         },
         {
-          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
-          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
+          "text": "一位海軍上將與一位 CEO 聯名警告：AI 帶來的網路安全危機，我們付不起不防的代價",
+          "link": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/"
         },
         {
           "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
           "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
         },
         {
-          "text": "川普為什麼想取得紅十字會總部？TIME 解析他的盤算與面前的阻礙",
-          "link": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"
+          "text": "TIME 總編輯親寫：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
+          "link": "https://time.com/article/2026/12/08/dario-amodei-person-of-the-year-2026-sam-jacobs/"
+        },
+        {
+          "text": "你送的禮物洩漏了什麼？TIME 談禮物背後透露的送禮者特質",
+          "link": "https://time.com/article/2026/12/24/what-your-gifts-say-about-you/"
         }
       ]
     },
