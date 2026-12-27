@@ -37,10 +37,6 @@
       "title": "新鮮事",
       "items": [
         {
-          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
-          "link": "https://freenet.org"
-        },
-        {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
         },
@@ -68,16 +64,16 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$3,986",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261227/"
+          "text": "台北 → 馬尼拉 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$3,986",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261227/"
+          "text": "高雄 → 東京 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
         },
         {
-          "text": "台北 → 香港 來回 NT$4,413",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261227/"
+          "text": "台北桃園 → 濟州 來回 NT$4,435",
+          "link": "https://the-frequent-traveler.com.tw/jpkr-fare-deals-20261224/"
         },
         {
           "text": "即時排行看桌面 FlightRadar 面板。",
@@ -286,43 +282,43 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Umbrella at the Station 車站的那把傘",
+          "text": "📖 每日小故事 Daily Story — The Clock That Was Seven Minutes Slow 慢七分鐘的鐘",
           "link": null
         },
         {
-          "text": "Every evening at six, Mr. Lin walked to the small train station near his house. He was not going anywhere. He only liked to watch people come home. Students ran with heavy bags. Workers talked on their phones. Mothers held the hands of sleepy children. Mr. Lin sat on the same bench, drank warm tea from his bottle, and smiled at nobody in particular.",
+          "text": "Old Mr. Chen repaired clocks in a small shop at the end of the street. For forty years, people brought him clocks that had stopped, clocks that ran too fast, and clocks that rang at the wrong hour. He always listened first. \"Every clock has its own temper,\" he said. \"You must hear it before you touch it.\"",
           "link": null
         },
         {
-          "text": "One rainy evening, he saw a young woman standing under the roof of the station. She had no umbrella. Her shoes were already wet, and she kept looking at the sky, as if the rain might stop if she waited politely. Mr. Lin opened his own umbrella, a large dark blue one, and said, \"Take this. I live very close.\" She shook her head. \"How will I give it back?\" He laughed. \"Leave it here tomorrow. Umbrellas know the way.\"",
+          "text": "One winter morning, a young woman came in with a wooden clock wrapped in a towel. \"It was my grandfather's,\" she said. \"It stopped the day he died, three years ago. I do not want it to tell the right time. I only want to hear it tick again.\" Mr. Chen nodded slowly. He understood that some clocks are not for time. They are for memory.",
           "link": null
         },
         {
-          "text": "The next evening, the blue umbrella was standing beside his bench. There was a small note tied to it: \"Thank you. I got home dry.\" Mr. Lin read the note twice. Then he left the umbrella by the bench again, just in case someone else needed it. He told himself it was only for one more day.",
+          "text": "He worked on it for two weeks. The gears were dirty, one spring was weak, and a tiny screw was missing. He made a new screw by hand, the way his own teacher had taught him long ago. When he finally wound the clock, it ticked softly, like a small heart remembering how to beat. But it ran seven minutes slow, no matter what he did.",
           "link": null
         },
         {
-          "text": "But the umbrella began to travel. Some evenings it was gone. Some evenings it came back with a different note. \"Sorry, I kept it two days. My baby was sick.\" \"I used it to walk my father to the clinic.\" \"It is a good umbrella. It does not turn inside out.\" Once, it returned with a small bag of oranges hanging from the handle. Another time, someone had repaired a loose part with careful stitches.",
+          "text": "While he worked, the young woman visited the shop twice. The first time, she only stood at the door and watched. The second time, she brought two cups of hot soy milk and sat on the small stool by the counter. She told him about her grandfather's garden, his terrible singing, and the way he peeled oranges in one long piece of skin. Mr. Chen listened with his hands still moving. In forty years, he had learned that people rarely come to a clock shop only for a clock.",
           "link": null
         },
         {
-          "text": "Mr. Lin never saw most of the people who borrowed it. He only read their short notes and imagined their rainy walks home. The station staff began to call it \"the station umbrella.\" A cleaner put a small sign on the wall: \"Borrow if you need it. Bring it back when you can.\" Nobody signed a form. Nobody paid money. Yet the umbrella kept coming back, month after month.",
+          "text": "On the last day, he cleaned the wooden case with a soft cloth. Inside the back panel, he found something he had not noticed before: pencil marks, year after year, with small notes beside them. \"Granddaughter born.\" \"First day of school.\" \"She can ride a bicycle now.\" The old man had been writing his family's life inside the clock, where nobody would see it. Mr. Chen closed the panel gently, as if closing the door of a room where someone was sleeping.",
           "link": null
         },
         {
-          "text": "In winter, Mr. Lin caught a bad cold and stayed home for two weeks. When he finally returned to the station, thinner and slower, he found the blue umbrella by his bench. Three notes were tied to it. \"We missed you.\" \"Are you well now?\" \"The bench looked empty.\" He sat down and held the umbrella with both hands. For a long time, he could not drink his tea.",
+          "text": "Mr. Chen sat and listened to the slow ticking. He could replace more parts. He could make it perfect. But the young woman had not asked for perfect. She had asked for her grandfather's clock to live again. Perhaps seven minutes slow was exactly right. Her grandfather, she had told him, was never in a hurry. He always arrived a little late, smiling, with oranges in his bag.",
           "link": null
         },
         {
-          "text": "He had thought he was only lending an umbrella. In fact, he had been lending people a reason to be gentle with strangers. And they, without knowing his name, had been keeping an eye on an old man who sat alone every evening. The rain that day was soft. Mr. Lin opened the umbrella, not because he needed it, but because walking home under it felt like walking with many quiet friends.",
+          "text": "When she came back, Mr. Chen told her the truth. \"It ticks, but it is seven minutes slow. I can keep trying, or you can take it home like this.\" She held the clock close and listened. Her eyes filled with tears, and then she laughed. \"Seven minutes slow,\" she said. \"That is him. That is exactly him.\"",
           "link": null
         },
         {
-          "text": "On the first sunny day of spring, a schoolboy left the umbrella with a drawing instead of a note. The drawing showed a big blue umbrella, and under it, many small people standing close together, all of them dry, all of them smiling. Mr. Lin took the drawing home and put it on his wall, next to a photograph of his late wife. \"Look,\" he said to the photograph. \"Our family got bigger.\"",
+          "text": "That evening, Mr. Chen closed his shop a little early. He walked home slowly, without checking the time. The street lights came on one by one. He thought about all the clocks he had fixed, and all the people who had carried them in like small, silent family members. He had spent his life making time accurate. Only now did he see that his real work had been different. He had been giving people back the sound of someone they loved.",
           "link": null
         },
         {
-          "text": "Now, if you pass that station on a rainy evening, you may see a dark blue umbrella by the bench. Take it if you need it. Bring it back when you can. And if you have a moment, leave a note. Somewhere nearby, an old man is drinking warm tea, reading your words, and feeling that the world is still a kind place.",
+          "text": "At home, his own clock on the wall was five minutes fast. It had been fast for years, and he had never bothered to fix it. He made tea, sat down, and listened to it tick. Five minutes fast, seven minutes slow — perhaps every home keeps its own time, and that is not a mistake. That is how a house remembers who lives in it.",
           "link": null
         },
         {
@@ -330,47 +326,47 @@
           "link": null
         },
         {
-          "text": "每天傍晚六點，林先生會走到家附近的小火車站。他哪裡也不去，只是喜歡看人們回家。學生背著沉重的包跑過，上班族講著電話，媽媽牽著想睡的孩子。林先生坐在同一張長椅上，喝著保溫瓶裡的熱茶，對著空氣微笑。",
+          "text": "老陳先生在街尾的一間小店裡修鐘。四十年來，人們拿來停掉的鐘、走太快的鐘、整點亂響的鐘。他總是先聽。「每座鐘都有自己的脾氣，」他說，「動手之前，要先聽它說話。」",
           "link": null
         },
         {
-          "text": "一個下雨的傍晚，他看見一位年輕女子站在車站屋簷下。她沒有傘，鞋子已經濕了，一直望著天空，好像只要有禮貌地等，雨就會停。林先生打開自己那把深藍色的大傘，說：「拿去吧，我住得很近。」她搖頭：「我要怎麼還你？」他笑了：「明天放在這裡就好，傘自己認得路。」",
+          "text": "一個冬天的早晨，一位年輕女子抱著一座用毛巾包著的木鐘進來。「這是我爺爺的，」她說，「他在三年前過世那天，它就停了。我不要求它走得準，我只想再聽見它滴答的聲音。」陳先生慢慢點頭。他懂，有些鐘不是為了報時，是為了記憶。",
           "link": null
         },
         {
-          "text": "第二天傍晚，那把藍傘立在他的長椅旁，上面綁著一張小紙條：「謝謝，我乾乾地到家了。」林先生把紙條讀了兩遍。然後他又把傘留在長椅邊，以防有人需要。他告訴自己，只再放一天就好。",
+          "text": "他修了兩個星期。齒輪髒了，一根發條變弱，還少了一顆小螺絲。他用手做了一顆新螺絲，就像很久以前他的師父教他的那樣。當他終於上好發條，鐘輕輕地滴答起來，像一顆小小的心臟想起了怎麼跳。可是無論他怎麼調，它就是慢七分鐘。",
           "link": null
         },
         {
-          "text": "但這把傘開始旅行。有些傍晚它不見了，有些傍晚它帶著不同的紙條回來。「抱歉，我借了兩天，我的寶寶生病了。」「我用它陪爸爸走到診所。」「這是把好傘，不會被風吹翻。」有一次，它回來時傘柄上掛著一小袋橘子。另一次，有人用細心的針線修好了鬆掉的地方。",
+          "text": "修理期間，年輕女子來了店裡兩次。第一次，她只是站在門口看。第二次，她帶了兩杯熱豆漿，坐在櫃檯邊的小凳子上。她講爺爺的菜園、他難聽的歌聲，還有他剝橘子總能剝出一整條完整的皮。陳先生手上不停，靜靜聽著。四十年來他學到一件事：人們走進鐘錶店，很少只是為了一座鐘。",
           "link": null
         },
         {
-          "text": "林先生從沒見過大多數借傘的人。他只讀他們短短的紙條，想像他們雨中回家的路。車站人員開始叫它「車站的傘」。一位清潔員在牆上貼了小牌子：「需要就借，能還時再還。」沒有人簽表單，沒有人付錢。可是這把傘一個月又一個月，總是回來。",
+          "text": "最後一天，他用軟布擦拭木製鐘殼。在背板內側，他發現了之前沒注意到的東西：一年又一年的鉛筆記號，旁邊有小小的字。「孫女出生。」「上小學第一天。」「她會騎腳踏車了。」老人把一家人的生活寫在鐘裡面，寫在沒有人會看見的地方。陳先生輕輕合上背板，像關上一間有人正在睡覺的房門。",
           "link": null
         },
         {
-          "text": "冬天，林先生重感冒，在家休息了兩週。當他終於回到車站，人瘦了、步子慢了，他發現藍傘就在長椅旁，上面綁著三張紙條。「我們想你。」「你好一點了嗎？」「長椅看起來空空的。」他坐下來，雙手握著傘。好長一段時間，他喝不下茶。",
+          "text": "陳先生坐著聽那緩慢的滴答聲。他可以換更多零件，可以讓它完美。可是年輕女子要的不是完美，她要的是爺爺的鐘重新活過來。也許慢七分鐘剛剛好。她說過，爺爺從來不趕時間，總是晚一點到，笑著，袋子裡裝著橘子。",
           "link": null
         },
         {
-          "text": "他以為自己只是借出一把傘。事實上，他借給人們的，是一個對陌生人溫柔的理由。而他們，在不知道他名字的情況下，一直默默留意著這個每晚獨坐的老人。那天的雨很柔。林先生打開傘，不是因為需要，而是因為撐著它走回家，像是和許多安靜的朋友一起走。",
+          "text": "她回來取鐘時，陳先生說了實話：「它會走了，但慢七分鐘。我可以繼續試，或者妳就這樣帶回家。」她把鐘抱近，靜靜聽著。她的眼睛濕了，然後笑了。「慢七分鐘，」她說，「這就是他，這完全就是他。」",
           "link": null
         },
         {
-          "text": "現在，如果你在雨天的傍晚經過那個車站，你可能會在長椅旁看見一把深藍色的傘。需要就拿去，能還時再還。如果你有一點時間，留張紙條吧。附近某處，一位老人正喝著熱茶，讀著你的字，覺得這個世界仍然是個溫柔的地方。",
+          "text": "那天傍晚，陳先生提早一點關店。他慢慢走回家，沒有看時間。路燈一盞一盞亮起來。他想著自己修過的所有鐘，和那些把鐘像小小沉默的家人一樣抱進來的人。他一輩子都在讓時間準確，直到現在才看見，他真正的工作其實不同——他是把人們所愛之人的聲音，還給他們。",
           "link": null
         },
         {
-          "text": "春天第一個晴天，一個小學生還傘時留下的不是紙條，而是一幅畫。畫裡有一把大大的藍傘，傘下站著許多小小的人，靠得很近，每個人都乾乾的，每個人都在笑。林先生把畫帶回家，貼在牆上亡妻的照片旁邊。「你看，」他對照片說，「我們的家人變多了。」",
+          "text": "回到家，他牆上自己的鐘快了五分鐘。它快了好多年，他從來懶得修。他泡了茶，坐下來，聽它滴答。快五分鐘，慢七分鐘——也許每個家都有自己的時間，那不是錯誤。那是一間房子記得誰住在裡面的方式。",
           "link": null
         },
         {
-          "text": "💡 重點單字：platform 月台／borrow 借用／stranger 陌生人／repair 修理／gentle 溫柔的",
+          "text": "💡 重點單字：repair 修理／gear 齒輪／memory 記憶／accurate 準確的／hurry 匆忙",
           "link": null
         },
         {
-          "text": "🤔 想一想：你生活裡有沒有一把「車站的傘」——一樣你願意借出去、不急著收回，卻慢慢把陌生人連起來的東西？",
+          "text": "🤔 想一想：你家裡有沒有一樣東西「不準、不完美」，但你就是不想修好它，因為那正是某個人留下的樣子？",
           "link": null
         }
       ]
