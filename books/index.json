@@ -41,6 +41,12 @@
           "title": "《連結》哈拉瑞 第6章〈新成員──電腦與印刷機不同之處〉",
           "file": "books/nexus/chapter-06.json",
           "date": "2026-12-26"
+        },
+        {
+          "n": 7,
+          "title": "《連結》哈拉瑞 第7章〈不停歇──網路監控無所不在〉",
+          "file": "books/nexus/chapter-07.json",
+          "date": "2026-12-27"
         }
       ]
     }
