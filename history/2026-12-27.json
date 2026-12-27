@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 09:25",
+  "updatedAt": "2026-12-27 09:26",
   "sections": [
     {
       "id": "news",
@@ -228,28 +228,28 @@
       "title": "TIME 摘要",
       "items": [
         {
+          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴駐聯合國大使說已準備自衛、但仍推動外交",
+          "link": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+        },
+        {
           "text": "聯合國任命史上首位女性領導人——但只是暫時的，僵局之下先頂上",
           "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
         },
         {
-          "text": "俄烏首個聖誕停火協議生效，TIME 回顧它如何在攻擊聲中走到這一步",
-          "link": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/"
+          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
         },
         {
-          "text": "一位海軍上將與一位 CEO 聯名警告：AI 帶來的網路安全危機，我們付不起不防的代價",
-          "link": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/"
+          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
+          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
         },
         {
           "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
           "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
         },
         {
-          "text": "TIME 總編輯親寫：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
-          "link": "https://time.com/article/2026/12/08/dario-amodei-person-of-the-year-2026-sam-jacobs/"
-        },
-        {
-          "text": "你送的禮物洩漏了什麼？TIME 談禮物背後透露的送禮者特質",
-          "link": "https://time.com/article/2026/12/24/what-your-gifts-say-about-you/"
+          "text": "川普為什麼想取得紅十字會總部？TIME 解析他的盤算與面前的阻礙",
+          "link": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"
         }
       ]
     },
