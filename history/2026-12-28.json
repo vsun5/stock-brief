@@ -1,0 +1,379 @@
+{
+  "updatedAt": "2026-12-28 08:26",
+  "sections": [
+    {
+      "id": "news",
+      "icon": "📌",
+      "title": "今日要聞",
+      "items": [
+        {
+          "text": "12/28 盤前：開低震盪偏空，基準區間 37,650–38,100。台指期夜盤跌 299 點收 37,988、費半 -0.90%、台積電 ADR -0.50%；週末晶片法案又有「不簽不否決、自動生效」的新說法，夜盤還沒反映。",
+          "link": "https://inews.setn.com/news/1961968"
+        },
+        {
+          "text": "今天看：台積電守 2,100 元、加權站回 38,040 才談反彈延續；跌破 37,701（10 日線）再看 37,488。量能回 6,500 億元以上、櫃買不跟跌，才是真的有人接。",
+          "link": null
+        },
+        {
+          "text": "本週事件：12/28 下午 4 點 11 月景氣燈號；12/31 凌晨 FOMC 會議紀要、12/31 台股封關、1/1 休市、1/4 開紅盤。賣股款想今年入帳最晚 12/29 賣出。",
+          "link": "https://inews.setn.com/news/1962410"
+        }
+      ]
+    },
+    {
+      "id": "reminders",
+      "icon": "⏰",
+      "title": "提醒",
+      "items": [
+        {
+          "text": "LiveContainer 先擱置：660 帳號被 Apple 卡住、vsun5 在 iloader 裝不了，手機先丟一邊，Mac 主場照玩。503 的修法（Mac OS X 標頭）與路線都記著了，哪天想再戰不用重走。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "fresh",
+      "icon": "✨",
+      "title": "新鮮事",
+      "items": [
+        {
+          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
+          "link": "https://freenet.org"
+        },
+        {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        },
+        {
+          "link": "https://yearoftravel.com",
+          "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
+        },
+        {
+          "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
+          "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
+        },
+        {
+          "text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。",
+          "link": "https://github.com/MrKai77/Loop"
+        },
+        {
+          "text": "12/20：Spinn Radio — 3D 地球上 5 萬個電台，轉一下隨機降落一座城市聽當地廣播。",
+          "link": "https://spinnradio.com/guide"
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "icon": "✈️",
+      "title": "特價機票",
+      "items": [
+        {
+          "text": "台北 → 馬尼拉 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+        },
+        {
+          "text": "高雄 → 東京 來回 NT$4,098",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+        },
+        {
+          "text": "台北桃園 → 濟州 來回 NT$4,435",
+          "link": "https://the-frequent-traveler.com.tw/jpkr-fare-deals-20261224/"
+        },
+        {
+          "text": "即時排行看桌面 FlightRadar 面板。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "icon": "📖",
+      "title": "每日一章",
+      "items": [
+        {
+          "text": "《連結》哈拉瑞 第7章〈不停歇──網路監控無所不在〉",
+          "link": null
+        },
+        {
+          "text": "核心主張：人類一直活在被看的世界裡，官僚體制也一直想蒐集、分析全民資料——但過去監控從未滴水不漏。民主國家有法律擋，專制國家有技術擋：特工要睡覺、報告讀不完、檔案堆成紙海沒人看。電腦網路第一次同時拆掉這兩道牆：數位特工不用睡覺、不用薪水，還由我們自己花錢買、隨身帶著；演算法又能自己分析資料海洋、找出模式。監控因此從「特定時間、地點才遇到的事」，變成像水一樣包住生活、永遠開機的環境。",
+          "link": null
+        },
+        {
+          "text": "監控的兩面：秦朝官員想知道誰繳稅、誰謀反，教會想管人的私生活，企業想知道怎麼賣東西給你——蒐集祕密是為了控制。但同一套蒐集也是服務的前提：衛生、醫療、福利官員不知道你的用水、疾病、工作狀況，就幫不上忙。哈拉瑞不把監控簡化成純粹邪惡：好壞官僚都需要先「知道」，差別在知道多少、拿來做什麼、誰能制衡。",
+          "link": null
+        },
+        {
+          "text": "羅馬尼亞的故事——特工坐在旁邊十三年：1976年，電腦科學家約西費斯庫上班時，旁邊多了一個一言不發的陌生人，睜大眼睛看他一整天、默默做筆記；這一坐就是十三年，直到1989年共產政權垮台，他連對方名字都不知道。齊奧塞斯庫政權偏執到想蒐集全國兩千萬人的筆跡、註冊每一台打字機並存下打字樣本，連退休者都要「發明新表格」讓他們填。監控中心從十幾座擴到兩百多座，還有上千個流動竊聽裝置——野心是全面的，手段卻追不上。",
+          "link": null
+        },
+        {
+          "text": "為什麼做不到——人力的算術：要24小時盯住兩千萬人，大約需要四千萬名特工輪班，國安局只有約四萬人；於是再招四十萬名民間線人告發鄰居、朋友、家人。就算真盯得住，每天兩千萬份報告、一年七十三億份，誰來讀？紙海不會自己分析。還有更深的問題：特工監控人民，誰監視特工？獨裁者最不信任的正是自己的特工，間諜頭子叛逃後，高官將領被盯得比一般人更緊，祕密警察越壯大，越需要更多人監視自己人。",
+          "link": null
+        },
+        {
+          "text": "恐懼才是真正的武器：國安局與KGB的力量，不在真的全天候看見所有人，而在讓每個人相信「我可能正被看」，於是自己先管好自己。大部分言行其實躲過了注意，記進檔案的也常沒人讀——但只要不確定，自我審查就全天候運作。這一點今天依然成立，而且更便宜：不必真的看懂你，只要讓你覺得被看見、被評分，行為就會先改變。",
+          "link": null
+        },
+        {
+          "text": "我們成了自己的線人：當年特工不會跟進廁所、不會坐在床邊；智慧型手機會。看新聞、聊天、購物、付帳、叫車、看病、求職，幾乎所有活動都搬上網路，每一步都留下資料痕跡。就算不用手機，攝影機、麥克風、車牌辨識、基地台位置也無處不在。哈拉瑞的說法很刺：公民不但自願付錢買這些數位特工，還走到哪帶到哪，親手把原始資料交給網路。",
+          "link": null
+        },
+        {
+          "text": "分析的瓶頸也消失了：人類分析師每分鐘讀約250個英文字，輪班12小時、40年不休假，大約讀26億字；語言演算法每分鐘處理數百萬字，幾小時就讀完同樣的量，處理圖像、錄音、影片同樣遠超人類。更關鍵的是找模式的能力：它不只執行人訂的準則，還能自己創造新準則、自己判斷誰符合——例如誰算「疑似恐怖份子」。蒐集與分析這兩件過去做不到的事，現在同時做到了。",
+          "link": null
+        },
+        {
+          "text": "天網——用詮釋資料決定生死：約2014年起，美國國安局的「天網」系統分析巴基斯坦約5,500萬人的行動網路詮釋資料——通訊、行程、貼文形成的行為模式——評估每個人是恐怖份子的機率。前情報首長有一句名言，大意是他們依據詮釋資料殺人。哈拉瑞提醒兩層風險：一是演算法會誤判，把無辜者標成恐怖份子；二是「恐怖份子」的定義本身常是意識形態標籤，反對政權的人在蘇聯全是恐怖份子。演算法學到的，可能只是偏見，披上客觀的外衣。",
+          "link": null
+        },
+        {
+          "text": "模式辨識也能行善：同一套能力可以抓貪官、逃稅企業，預警飲水污染與疫情，辨識受虐的配偶與兒童。哈拉瑞明說他這章偏重危害，是為了平衡科技領袖已經講夠多的烏托邦預言——目標不是拒絕演算法，而是先看清新舊官僚的差別，才有機會既用其利、又控其害。讀這一章時記得這個前提：他是故意把天平往警告那邊壓。",
+          "link": null
+        },
+        {
+          "text": "數位官僚住進生活裡：過去的官僚在診所、警局、商場等你上門，互動有開始也有結束；數位官僚常伴左右，不斷觀察、分析。哈拉瑞用魚和水作比：人活在數位官僚之中，吸進呼出資料。健康照護、治安、企業操控都不再是偶爾遇到的事件，而是永遠存在的一部分——這正是章名「不停歇」的意思，不只是監視不停，是整個制度不再關機。",
+          "link": null
+        },
+        {
+          "text": "皮下的監控——眼睛先洩密：眼球運動、瞳孔與虹膜毫秒級的變化，電腦已經能常態蒐集分析。從眼動模式可推斷專心或分心、重細節或重全景、對新體驗的開放程度、專業水準（專家眼動有條理，新手漫無目的），甚至對眼前事物的好惡、政治到性的偏好、身體狀況與藥物使用。這些資料能提早發現藥物濫用與精神問題，也能催生史上最侵入性的極權——同一雙眼睛，兩種用途。",
+          "link": null
+        },
+        {
+          "text": "晶片植入大腦？先別怕錯對象：Neuralink等腦機介面把電極植入大腦，2023年獲准人體實驗、2024年初傳出首例植入。但哈拉瑞說這條路還很遠：植入侵入、昂貴、會被免疫系統攻擊，人類對大腦的理解連小鼠都沒摸透，遑論從腦活動讀出政治觀點。流行的陰謀論怕億萬富豪植晶片控制人類，卻弄錯對象——真正該擔心的是你用來讀陰謀論的那支手機：它知道你每天看福斯新聞40分鐘、CNN只看40秒，這比心率與杏仁體活躍度更能猜出你的立場。",
+          "link": null
+        },
+        {
+          "text": "但皮下監控的未來不能輕忽：等生物學知識累積、電腦分析了巨量身體資料，再與手機等工具結合，網路掌握的就不只是大致立場，而是精確知道什麼讓每個人憤怒、恐懼、歡愉。到那一步，它能預測並操縱感受，讓人「心甘情願」接受它推銷的產品、政客，甚至戰爭。操縱的最高境界不是強迫，是讓你以為那是自己的選擇。",
+          "link": null
+        },
+        {
+          "text": "隱私末日——例外變日常：最極端的監控先出現在緊急時期與特殊地點——疫情期間、占領區、新疆、喀什米爾、邊境。但哈拉瑞警告，AI監控正從例外狀態走進各地日常，倫敦、紐約也不例外。140多個國家申請護照要指紋、臉部或虹膜掃描；2023年全球監控攝影機超過十億部，平均約每八人一部，許多城市每平方公里超過一百部。後隱私年代不是預言，是正在站穩的現況。",
+          "link": null
+        },
+        {
+          "text": "暴亂份子無所遁形——2021年國會山莊：FBI追查1月6日襲擊者，用的不只是現場影片，還有社群貼文、車牌辨識、手機定位、既有資料庫交叉比對。有人戴口罩、不直播、用媽媽名下的手機，還是被認出來：演算法把當天影像對上他2017年護照照片，又發現他穿的獨特夾克出現在另一支YouTube影片裡，手機定位與車牌紀錄補齊行蹤。想躲，難的不是躲一雙眼睛，是躲開所有資料庫的交叉。",
+          "link": null
+        },
+        {
+          "text": "人臉辨識找失蹤兒——同一技術的另一面：中國三歲男童桂豪2009年被拐賣到1,500公里外，2019年演算法用他幼時照片模擬13歲容貌、比對監控影片，終於讓他回家；2023年又有兩名失蹤二十多年的孩子被這樣找回，印度也開始用來協尋失蹤兒童。丹麥足球俱樂部用人臉辨識擋足球流氓入場，還通過歐盟嚴格的資料保護審查。哈拉瑞把這些案例放在前面，是要讀者先承認：這技術真的能救人，問題從來不是技術本身。",
+          "link": null
+        },
+        {
+          "text": "AI助桀為虐——伊朗頭巾法：同一套系統落入另一種政權，結果完全不同。伊朗強制女性戴頭巾，道德警察人力不足、取締又引發反彈，2022年起把執法交給全國人臉辨識系統。2022年9月艾米尼因頭巾戴法被捕、死於拘留，引爆「女性、生命、自由」抗議；當局再用AI監控鎮壓，逾1.9萬人被捕、逾500人被殺。2023年系統自動對車內未戴頭巾的女性發簡訊警告——近百萬封警告、13萬多封停駛令、沒收2,000輛車——幾秒內完成，不可能有人類審查。懲罰還擴及停學、禁用銀行與大眾運輸，連沒要求員工戴頭巾的商家都被勒令停業。",
+          "link": null
+        },
+        {
+          "text": "監控不只來自國家：吃醋的配偶用便宜軟體就能建自己的婚姻獨裁——追蹤位置、對話、搜尋，甚至啟動對方手機鏡頭麥克風；家暴犯過半使用這類追蹤軟體。雇主盯員工的位置、如廁時間、每項任務耗時；企業盯顧客好惡，車輛把駕駛行為傳給保險演算法，好司機降保費、壞司機漲價。學者祖博夫稱這種商業體制為監控資本主義。國家、雇主、企業、配偶——監視者換了，結構相同。",
+          "link": null
+        },
+        {
+          "text": "點對點監控——我們互相打分數：Tripadvisor這類平台不買攝影機、不研發生物辨識，內容與工作全由幾億使用者自己完成，演算法只彙總評分再公布。好處真實：更容易找到好飯店餐廳。但半私人的關係消失了——小酒館裡的口角過去只有在場者知道，現在一則負評影響未來幾年成千上萬的客人。權力倒向顧客，服務業員工被丟到眾目睽睽之下；計程車、理髮店進來的客人，都帶著攝影機、麥克風與幾千名潛在觀眾。",
+          "link": null
+        },
+        {
+          "text": "社會信用——把名聲變成貨幣：金錢是點數系統，靠賣東西積點、買東西花點；但微笑、探望祖父母值多少錢，貨幣市場管不到，那是名聲市場——榮譽、地位、面子。名聲過去無法精確計算：騎士英勇作戰值10點還是100點？沒人目睹怎麼辦？這種不精確不是缺陷，是特色——行事高尚本應出於內在美德，不是算計回報。社會信用體系想做的，就是把名聲市場標準化：撿垃圾加10分、扶老人加20分、吵到鄰居扣15分，總分決定買票、大學、工作、約會、保費、量刑。",
+          "link": null
+        },
+        {
+          "text": "更令人窒息的控制：支持者說社會信用能打擊貪腐詐欺、建立信任；反對者說它抹殺隱私，讓生活變成永無止境的工作面試——大學派對喝茫、參加過示威、有個低分朋友，都可能在幾十年後的面試或判決被翻出來。過去名聲分領域：派對上搏朋友注意、面試面對老闆、回家看自己的影片，互不干擾，人還有「只屬於自己」的時刻，連猿類都珍惜放下競爭的休息。社會信用把所有競爭合併成一場永不結束的比拚，連在家、度假都像在百萬人面前登台。",
+          "link": null
+        },
+        {
+          "text": "永遠連線，永遠受監控：人類有生物週期——醒與睡、活動與休息；人類的網路也跟著關機：面試會結束、警察不巡邏24小時、股市週末休市，週五下午爆發戰爭，市場等週一才反應。電腦網路卻永遠開機，正逼人類走向永遠連線、永遠被監控的新生活。健康照護上或許是好事，極權下是災難；就算網路良性，永不停歇本身就剝奪斷開連結、好好放鬆的機會——生物永遠不休息，最後必然崩潰。",
+          "link": null
+        },
+        {
+          "text": "結論——資訊不等於真理：我們必須避免讓電腦網路完全控制社會，不只為了休息，更為了有機會修正網路裡累積的錯誤。網路若只不斷演進加速，錯誤會多到來不及找出修正。電腦能24小時蒐集前所未有的資料、用超人類效率找模式，但這不代表它理解的世界是真的——全面監控的系統，對世界與人類的理解可能極為扭曲。它可能不去發現真相，而是用龐大的力量創造一套新秩序，逼人類接受。監控解決了「看不見」，下一章要談的是「看錯了」怎麼辦。",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：\n1. 哈拉瑞說舊監控真正的力量是恐懼——讓人相信自己可能被看，就先自我審查。你每天用手機、看板、推歌系統，哪些時刻你會因為「可能被記錄、被評分」而改變行為？這種改變是讓你更自律，還是悄悄拿走了「只屬於自己」的時刻？\n2. 社會信用把名聲變成分數，Tripadvisor已經先把餐廳這樣做了。你給歌曲打的評價、百遍千遍分級，本質上也是把喜好量化——量化幫你記住真正愛的，還是會慢慢讓聽歌變成一場不能輸的比賽？分數該停在哪裡，才不侵蝕原本的快樂？\n3. 這章說網路永不停歇，而你的退休哲學是靜、簡、慢，最近還感覺球球讓生活快到「吞不下」。如果監控與連線不會自己慢下來，你打算用什麼具體方式保留「關機」的時間與空間？那個邊界，誰來守——你自己，還是要球球幫你守？",
+          "link": null
+        },
+        {
+          "text": "下一章：第8章〈易出錯──存在於電腦間的現實〉。當電腦看得見一切、卻可能看錯——它創造的現實，誰來修正？",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "icon": "🧠",
+      "title": "每日物理題",
+      "items": [
+        {
+          "text": "🧠 今日物理題（熱）：冬天洗澡，你把 50 公升的水從 20°C 加熱到 40°C。水的比熱是 4,200 J/(kg·°C)，1 公升水約 1 公斤。請問需要多少能量？換算成「度電」（1 度＝1 kWh＝3.6×10⁶ J）大約是幾度？",
+          "link": null
+        },
+        {
+          "text": "提示：先用 Q＝m×c×ΔT 算出焦耳，再除以 3.6×10⁶ 換成度。算完把算法丟聊天室，球球幫你驗算。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "recall",
+      "icon": "🔁",
+      "title": "昨日回想",
+      "items": [
+        {
+          "text": "先想想：① 昨天煞車題（60 km/h、反應 0.7 秒、減速度 6 m/s²）從看到障礙物到停下總共幾公尺？② 昨天車站傘故事的單字 platform／borrow／stranger／repair／gentle 是什麼意思？③ 昨天《連結》第6章〈新成員——電腦與印刷機不同之處〉講什麼？先想完再往下看。",
+          "link": null
+        },
+        {
+          "text": "答案：① 約 34.8 m——60 km/h＝16.7 m/s，反應距離 16.7×0.7≈11.7 m，煞車距離 16.7²÷(2×6)≈23.1 m，合計約 34.8 m。② platform 月台、borrow 借用、stranger 陌生人、repair 修理、gentle 溫柔的。③ 第6章：電腦不像印刷機只是複製資訊，它是會自己做決定的新成員；你留下的想法是「AI 給了我的生活一種新形式，但真正選擇這種生活的人，還是我」。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "🗞️",
+      "title": "TIME 摘要",
+      "items": [
+        {
+          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴駐聯合國大使說已準備自衛、但仍推動外交",
+          "link": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+        },
+        {
+          "text": "聯合國任命史上首位女性領導人——但只是暫時的，僵局之下先頂上",
+          "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
+        },
+        {
+          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+        },
+        {
+          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
+          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
+        },
+        {
+          "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
+          "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
+        },
+        {
+          "text": "川普為什麼想取得紅十字會總部？TIME 解析他的盤算與面前的阻礙",
+          "link": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"
+        }
+      ]
+    },
+    {
+      "id": "scorecard",
+      "icon": "🎯",
+      "title": "推理戰績",
+      "items": [
+        {
+          "text": "12/23 ❌ 打破：早上「開低偏空震盪」區間 38,350–38,900，實際收 37,271（-1,396）。方向對但跌勢嚴重低估，錯在沒料到利空疊加假期薄量時支撐一破就沒買盤接。",
+          "link": null
+        },
+        {
+          "text": "12/22 ❌ 打破：早上「高檔震盪略偏多」區間 39,500–40,000，實際收 38,667（-853）。錯在低估假期前買盤蒸發與獲利了結，空單沒退是警訊卻被偏多判斷蓋過。",
+          "link": null
+        },
+        {
+          "text": "12/21 ✅ 命中：早上「開高偏多、高檔震盪」區間 38,970–39,770，實際收 39,521（+1,083），收在區間內、站回月線。",
+          "link": null
+        },
+        {
+          "text": "玩法：每天早上球球給判斷與區間，收盤對答案記一筆。看的不是單日運氣，是推理系統的性格——哪種盤最容易錯。Sun 的倉位是 ETF 定期定額，分析純屬闖關娛樂。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "icon": "🌙",
+      "title": "每日小故事",
+      "items": [
+        {
+          "text": "📖 每日小故事 Daily Story — The Clock That Was Seven Minutes Slow 慢七分鐘的鐘",
+          "link": null
+        },
+        {
+          "text": "Old Mr. Chen repaired clocks in a small shop at the end of the street. For forty years, people brought him clocks that had stopped, clocks that ran too fast, and clocks that rang at the wrong hour. He always listened first. \"Every clock has its own temper,\" he said. \"You must hear it before you touch it.\"",
+          "link": null
+        },
+        {
+          "text": "One winter morning, a young woman came in with a wooden clock wrapped in a towel. \"It was my grandfather's,\" she said. \"It stopped the day he died, three years ago. I do not want it to tell the right time. I only want to hear it tick again.\" Mr. Chen nodded slowly. He understood that some clocks are not for time. They are for memory.",
+          "link": null
+        },
+        {
+          "text": "He worked on it for two weeks. The gears were dirty, one spring was weak, and a tiny screw was missing. He made a new screw by hand, the way his own teacher had taught him long ago. When he finally wound the clock, it ticked softly, like a small heart remembering how to beat. But it ran seven minutes slow, no matter what he did.",
+          "link": null
+        },
+        {
+          "text": "While he worked, the young woman visited the shop twice. The first time, she only stood at the door and watched. The second time, she brought two cups of hot soy milk and sat on the small stool by the counter. She told him about her grandfather's garden, his terrible singing, and the way he peeled oranges in one long piece of skin. Mr. Chen listened with his hands still moving. In forty years, he had learned that people rarely come to a clock shop only for a clock.",
+          "link": null
+        },
+        {
+          "text": "On the last day, he cleaned the wooden case with a soft cloth. Inside the back panel, he found something he had not noticed before: pencil marks, year after year, with small notes beside them. \"Granddaughter born.\" \"First day of school.\" \"She can ride a bicycle now.\" The old man had been writing his family's life inside the clock, where nobody would see it. Mr. Chen closed the panel gently, as if closing the door of a room where someone was sleeping.",
+          "link": null
+        },
+        {
+          "text": "Mr. Chen sat and listened to the slow ticking. He could replace more parts. He could make it perfect. But the young woman had not asked for perfect. She had asked for her grandfather's clock to live again. Perhaps seven minutes slow was exactly right. Her grandfather, she had told him, was never in a hurry. He always arrived a little late, smiling, with oranges in his bag.",
+          "link": null
+        },
+        {
+          "text": "When she came back, Mr. Chen told her the truth. \"It ticks, but it is seven minutes slow. I can keep trying, or you can take it home like this.\" She held the clock close and listened. Her eyes filled with tears, and then she laughed. \"Seven minutes slow,\" she said. \"That is him. That is exactly him.\"",
+          "link": null
+        },
+        {
+          "text": "That evening, Mr. Chen closed his shop a little early. He walked home slowly, without checking the time. The street lights came on one by one. He thought about all the clocks he had fixed, and all the people who had carried them in like small, silent family members. He had spent his life making time accurate. Only now did he see that his real work had been different. He had been giving people back the sound of someone they loved.",
+          "link": null
+        },
+        {
+          "text": "At home, his own clock on the wall was five minutes fast. It had been fast for years, and he had never bothered to fix it. He made tea, sat down, and listened to it tick. Five minutes fast, seven minutes slow — perhaps every home keeps its own time, and that is not a mistake. That is how a house remembers who lives in it.",
+          "link": null
+        },
+        {
+          "text": "【中文翻譯】",
+          "link": null
+        },
+        {
+          "text": "老陳先生在街尾的一間小店裡修鐘。四十年來，人們拿來停掉的鐘、走太快的鐘、整點亂響的鐘。他總是先聽。「每座鐘都有自己的脾氣，」他說，「動手之前，要先聽它說話。」",
+          "link": null
+        },
+        {
+          "text": "一個冬天的早晨，一位年輕女子抱著一座用毛巾包著的木鐘進來。「這是我爺爺的，」她說，「他在三年前過世那天，它就停了。我不要求它走得準，我只想再聽見它滴答的聲音。」陳先生慢慢點頭。他懂，有些鐘不是為了報時，是為了記憶。",
+          "link": null
+        },
+        {
+          "text": "他修了兩個星期。齒輪髒了，一根發條變弱，還少了一顆小螺絲。他用手做了一顆新螺絲，就像很久以前他的師父教他的那樣。當他終於上好發條，鐘輕輕地滴答起來，像一顆小小的心臟想起了怎麼跳。可是無論他怎麼調，它就是慢七分鐘。",
+          "link": null
+        },
+        {
+          "text": "修理期間，年輕女子來了店裡兩次。第一次，她只是站在門口看。第二次，她帶了兩杯熱豆漿，坐在櫃檯邊的小凳子上。她講爺爺的菜園、他難聽的歌聲，還有他剝橘子總能剝出一整條完整的皮。陳先生手上不停，靜靜聽著。四十年來他學到一件事：人們走進鐘錶店，很少只是為了一座鐘。",
+          "link": null
+        },
+        {
+          "text": "最後一天，他用軟布擦拭木製鐘殼。在背板內側，他發現了之前沒注意到的東西：一年又一年的鉛筆記號，旁邊有小小的字。「孫女出生。」「上小學第一天。」「她會騎腳踏車了。」老人把一家人的生活寫在鐘裡面，寫在沒有人會看見的地方。陳先生輕輕合上背板，像關上一間有人正在睡覺的房門。",
+          "link": null
+        },
+        {
+          "text": "陳先生坐著聽那緩慢的滴答聲。他可以換更多零件，可以讓它完美。可是年輕女子要的不是完美，她要的是爺爺的鐘重新活過來。也許慢七分鐘剛剛好。她說過，爺爺從來不趕時間，總是晚一點到，笑著，袋子裡裝著橘子。",
+          "link": null
+        },
+        {
+          "text": "她回來取鐘時，陳先生說了實話：「它會走了，但慢七分鐘。我可以繼續試，或者妳就這樣帶回家。」她把鐘抱近，靜靜聽著。她的眼睛濕了，然後笑了。「慢七分鐘，」她說，「這就是他，這完全就是他。」",
+          "link": null
+        },
+        {
+          "text": "那天傍晚，陳先生提早一點關店。他慢慢走回家，沒有看時間。路燈一盞一盞亮起來。他想著自己修過的所有鐘，和那些把鐘像小小沉默的家人一樣抱進來的人。他一輩子都在讓時間準確，直到現在才看見，他真正的工作其實不同——他是把人們所愛之人的聲音，還給他們。",
+          "link": null
+        },
+        {
+          "text": "回到家，他牆上自己的鐘快了五分鐘。它快了好多年，他從來懶得修。他泡了茶，坐下來，聽它滴答。快五分鐘，慢七分鐘——也許每個家都有自己的時間，那不是錯誤。那是一間房子記得誰住在裡面的方式。",
+          "link": null
+        },
+        {
+          "text": "💡 重點單字：repair 修理／gear 齒輪／memory 記憶／accurate 準確的／hurry 匆忙",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：你家裡有沒有一樣東西「不準、不完美」，但你就是不想修好它，因為那正是某個人留下的樣子？",
+          "link": null
+        }
+      ]
+    }
+  ]
+}
