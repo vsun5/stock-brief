@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 08:45",
+  "updatedAt": "2026-12-28 09:24",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/28：NoModem — 12/17 才開的開源專案，把 US$5 的 ESP32-S3 的 Wi-Fi 無線電當軟體無線電用，硬是變成一支 4G LTE 手機：沒有 modem 晶片、沒有 SIM 卡（SIM 是一個檔案），還附一個只聽不發射的基地台掃描器；你玩 STM32 的應該會看得眼睛發亮（連線發射只能在實驗室，掃描器才是一般人能玩的）",
+          "link": "https://github.com/jonathanmuller/NoModem"
+        },
+        {
           "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
           "link": "https://freenet.org"
         },
@@ -68,12 +72,12 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$4,098",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+          "text": "台北 → 馬尼拉 來回 NT$3,985",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261228/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$4,098",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261224/"
+          "text": "高雄 → 東京 來回 NT$3,985",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261228/"
         },
         {
           "text": "台北桃園 → 濟州 來回 NT$4,435",
@@ -198,11 +202,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（熱）：冬天洗澡，你把 50 公升的水從 20°C 加熱到 40°C。水的比熱是 4,200 J/(kg·°C)，1 公升水約 1 公斤。請問需要多少能量？換算成「度電」（1 度＝1 kWh＝3.6×10⁶ J）大約是幾度？",
+          "text": "🧠 今日物理題（電／生活）：客廳一顆舊鎢絲燈泡 60 W，換成亮度差不多的 LED 燈泡只要 9 W。假設每天開 5 小時、一年 365 天、電費每度（1 kWh）NT$3，換 LED 一年大約省多少度電、多少錢？",
           "link": null
         },
         {
-          "text": "提示：先用 Q＝m×c×ΔT 算出焦耳，再除以 3.6×10⁶ 換成度。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：先算省下的功率（60−9 W），乘上一年總時數，再把 Wh 除以 1,000 換成度，最後乘 NT$3。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -213,11 +217,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天煞車題（60 km/h、反應 0.7 秒、減速度 6 m/s²）從看到障礙物到停下總共幾公尺？② 昨天車站傘故事的單字 platform／borrow／stranger／repair／gentle 是什麼意思？③ 昨天《連結》第6章〈新成員——電腦與印刷機不同之處〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天熱題（50 公升水從 20°C 加熱到 40°C）大約用了幾度電？② 昨天慢七分鐘的鐘故事，單字 repair／gear／memory／accurate／hurry 是什麼意思？③ 昨天《連結》第7章〈不停歇——網路監控無所不在〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 34.8 m——60 km/h＝16.7 m/s，反應距離 16.7×0.7≈11.7 m，煞車距離 16.7²÷(2×6)≈23.1 m，合計約 34.8 m。② platform 月台、borrow 借用、stranger 陌生人、repair 修理、gentle 溫柔的。③ 第6章：電腦不像印刷機只是複製資訊，它是會自己做決定的新成員；你留下的想法是「AI 給了我的生活一種新形式，但真正選擇這種生活的人，還是我」。",
+          "text": "答案：① 約 1.17 度——Q＝50×4,200×20＝4.2×10⁶ J，除以 3.6×10⁶ J/度 ≈ 1.17 度。② repair 修理、gear 齒輪、memory 記憶、accurate 準確的、hurry 匆忙。③ 第7章：電腦網路讓監控變得不停歇、無所不在，我們的一舉一動都被記錄下來，成為資訊網路的一部分。",
           "link": null
         }
       ]
@@ -228,20 +232,12 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴駐聯合國大使說已準備自衛、但仍推動外交",
+          "text": "川普說美國人比以往任何時候都富裕——TIME 拿最新經濟數據逐項檢驗這句話",
+          "link": "https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/"
+        },
+        {
+          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴說已準備自衛、但仍推動外交",
           "link": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
-        },
-        {
-          "text": "聯合國任命史上首位女性領導人——但只是暫時的，僵局之下先頂上",
-          "link": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/"
-        },
-        {
-          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
-          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
-        },
-        {
-          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
-          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
         },
         {
           "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
@@ -250,6 +246,14 @@
         {
           "text": "川普為什麼想取得紅十字會總部？TIME 解析他的盤算與面前的阻礙",
           "link": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"
+        },
+        {
+          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+        },
+        {
+          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
+          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
         }
       ]
     },
@@ -286,43 +290,39 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Clock That Was Seven Minutes Slow 慢七分鐘的鐘",
+          "text": "📖 每日小故事 Daily Story — The Seed That Waited 等待的種子",
           "link": null
         },
         {
-          "text": "Old Mr. Chen repaired clocks in a small shop at the end of the street. For forty years, people brought him clocks that had stopped, clocks that ran too fast, and clocks that rang at the wrong hour. He always listened first. \"Every clock has its own temper,\" he said. \"You must hear it before you touch it.\"",
+          "text": "When Mr. Lin retired, his daughter gave him a small packet of seeds. \"Tomatoes,\" she said. \"You always said you wanted a garden. Now you have time.\" Mr. Lin laughed. He had been an engineer for thirty-five years. He understood machines. He did not understand anything that refused to follow a schedule.",
           "link": null
         },
         {
-          "text": "One winter morning, a young woman came in with a wooden clock wrapped in a towel. \"It was my grandfather's,\" she said. \"It stopped the day he died, three years ago. I do not want it to tell the right time. I only want to hear it tick again.\" Mr. Chen nodded slowly. He understood that some clocks are not for time. They are for memory.",
+          "text": "He planted the seeds in a clay pot on his balcony. The packet said the seeds would sprout in seven to ten days. He watered them every morning at eight o'clock, exactly. He even wrote the date on a small white label and pushed it into the soil, the way he used to label cables and parts.",
           "link": null
         },
         {
-          "text": "He worked on it for two weeks. The gears were dirty, one spring was weak, and a tiny screw was missing. He made a new screw by hand, the way his own teacher had taught him long ago. When he finally wound the clock, it ticked softly, like a small heart remembering how to beat. But it ran seven minutes slow, no matter what he did.",
+          "text": "Ten days passed. Nothing. Fourteen days. Nothing. Mr. Lin checked the soil with his finger, moved the pot into more sunlight, then into less sunlight. He read three articles on the internet, and each one told him something different. One said the soil was too wet. One said it was too dry. One said he should simply wait.",
           "link": null
         },
         {
-          "text": "While he worked, the young woman visited the shop twice. The first time, she only stood at the door and watched. The second time, she brought two cups of hot soy milk and sat on the small stool by the counter. She told him about her grandfather's garden, his terrible singing, and the way he peeled oranges in one long piece of skin. Mr. Chen listened with his hands still moving. In forty years, he had learned that people rarely come to a clock shop only for a clock.",
+          "text": "On the twentieth day, he almost threw the pot away. His hand was already on it when he remembered something his mother used to say when he was a boy, impatient with everything: \"A seed is not late. You are only early.\" He put the pot back down. He made tea. He decided to give the seeds one more week, and in that week, he would not check the soil every hour like a man watching a pot of water.",
           "link": null
         },
         {
-          "text": "On the last day, he cleaned the wooden case with a soft cloth. Inside the back panel, he found something he had not noticed before: pencil marks, year after year, with small notes beside them. \"Granddaughter born.\" \"First day of school.\" \"She can ride a bicycle now.\" The old man had been writing his family's life inside the clock, where nobody would see it. Mr. Chen closed the panel gently, as if closing the door of a room where someone was sleeping.",
+          "text": "Something changed in that week, and it was not the seeds. Mr. Lin began to enjoy the mornings on the balcony. He noticed the neighbor's cat sleeping on the warm tiles. He noticed how the light moved across the wall, slow as a hand on a clock. He heard birds he had lived next to for twenty years and never really listened to. The pot sat there, doing nothing he could see, and somehow it had given him back his mornings.",
           "link": null
         },
         {
-          "text": "Mr. Chen sat and listened to the slow ticking. He could replace more parts. He could make it perfect. But the young woman had not asked for perfect. She had asked for her grandfather's clock to live again. Perhaps seven minutes slow was exactly right. Her grandfather, she had told him, was never in a hurry. He always arrived a little late, smiling, with oranges in his bag.",
+          "text": "On the twenty-sixth day, there was a green point in the soil, no bigger than the head of a pin. By the next morning it had two tiny leaves. Mr. Lin bent down close, the way he used to bend over a circuit board, and whispered, \"There you are.\" He felt a happiness out of all proportion to two small leaves, and he did not care.",
           "link": null
         },
         {
-          "text": "When she came back, Mr. Chen told her the truth. \"It ticks, but it is seven minutes slow. I can keep trying, or you can take it home like this.\" She held the clock close and listened. Her eyes filled with tears, and then she laughed. \"Seven minutes slow,\" she said. \"That is him. That is exactly him.\"",
+          "text": "The tomato plant grew slowly, then all at once. It needed a stick to lean on. It needed water, but not too much. One week insects came, and Mr. Lin, who once solved problems with diagrams, solved this one with a spray bottle of soapy water and patience. In late summer, the first tomato turned red. It was small and a little crooked. He cut it into slices, put a little salt on it, and ate it standing on the balcony. It tasted like sunlight and waiting.",
           "link": null
         },
         {
-          "text": "That evening, Mr. Chen closed his shop a little early. He walked home slowly, without checking the time. The street lights came on one by one. He thought about all the clocks he had fixed, and all the people who had carried them in like small, silent family members. He had spent his life making time accurate. Only now did he see that his real work had been different. He had been giving people back the sound of someone they loved.",
-          "link": null
-        },
-        {
-          "text": "At home, his own clock on the wall was five minutes fast. It had been fast for years, and he had never bothered to fix it. He made tea, sat down, and listened to it tick. Five minutes fast, seven minutes slow — perhaps every home keeps its own time, and that is not a mistake. That is how a house remembers who lives in it.",
+          "text": "His daughter visited that weekend and saw the plant, tall now, tied to its stick with red string. \"See?\" she said. \"You do have a green thumb.\" Mr. Lin shook his head. \"No,\" he said. \"The plant did all the work. I only learned not to hurry it.\" He gave her a small packet of seeds he had saved from the first tomato. \"Plant them,\" he said. \"And when nothing happens, make tea.\"",
           "link": null
         },
         {
@@ -330,47 +330,43 @@
           "link": null
         },
         {
-          "text": "老陳先生在街尾的一間小店裡修鐘。四十年來，人們拿來停掉的鐘、走太快的鐘、整點亂響的鐘。他總是先聽。「每座鐘都有自己的脾氣，」他說，「動手之前，要先聽它說話。」",
+          "text": "林先生退休時，女兒給了他一小包種子。「番茄，」她說，「你一直說想要一個菜園，現在你有時間了。」林先生笑了。他當了三十五年的工程師，懂機器，卻不懂任何不肯照時間表走的東西。",
           "link": null
         },
         {
-          "text": "一個冬天的早晨，一位年輕女子抱著一座用毛巾包著的木鐘進來。「這是我爺爺的，」她說，「他在三年前過世那天，它就停了。我不要求它走得準，我只想再聽見它滴答的聲音。」陳先生慢慢點頭。他懂，有些鐘不是為了報時，是為了記憶。",
+          "text": "他把種子種在陽台的一個陶盆裡。包裝上寫種子七到十天會發芽。他每天早上八點準時澆水，還在一張小白標籤上寫下日期，插進土裡，就像他以前替電線和零件貼標籤一樣。",
           "link": null
         },
         {
-          "text": "他修了兩個星期。齒輪髒了，一根發條變弱，還少了一顆小螺絲。他用手做了一顆新螺絲，就像很久以前他的師父教他的那樣。當他終於上好發條，鐘輕輕地滴答起來，像一顆小小的心臟想起了怎麼跳。可是無論他怎麼調，它就是慢七分鐘。",
+          "text": "十天過去，什麼都沒有。十四天，還是沒有。林先生用手指摸土，把盆子搬到陽光多一點的地方，又搬到少一點的地方。他在網路上讀了三篇文章，每篇講的都不一樣：一篇說土太濕，一篇說太乾，一篇說你只要等就好。",
           "link": null
         },
         {
-          "text": "修理期間，年輕女子來了店裡兩次。第一次，她只是站在門口看。第二次，她帶了兩杯熱豆漿，坐在櫃檯邊的小凳子上。她講爺爺的菜園、他難聽的歌聲，還有他剝橘子總能剝出一整條完整的皮。陳先生手上不停，靜靜聽著。四十年來他學到一件事：人們走進鐘錶店，很少只是為了一座鐘。",
+          "text": "第二十天，他差點把盆子丟掉。手已經碰到盆子時，他想起小時候母親常對急躁的他說的話：「種子沒有遲到，是你太早。」他把盆子放回去，泡了茶，決定再給種子一個星期——而這一個星期，他不要像盯著一鍋水那樣，每小時都去檢查土壤。",
           "link": null
         },
         {
-          "text": "最後一天，他用軟布擦拭木製鐘殼。在背板內側，他發現了之前沒注意到的東西：一年又一年的鉛筆記號，旁邊有小小的字。「孫女出生。」「上小學第一天。」「她會騎腳踏車了。」老人把一家人的生活寫在鐘裡面，寫在沒有人會看見的地方。陳先生輕輕合上背板，像關上一間有人正在睡覺的房門。",
+          "text": "那一個星期裡，有些東西變了，但不是種子。林先生開始享受陽台上的早晨。他注意到鄰居的貓睡在溫暖的磁磚上，注意到陽光如何緩緩爬過牆面，慢得像鐘上的指針。他聽見了那些和他當了二十年鄰居、他卻從未真正聽過的鳥叫。那個盆子就坐在那裡，什麼看得見的事都沒做，卻不知怎麼地，把他的早晨還給了他。",
           "link": null
         },
         {
-          "text": "陳先生坐著聽那緩慢的滴答聲。他可以換更多零件，可以讓它完美。可是年輕女子要的不是完美，她要的是爺爺的鐘重新活過來。也許慢七分鐘剛剛好。她說過，爺爺從來不趕時間，總是晚一點到，笑著，袋子裡裝著橘子。",
+          "text": "第二十六天，土裡出現了一個綠點，不比針頭大。隔天早上，它長出了兩片小小的葉子。林先生彎下腰湊近，像他以前湊近電路板那樣，輕聲說：「你在這裡啊。」他感到一種和兩片小葉子完全不成比例的快樂，而他一點也不在意。",
           "link": null
         },
         {
-          "text": "她回來取鐘時，陳先生說了實話：「它會走了，但慢七分鐘。我可以繼續試，或者妳就這樣帶回家。」她把鐘抱近，靜靜聽著。她的眼睛濕了，然後笑了。「慢七分鐘，」她說，「這就是他，這完全就是他。」",
+          "text": "番茄苗先是慢慢長，然後一下子長得很快。它需要一根棍子靠著，需要水，但不能太多。有一週蟲子來了，林先生——這個以前用圖表解決問題的人——用一瓶肥皂水和耐心解決了它。夏末，第一顆番茄紅了。它小小的，有點歪。他把它切成片，撒一點鹽，站在陽台上吃掉。它嚐起來像陽光和等待。",
           "link": null
         },
         {
-          "text": "那天傍晚，陳先生提早一點關店。他慢慢走回家，沒有看時間。路燈一盞一盞亮起來。他想著自己修過的所有鐘，和那些把鐘像小小沉默的家人一樣抱進來的人。他一輩子都在讓時間準確，直到現在才看見，他真正的工作其實不同——他是把人們所愛之人的聲音，還給他們。",
+          "text": "那個週末女兒來訪，看見那株植物，已經長高了，用紅繩綁在棍子上。「你看，」她說，「你明明有綠手指。」林先生搖搖頭：「不，活兒都是植物做的，我只是學會了不催它。」他給了女兒一小包他從第一顆番茄留下的種子。「種下去，」他說，「什麼都沒發生的時候，就泡茶。」",
           "link": null
         },
         {
-          "text": "回到家，他牆上自己的鐘快了五分鐘。它快了好多年，他從來懶得修。他泡了茶，坐下來，聽它滴答。快五分鐘，慢七分鐘——也許每個家都有自己的時間，那不是錯誤。那是一間房子記得誰住在裡面的方式。",
+          "text": "💡 重點單字：seed 種子／sprout 發芽／soil 土壤／patient 有耐心的／hurry 催促、匆忙",
           "link": null
         },
         {
-          "text": "💡 重點單字：repair 修理／gear 齒輪／memory 記憶／accurate 準確的／hurry 匆忙",
-          "link": null
-        },
-        {
-          "text": "🤔 想一想：你家裡有沒有一樣東西「不準、不完美」，但你就是不想修好它，因為那正是某個人留下的樣子？",
+          "text": "🤔 想一想：你退休後，有沒有什麼事是「急不得」的——像種子一樣，你只能澆水、等待，然後它自己長出來？",
           "link": null
         }
       ]
