@@ -47,6 +47,12 @@
           "title": "《連結》哈拉瑞 第7章〈不停歇──網路監控無所不在〉",
           "file": "books/nexus/chapter-07.json",
           "date": "2026-12-27"
+        },
+        {
+          "n": 8,
+          "title": "《連結》哈拉瑞 第8章〈易出錯──存在於電腦間的現實〉",
+          "file": "books/nexus/chapter-08.json",
+          "date": "2026-12-28"
         }
       ]
     }
