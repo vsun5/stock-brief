@@ -53,6 +53,12 @@
           "title": "《連結》哈拉瑞 第8章〈易出錯──存在於電腦間的現實〉",
           "file": "books/nexus/chapter-08.json",
           "date": "2026-12-28"
+        },
+        {
+          "n": 9,
+          "title": "《連結》哈拉瑞 第9章〈民主制度──我們還能對話嗎？〉",
+          "file": "books/nexus/chapter-09.json",
+          "date": "2026-12-29"
         }
       ]
     }
