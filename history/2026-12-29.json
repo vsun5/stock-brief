@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 08:44",
+  "updatedAt": "2026-12-29 09:24",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/29：The Wisdom Table — 一位 80 歲、修禪六十年、自稱不會寫程式的裁縫師，在 iPad 上跟 Claude 聊了幾個月做出來的網站：丟一個人生問題，選最多十位智者（佛陀、蘇格拉底、馬可·奧理略、安寧病房護士、你阿嬤……共 90 多位）圍一桌一起回答，還會彼此點頭或輕輕不同意；免費、無帳號、無廣告，回答是 AI 依他們的思想想像的、不是原話。他 12/16 貼上 Hacker News 衝到 500 多分，兩週來了 25,000 人——用說的做工具這件事，你不孤單",
+          "link": "https://wisdomtable.ai/"
+        },
+        {
           "text": "12/28：NoModem — 12/17 才開的開源專案，把 US$5 的 ESP32-S3 的 Wi-Fi 無線電當軟體無線電用，硬是變成一支 4G LTE 手機：沒有 modem 晶片、沒有 SIM 卡（SIM 是一個檔案），還附一個只聽不發射的基地台掃描器；你玩 STM32 的應該會看得眼睛發亮（連線發射只能在實驗室，掃描器才是一般人能玩的）",
           "link": "https://github.com/jonathanmuller/NoModem"
         },
@@ -59,10 +63,6 @@
         {
           "text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。",
           "link": "https://github.com/MrKai77/Loop"
-        },
-        {
-          "text": "12/20：Spinn Radio — 3D 地球上 5 萬個電台，轉一下隨機降落一座城市聽當地廣播。",
-          "link": "https://spinnradio.com/guide"
         }
       ]
     },
@@ -230,11 +230,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（電／生活）：客廳一顆舊鎢絲燈泡 60 W，換成亮度差不多的 LED 燈泡只要 9 W。假設每天開 5 小時、一年 365 天、電費每度（1 kWh）NT$3，換 LED 一年大約省多少度電、多少錢？",
+          "text": "🧠 今日物理題（力／生活）：假設你體重 65 公斤，爬樓梯上五樓，每層樓高 3 公尺，總共升高 15 公尺，重力加速度 g＝9.8 m/s²。你對抗重力做了多少功（焦耳）？如果爬完花了 60 秒，平均功率大約是幾瓦（W）？",
           "link": null
         },
         {
-          "text": "提示：先算省下的功率（60−9 W），乘上一年總時數，再把 Wh 除以 1,000 換成度，最後乘 NT$3。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：功 W＝m×g×h；功率 P＝功÷時間。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -245,11 +245,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天熱題（50 公升水從 20°C 加熱到 40°C）大約用了幾度電？② 昨天慢七分鐘的鐘故事，單字 repair／gear／memory／accurate／hurry 是什麼意思？③ 昨天《連結》第7章〈不停歇——網路監控無所不在〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天電題（60W 鎢絲燈換 9W LED、每天開 5 小時）一年大約省幾度電、多少錢？② 昨天等待的種子故事，單字 seed／sprout／soil／patient／hurry 是什麼意思？③ 昨天《連結》第8章〈易出錯──存在於電腦間的現實〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 1.17 度——Q＝50×4,200×20＝4.2×10⁶ J，除以 3.6×10⁶ J/度 ≈ 1.17 度。② repair 修理、gear 齒輪、memory 記憶、accurate 準確的、hurry 匆忙。③ 第7章：電腦網路讓監控變得不停歇、無所不在，我們的一舉一動都被記錄下來，成為資訊網路的一部分。",
+          "text": "答案：① 約 93 度、NT$279——省 51W×5 小時×365 天＝93,075 Wh≈93 度，×NT$3≈NT$279。② seed 種子、sprout 發芽、soil 土壤、patient 有耐心的、hurry 催促。③ 第8章：電腦會犯錯不稀奇，危險的是它已成為推動歷史的行為者；資訊網路常常不是在找真相，而是在創造秩序——它獎勵什麼、懲罰什麼，就把人塑造成什麼。",
           "link": null
         }
       ]
@@ -260,28 +260,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "川普說美國人比以往任何時候都富裕——TIME 拿最新經濟數據逐項檢驗這句話",
-          "link": "https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/"
+          "text": "民主黨誓言牽制川普對古巴動武，但 TIME 直言他們手上的選項其實有限",
+          "link": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
         },
         {
-          "text": "古巴警告美國不要入侵：川普權衡軍事行動，古巴說已準備自衛、但仍推動外交",
-          "link": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
+          "text": "川普為美國打擊古巴找理由，同時警告古巴不要報復",
+          "link": "https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/"
+        },
+        {
+          "text": "2027 年最受期待的 45 部電視劇——新的一年先把片單排好",
+          "link": "https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/"
+        },
+        {
+          "text": "新年別只想明年，想十年後：把十年後的生活想得越具體，越看得見現在看不見的可能",
+          "link": "https://time.com/article/2026/12/26/this-new-year-think-a-decade-ahead/"
+        },
+        {
+          "text": "《哈利波特》影集導演 Mark Mylod 回答 TIME 的提問——這個魔法世界要怎麼重拍",
+          "link": "https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/"
         },
         {
           "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
           "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
-        },
-        {
-          "text": "川普為什麼想取得紅十字會總部？TIME 解析他的盤算與面前的阻礙",
-          "link": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/"
-        },
-        {
-          "text": "TIME 總編輯說明：為什麼選 Anthropic 的 Dario Amodei 為 2026 年度風雲人物",
-          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
-        },
-        {
-          "text": "2026 年逝世知名人物回顧——一年將盡，TIME 逐一記下離開的人",
-          "link": "https://time.com/article/2026/12/25/in-memoriam-notable-deaths-of-2026/"
         }
       ]
     },
@@ -322,43 +322,39 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Seed That Waited 等待的種子",
+          "text": "📖 每日小故事 Daily Story — The Music in the Air 空氣裡的音樂",
           "link": null
         },
         {
-          "text": "When Mr. Lin retired, his daughter gave him a small packet of seeds. \"Tomatoes,\" she said. \"You always said you wanted a garden. Now you have time.\" Mr. Lin laughed. He had been an engineer for thirty-five years. He understood machines. He did not understand anything that refused to follow a schedule.",
+          "text": "Every evening at six, Old Chen took the same bus home from the park, and every evening the driver, a young woman named A-mei, nodded at him in the mirror. They had never spoken. He knew her only by her careful driving and the small red knot of string hanging by her seat, for luck.",
           "link": null
         },
         {
-          "text": "He planted the seeds in a clay pot on his balcony. The packet said the seeds would sprout in seven to ten days. He watered them every morning at eight o'clock, exactly. He even wrote the date on a small white label and pushed it into the soil, the way he used to label cables and parts.",
+          "text": "One rainy Tuesday, the bus was almost empty. At the last stop before the river, a girl of about ten climbed up, soaked to the skin, holding a violin case against her chest like a shield. She sat two rows ahead of Old Chen and began, very quietly, to cry.",
           "link": null
         },
         {
-          "text": "Ten days passed. Nothing. Fourteen days. Nothing. Mr. Lin checked the soil with his finger, moved the pot into more sunlight, then into less sunlight. He read three articles on the internet, and each one told him something different. One said the soil was too wet. One said it was too dry. One said he should simply wait.",
+          "text": "A-mei glanced in the mirror. She did not ask the girl where she was going. Instead, at the next red light, she reached over and turned on the radio, low. An old song came out, slow and warm, the kind Old Chen had danced to when his wife was still alive. The girl's shoulders stopped shaking. She listened with her whole body, the way children do.",
           "link": null
         },
         {
-          "text": "On the twentieth day, he almost threw the pot away. His hand was already on it when he remembered something his mother used to say when he was a boy, impatient with everything: \"A seed is not late. You are only early.\" He put the pot back down. He made tea. He decided to give the seeds one more week, and in that week, he would not check the soil every hour like a man watching a pot of water.",
+          "text": "\"My teacher said I have no feeling,\" the girl said suddenly, to no one. \"She said I play the notes, but the music is not there.\" Old Chen leaned forward. He had repaired radios for forty years. He knew about things that had all the right parts and still made no sound.",
           "link": null
         },
         {
-          "text": "Something changed in that week, and it was not the seeds. Mr. Lin began to enjoy the mornings on the balcony. He noticed the neighbor's cat sleeping on the warm tiles. He noticed how the light moved across the wall, slow as a hand on a clock. He heard birds he had lived next to for twenty years and never really listened to. The pot sat there, doing nothing he could see, and somehow it had given him back his mornings.",
+          "text": "\"May I tell you a secret?\" he said. \"A radio does not make music. It only catches what is already in the air. People are the same. The feeling is not something you put in. It is something you stop blocking.\" The girl turned around and stared at him. \"How do I stop?\" she asked.",
           "link": null
         },
         {
-          "text": "On the twenty-sixth day, there was a green point in the soil, no bigger than the head of a pin. By the next morning it had two tiny leaves. Mr. Lin bent down close, the way he used to bend over a circuit board, and whispered, \"There you are.\" He felt a happiness out of all proportion to two small leaves, and he did not care.",
+          "text": "\"Play one song for somebody,\" he said. \"Not for a teacher. Not for a prize. For a person.\" The bus rolled over the bridge. The rain had softened. A-mei, without a word, pulled into the empty stop by the river park, turned off the engine, and opened the door to the wet, shining evening. \"Five minutes,\" she said. \"I need to stretch my legs.\"",
           "link": null
         },
         {
-          "text": "The tomato plant grew slowly, then all at once. It needed a stick to lean on. It needed water, but not too much. One week insects came, and Mr. Lin, who once solved problems with diagrams, solved this one with a spray bottle of soapy water and patience. In late summer, the first tomato turned red. It was small and a little crooked. He cut it into slices, put a little salt on it, and ate it standing on the balcony. It tasted like sunlight and waiting.",
+          "text": "The girl stood on the pavement under the shelter, opened her case, and lifted the violin. Her first notes were thin and unsure. Then she looked at Old Chen, sitting by the open door with his hands folded, listening the way he used to listen to his wife hum in the kitchen, and something in her face changed. The song she played was the old one from the radio. She missed two notes. It did not matter at all.",
           "link": null
         },
         {
-          "text": "By autumn there were more tomatoes than one man could eat, so Mr. Lin carried a small basket downstairs and left tomatoes at his neighbors' doors. The woman on the third floor, who had lived there for years without a word, knocked one evening with a jar of pickled vegetables. \"For the tomatoes,\" she said, a little shyly. They stood in the doorway talking for ten minutes about gardens, children, and the price of eggs. Mr. Lin went back inside smiling. A five-dollar packet of seeds had done what twenty years of living in the same building had not.",
-          "link": null
-        },
-        {
-          "text": "His daughter visited that weekend and saw the plant, tall now, tied to its stick with red string. \"See?\" she said. \"You do have a green thumb.\" Mr. Lin shook his head. \"No,\" he said. \"The plant did all the work. I only learned not to hurry it.\" He gave her a small packet of seeds he had saved from the first tomato. \"Plant them,\" he said. \"And when nothing happens, make tea.\"",
+          "text": "When she finished, nobody clapped. A-mei simply said, \"Again tomorrow?\" and the girl laughed through her tears and nodded. Old Chen rode the rest of the way home smiling at the window. That night he took his wife's photograph from the shelf and told her about the bus, the rain, and the music that had been in the air all along, waiting for someone to stop blocking it.",
           "link": null
         },
         {
@@ -366,47 +362,43 @@
           "link": null
         },
         {
-          "text": "林先生退休時，女兒給了他一小包種子。「番茄，」她說，「你一直說想要一個菜園，現在你有時間了。」林先生笑了。他當了三十五年的工程師，懂機器，卻不懂任何不肯照時間表走的東西。",
+          "text": "每天傍晚六點，老陳從公園搭同一班公車回家，每天司機——一位叫阿美的年輕女子——都會在後照鏡裡對他點點頭。他們從沒說過話。他只認得她開車的謹慎，和她座位旁掛著的那個求平安的紅繩結。",
           "link": null
         },
         {
-          "text": "他把種子種在陽台的一個陶盆裡。包裝上寫種子七到十天會發芽。他每天早上八點準時澆水，還在一張小白標籤上寫下日期，插進土裡，就像他以前替電線和零件貼標籤一樣。",
+          "text": "一個下雨的星期二，公車幾乎是空的。在過河前的最後一站，一個約十歲的女孩爬上車，渾身濕透，把小提琴盒抱在胸前像一面盾牌。她坐在老陳前面兩排，開始很安靜地哭。",
           "link": null
         },
         {
-          "text": "十天過去，什麼都沒有。十四天，還是沒有。林先生用手指摸土，把盆子搬到陽光多一點的地方，又搬到少一點的地方。他在網路上讀了三篇文章，每篇講的都不一樣：一篇說土太濕，一篇說太乾，一篇說你只要等就好。",
+          "text": "阿美瞄了一眼後照鏡。她沒有問女孩要去哪裡。相反地，在下一個紅燈，她伸手把收音機打開，聲音放得很低。一首老歌流出來，緩慢而溫暖，是老陳妻子還在世時他們跳過舞的那種歌。女孩的肩膀不再抖了。她用整個身體聽，像孩子那樣。",
           "link": null
         },
         {
-          "text": "第二十天，他差點把盆子丟掉。手已經碰到盆子時，他想起小時候母親常對急躁的他說的話：「種子沒有遲到，是你太早。」他把盆子放回去，泡了茶，決定再給種子一個星期——而這一個星期，他不要像盯著一鍋水那樣，每小時都去檢查土壤。",
+          "text": "「我老師說我沒有感情，」女孩突然說，對著空氣說。「她說我拉得出音符，但音樂不在那裡。」老陳往前傾。他修了四十年收音機。他懂那種零件都對、卻發不出聲音的東西。",
           "link": null
         },
         {
-          "text": "那一個星期裡，有些東西變了，但不是種子。林先生開始享受陽台上的早晨。他注意到鄰居的貓睡在溫暖的磁磚上，注意到陽光如何緩緩爬過牆面，慢得像鐘上的指針。他聽見了那些和他當了二十年鄰居、他卻從未真正聽過的鳥叫。那個盆子就坐在那裡，什麼看得見的事都沒做，卻不知怎麼地，把他的早晨還給了他。",
+          "text": "「我可以告訴你一個秘密嗎？」他說。「收音機不製造音樂，它只是抓住已經在空氣裡的東西。人也一樣。感情不是你放進去的東西，是你停止阻擋的東西。」女孩轉過身瞪著他。「那我要怎麼停止？」她問。",
           "link": null
         },
         {
-          "text": "第二十六天，土裡出現了一個綠點，不比針頭大。隔天早上，它長出了兩片小小的葉子。林先生彎下腰湊近，像他以前湊近電路板那樣，輕聲說：「你在這裡啊。」他感到一種和兩片小葉子完全不成比例的快樂，而他一點也不在意。",
+          "text": "「為某個人拉一首歌，」他說。「不是為老師，不是為獎品，是為一個人。」公車駛過橋。雨變小了。阿美一句話也沒說，把車停進河濱公園旁的空站，熄了引擎，打開車門，門外是濕潤發亮的傍晚。「五分鐘，」她說，「我需要伸伸腿。」",
           "link": null
         },
         {
-          "text": "番茄苗先是慢慢長，然後一下子長得很快。它需要一根棍子靠著，需要水，但不能太多。有一週蟲子來了，林先生——這個以前用圖表解決問題的人——用一瓶肥皂水和耐心解決了它。夏末，第一顆番茄紅了。它小小的，有點歪。他把它切成片，撒一點鹽，站在陽台上吃掉。它嚐起來像陽光和等待。",
+          "text": "女孩站在候車亭下的騎樓邊，打開琴盒，舉起小提琴。最初幾個音又薄又不確定。然後她看著老陳——他坐在敞開的車門邊，雙手交疊，用他以前聽妻子在廚房哼歌的方式聽著——她臉上有什麼東西變了。她拉的是收音機裡那首老歌。她拉錯了兩個音。一點關係都沒有。",
           "link": null
         },
         {
-          "text": "到了秋天，番茄多到一個人吃不完，林先生提著小籃子下樓，把番茄放在鄰居門口。三樓那位住了多年、從沒說過話的太太，某天傍晚敲門，帶來一罐醃菜。「謝謝你的番茄，」她有點不好意思地說。他們站在門口聊了十分鐘，聊菜園、孩子、蛋價。林先生笑著回到屋裡。一包五塊錢的種子，做到了在同一棟樓住二十年沒做到的事。",
+          "text": "她拉完時，沒有人鼓掌。阿美只是說：「明天再來一次？」女孩含著眼淚笑了，點點頭。老陳一路笑著看窗外回家。那天晚上，他把妻子的照片從架上拿下來，告訴她公車、雨，和那首一直都在空氣裡、等著有人停止阻擋它的音樂。",
           "link": null
         },
         {
-          "text": "那個週末女兒來訪，看見那株植物，已經長高了，用紅繩綁在棍子上。「你看，」她說，「你明明有綠手指。」林先生搖搖頭：「不，活兒都是植物做的，我只是學會了不催它。」他給了女兒一小包他從第一顆番茄留下的種子。「種下去，」他說，「什麼都沒發生的時候，就泡茶。」",
+          "text": "💡 重點單字：soaked 濕透的／shield 盾牌／block 阻擋／pavement 人行道／shelter 遮蔽處、候車亭",
           "link": null
         },
         {
-          "text": "💡 重點單字：seed 種子／sprout 發芽／soil 土壤／patient 有耐心的／hurry 催促、匆忙",
-          "link": null
-        },
-        {
-          "text": "🤔 想一想：你退休後，有沒有什麼事是「急不得」的——像種子一樣，你只能澆水、等待，然後它自己長出來？",
+          "text": "🤔 想一想：你聽歌的時候，有沒有哪一首是「不用用力、它自己進來」的？那種時候，你通常在做什麼？",
           "link": null
         }
       ]
