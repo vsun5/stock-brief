@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 08:44",
+  "updatedAt": "2026-12-30 09:25",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/30：2027 公共領域日 — 後天 1/1 起，1931 年的作品在美國滿 95 年版權、正式變成大家的：卓別林《城市之光》、1931 版《科學怪人》和《德古拉》、賽珍珠《大地》、還有歌〈As Time Goes By〉〈All of Me〉〈Mood Indigo〉（詞曲版權到期，錄音是另一回事）；達利那幅融化的時鐘也是 1931 年的。每年元旦都有一整年的文化被「還給大家」，今年這批特別星光熠熠",
+          "link": "https://getaugre.com/blog/public-domain-day-2027"
+        },
+        {
           "text": "12/29：The Wisdom Table — 一位 80 歲、修禪六十年、自稱不會寫程式的裁縫師，在 iPad 上跟 Claude 聊了幾個月做出來的網站：丟一個人生問題，選最多十位智者（佛陀、蘇格拉底、馬可·奧理略、安寧病房護士、你阿嬤……共 90 多位）圍一桌一起回答，還會彼此點頭或輕輕不同意；免費、無帳號、無廣告，回答是 AI 依他們的思想想像的、不是原話。他 12/16 貼上 Hacker News 衝到 500 多分，兩週來了 25,000 人——用說的做工具這件事，你不孤單",
           "link": "https://wisdomtable.ai/"
         },
@@ -59,10 +63,6 @@
         {
           "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
           "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
-        },
-        {
-          "text": "12/21：Loop — macOS 開源視窗管理，環形選單甩窗到半邊/角落，還能把視窗藏到螢幕邊。",
-          "link": "https://github.com/MrKai77/Loop"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$3,985",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261228/"
+          "text": "台北 → 馬尼拉 來回 NT$3,802",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$3,985",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261228/"
+          "text": "高雄 → 東京 來回 NT$3,802",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
         },
         {
-          "text": "台北桃園 → 濟州 來回 NT$4,435",
-          "link": "https://the-frequent-traveler.com.tw/jpkr-fare-deals-20261224/"
+          "text": "台北 → 香港 來回 NT$4,360",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
         },
         {
           "text": "即時排行看桌面 FlightRadar 面板。",
@@ -198,11 +198,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（力／生活）：假設你體重 65 公斤，爬樓梯上五樓，每層樓高 3 公尺，總共升高 15 公尺，重力加速度 g＝9.8 m/s²。你對抗重力做了多少功（焦耳）？如果爬完花了 60 秒，平均功率大約是幾瓦（W）？",
+          "text": "🧠 今日物理題（熱／生活）：你家的電熱水壺功率 1,500 W，裝了 1 公升水（約 1 公斤），水溫 25°C，要燒到 100°C。水的比熱 4,200 J/(kg·°C)，假設熱量有 90% 真正進到水裡、10% 散掉。大約要燒幾分鐘？",
           "link": null
         },
         {
-          "text": "提示：功 W＝m×g×h；功率 P＝功÷時間。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：先用 Q＝m×c×ΔT 算需要的焦耳；壺的有效功率＝1,500×0.9 W；時間＝Q÷有效功率，算出秒再換成分鐘。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -213,11 +213,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天電題（60W 鎢絲燈換 9W LED、每天開 5 小時）一年大約省幾度電、多少錢？② 昨天等待的種子故事，單字 seed／sprout／soil／patient／hurry 是什麼意思？③ 昨天《連結》第8章〈易出錯──存在於電腦間的現實〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天力題（65 公斤爬五樓、升高 15 公尺、花 60 秒）對抗重力做了多少功、平均功率幾瓦？② 昨天空氣裡的音樂故事，單字 soaked／shield／block／pavement／shelter 是什麼意思？③ 昨天《連結》第9章〈民主制度──我們還能對話嗎？〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 93 度、NT$279——省 51W×5 小時×365 天＝93,075 Wh≈93 度，×NT$3≈NT$279。② seed 種子、sprout 發芽、soil 土壤、patient 有耐心的、hurry 催促。③ 第8章：電腦會犯錯不稀奇，危險的是它已成為推動歷史的行為者；資訊網路常常不是在找真相，而是在創造秩序——它獎勵什麼、懲罰什麼，就把人塑造成什麼。",
+          "text": "答案：① 約 9,555 J、159 W——功＝65×9.8×15＝9,555 J，功率＝9,555÷60≈159 W。② soaked 濕透的、shield 盾牌、block 阻擋、pavement 人行道、shelter 遮蔽處／候車亭。③ 第9章：民主靠自我修正活著，但監控、黑箱演算法和機器人對話正在侵蝕它；守得住靠善意、去中心化、互惠，還有讓人休息的空間。",
           "link": null
         }
       ]
@@ -228,28 +228,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "民主黨誓言牽制川普對古巴動武，但 TIME 直言他們手上的選項其實有限",
-          "link": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
+          "link": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+          "text": "民主黨排了場 AI 重磅聽證會：Musk、Altman、Amodei、Zuckerberg 等五位科技巨頭 2/9 將到國會作證，談 AI 監管"
         },
         {
-          "text": "川普為美國打擊古巴找理由，同時警告古巴不要報復",
-          "link": "https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/"
+          "link": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/",
+          "text": "川普打擊古巴，共和黨自家人反應分歧——有人批評、有人要求更多說明、也有人讚許"
         },
         {
-          "text": "2027 年最受期待的 45 部電視劇——新的一年先把片單排好",
-          "link": "https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/"
+          "link": "https://time.com/article/2026/12/29/americans-us-cuba-strike-attack-polls/",
+          "text": "早期民調顯示，多數美國人不支持美國打擊古巴"
         },
         {
-          "text": "新年別只想明年，想十年後：把十年後的生活想得越具體，越看得見現在看不見的可能",
-          "link": "https://time.com/article/2026/12/26/this-new-year-think-a-decade-ahead/"
+          "link": "https://time.com/article/2026/12/29/why-is-it-so-hard-for-americans-to-take-time-off-/",
+          "text": "為什麼美國人這麼難休假？TIME 探討請假文化背後的壓力"
         },
         {
-          "text": "《哈利波特》影集導演 Mark Mylod 回答 TIME 的提問——這個魔法世界要怎麼重拍",
-          "link": "https://time.com/article/2026/12/25/mark-mylod-harry-potter-tv-show-interview-jk-rowling/"
+          "link": "https://time.com/article/2026/12/28/grading-2026-ai-predictions/",
+          "text": "TIME 回頭給自己 2026 年的 AI 預測打分數——猜對了幾題、錯在哪"
         },
         {
-          "text": "2026 年 AI 的「意外主角」盤點——資安、數學、資料中心等領域冒出的關鍵人物",
-          "link": "https://time.com/article/2026/12/23/ai-main-characters-2026/"
+          "link": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/",
+          "text": "2027 年最受期待的電影清單——新的一年先把片單排好"
         }
       ]
     },
@@ -294,47 +294,47 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Music in the Air 空氣裡的音樂",
+          "text": "📖 每日小故事 Daily Story — The Extra Chair 多出來的一把椅子",
           "link": null
         },
         {
-          "text": "Every evening at six, Old Chen took the same bus home from the park, and every evening the driver, a young woman named A-mei, nodded at him in the mirror. They had never spoken. He knew her only by her careful driving and the small red knot of string hanging by her seat, for luck.",
+          "text": "When Mr. Lin retired, he bought a small folding chair and carried it to the river park every morning. He always set it in the same place, under the banyan tree, facing the water. Then he took out a second chair, unfolded it beside his own, and left it empty.",
           "link": null
         },
         {
-          "text": "One rainy Tuesday, the bus was almost empty. At the last stop before the river, a girl of about ten climbed up, soaked to the skin, holding a violin case against her chest like a shield. She sat two rows ahead of Old Chen and began, very quietly, to cry.",
+          "text": "People asked about the empty chair. \"For my wife,\" he said. \"She liked this view.\" His wife had died three years before. Some people nodded kindly. Some thought it was sad. Mr. Lin did not mind. He drank his tea, watched the egrets, and went home at ten.",
           "link": null
         },
         {
-          "text": "A-mei glanced in the mirror. She did not ask the girl where she was going. Instead, at the next red light, she reached over and turned on the radio, low. An old song came out, slow and warm, the kind Old Chen had danced to when his wife was still alive. The girl's shoulders stopped shaking. She listened with her whole body, the way children do.",
+          "text": "One morning a young man with a laptop sat down on the empty chair without asking. He was on a video call, talking fast about deadlines. Mr. Lin said nothing. When the call ended, the young man finally noticed the old man beside him. \"Oh! Sorry. Was this seat taken?\"",
           "link": null
         },
         {
-          "text": "\"My teacher said I have no feeling,\" the girl said suddenly, to no one. \"She said I play the notes, but the music is not there.\" Old Chen leaned forward. He had repaired radios for forty years. He knew about things that had all the right parts and still made no sound.",
+          "text": "\"It was,\" said Mr. Lin, \"but she doesn't mind. She always liked company.\" The young man blinked. Then, slowly, he understood. He closed his laptop. For a while they both watched the river, and the silence between them was not uncomfortable at all.",
           "link": null
         },
         {
-          "text": "\"May I tell you a secret?\" he said. \"A radio does not make music. It only catches what is already in the air. People are the same. The feeling is not something you put in. It is something you stop blocking.\" The girl turned around and stared at him. \"How do I stop?\" she asked.",
+          "text": "The next day the young man came back, this time with two cups of coffee. \"I quit my job yesterday,\" he said. \"Well, not quit. I asked for a month off. My boss said yes. I don't know what to do with a month.\" Mr. Lin accepted the coffee. \"Sit,\" he said. \"That's a start.\"",
           "link": null
         },
         {
-          "text": "\"Play one song for somebody,\" he said. \"Not for a teacher. Not for a prize. For a person.\" The bus rolled over the bridge. The rain had softened. A-mei, without a word, pulled into the empty stop by the river park, turned off the engine, and opened the door to the wet, shining evening. \"Five minutes,\" she said. \"I need to stretch my legs.\"",
+          "text": "After that, the empty chair began to have guests. A nurse finishing her night shift sat there and fell asleep for twenty minutes, and nobody woke her. A grandmother with a basket of oranges sat there and told Mr. Lin about her grandson in Canada. A boy whose kite was stuck in the banyan tree sat there to cry, and Mr. Lin helped him pull the string until the kite came free.",
           "link": null
         },
         {
-          "text": "The girl stood on the pavement under the shelter, opened her case, and lifted the violin. Her first notes were thin and unsure. Then she looked at Old Chen, sitting by the open door with his hands folded, listening the way he used to listen to his wife hum in the kitchen, and something in her face changed. The song she played was the old one from the radio. She missed two notes. It did not matter at all.",
+          "text": "Mr. Lin started bringing a third chair. Then a small thermos of extra tea. The place under the banyan tree became a quiet little station where tired people stopped, the way trains stop, not because the journey is over but because everyone needs a pause.",
           "link": null
         },
         {
-          "text": "For a moment the only sound was the rain dripping from the shelter roof. Then a man with a wet newspaper under his arm, who had been waiting without a word, took off his cap and held it against his chest. An old woman with a basket of oranges nodded slowly, as if the song had been played for her too. Perhaps it had. That is the strange thing about music: you can give it to one person, and somehow everyone nearby receives it as well.",
+          "text": "One evening his daughter visited and saw the chairs by the door. \"Dad,\" she said gently, \"are you still setting a chair for Mom?\" Mr. Lin thought about it. \"At first, yes,\" he said. \"Now I think she would be annoyed if I kept it empty. She always said an empty chair is just furniture. A chair with someone in it is a conversation.\"",
           "link": null
         },
         {
-          "text": "\"My teacher never looks like that when I play,\" the girl whispered, putting the violin away with great care. \"Your teacher is listening for mistakes,\" Old Chen said. \"Tonight we were listening for you. There is a difference, and your hands know it before your head does.\" She zipped the case shut, then, after a second, unzipped it again just to check the bow was safe, the way you check on something you love.",
+          "text": "His daughter laughed, and then she cried a little, and then she laughed again. The next morning she came to the park before work and sat in the second chair herself. She told her father about a problem at her office, and he listened the way he listened to the river, without rushing to fix anything.",
           "link": null
         },
         {
-          "text": "Nobody clapped. A-mei simply said, \"Again tomorrow?\" and the girl laughed through her tears and nodded. Old Chen rode the rest of the way home smiling at the window. That night he took his wife's photograph from the shelf and told her about the bus, the rain, and the music that had been in the air all along, waiting for someone to stop blocking it.",
+          "text": "Now there are four chairs under the banyan tree, and sometimes five. Mr. Lin still arrives first, still faces the water, still leaves one seat open. He says it is not really his chair to give. It belongs to whoever needs to sit down today, and to the woman who taught him that nobody should have to watch the river alone.",
           "link": null
         },
         {
@@ -342,51 +342,51 @@
           "link": null
         },
         {
-          "text": "每天傍晚六點，老陳從公園搭同一班公車回家，每天司機——一位叫阿美的年輕女子——都會在後照鏡裡對他點點頭。他們從沒說過話。他只認得她開車的謹慎，和她座位旁掛著的那個求平安的紅繩結。",
+          "text": "林先生退休後，買了一張小折疊椅，每天早上帶去河濱公園。他總是把它放在同一個地方，榕樹下，面對著水。然後他拿出第二張椅子，在自己旁邊打開，空著。",
           "link": null
         },
         {
-          "text": "一個下雨的星期二，公車幾乎是空的。在過河前的最後一站，一個約十歲的女孩爬上車，渾身濕透，把小提琴盒抱在胸前像一面盾牌。她坐在老陳前面兩排，開始很安靜地哭。",
+          "text": "有人問那張空椅子。「給我太太的，」他說，「她喜歡這個景色。」他太太三年前過世了。有些人善意地點點頭，有些人覺得這很悲傷。林先生不在意。他喝他的茶，看白鷺鷥，十點回家。",
           "link": null
         },
         {
-          "text": "阿美瞄了一眼後照鏡。她沒有問女孩要去哪裡。相反地，在下一個紅燈，她伸手把收音機打開，聲音放得很低。一首老歌流出來，緩慢而溫暖，是老陳妻子還在世時他們跳過舞的那種歌。女孩的肩膀不再抖了。她用整個身體聽，像孩子那樣。",
+          "text": "一天早上，一個帶著筆電的年輕人沒問就坐在那張空椅子上。他在視訊通話，飛快地談著截止期限。林先生什麼也沒說。通話結束後，年輕人終於注意到旁邊的老人。「啊！對不起，這個位子有人嗎？」",
           "link": null
         },
         {
-          "text": "「我老師說我沒有感情，」女孩突然說，對著空氣說。「她說我拉得出音符，但音樂不在那裡。」老陳往前傾。他修了四十年收音機。他懂那種零件都對、卻發不出聲音的東西。",
+          "text": "「本來有，」林先生說，「但她不介意。她一向喜歡有人陪。」年輕人眨了眨眼。然後，慢慢地，他懂了。他闔上筆電。有一陣子，他們兩個人一起看著河，兩人之間的沉默一點也不尷尬。",
           "link": null
         },
         {
-          "text": "「我可以告訴你一個秘密嗎？」他說。「收音機不製造音樂，它只是抓住已經在空氣裡的東西。人也一樣。感情不是你放進去的東西，是你停止阻擋的東西。」女孩轉過身瞪著他。「那我要怎麼停止？」她問。",
+          "text": "隔天年輕人又來了，這次帶了兩杯咖啡。「我昨天辭職了，」他說。「嗯，不是辭職。我請了一個月的假。老闆答應了。我不知道一個月要做什麼。」林先生接過咖啡。「坐著，」他說，「這是個開始。」",
           "link": null
         },
         {
-          "text": "「為某個人拉一首歌，」他說。「不是為老師，不是為獎品，是為一個人。」公車駛過橋。雨變小了。阿美一句話也沒說，把車停進河濱公園旁的空站，熄了引擎，打開車門，門外是濕潤發亮的傍晚。「五分鐘，」她說，「我需要伸伸腿。」",
+          "text": "從那以後，那張空椅子開始有客人。一位剛下夜班的護理師坐在那裡睡了二十分鐘，沒有人吵醒她。一位提著一籃橘子的阿嬤坐在那裡，跟林先生講她在加拿大的孫子。一個風箏卡在榕樹上的男孩坐在那裡哭，林先生幫他拉線，直到風箏脫困。",
           "link": null
         },
         {
-          "text": "女孩站在候車亭下的騎樓邊，打開琴盒，舉起小提琴。最初幾個音又薄又不確定。然後她看著老陳——他坐在敞開的車門邊，雙手交疊，用他以前聽妻子在廚房哼歌的方式聽著——她臉上有什麼東西變了。她拉的是收音機裡那首老歌。她拉錯了兩個音。一點關係都沒有。",
+          "text": "林先生開始帶第三張椅子。然後是一個裝著多餘茶水的小保溫瓶。榕樹下那個地方變成了一個安靜的小站，疲倦的人在那裡停下，像火車停靠一樣——不是因為旅程結束，而是因為每個人都需要一個暫停。",
           "link": null
         },
         {
-          "text": "有一瞬間，唯一的聲音是雨從候車亭屋頂滴下來的聲音。然後一個腋下夾著濕報紙、一直默默等車的男人，摘下帽子抱在胸前。一位提著一籃橘子的老太太緩緩點頭，好像這首歌也是為她拉的。也許真的是。音樂奇怪的地方就在這裡：你可以把它給一個人，而附近的每個人不知怎麼地也都收到了。",
+          "text": "一天晚上，他女兒來訪，看見門邊的椅子。「爸，」她輕聲說，「你還在幫媽留椅子嗎？」林先生想了想。「一開始是，」他說。「現在我想，如果我一直讓它空著，她會生氣。她總是說，空椅子只是家具，有人坐的椅子才是一場對話。」",
           "link": null
         },
         {
-          "text": "「我拉琴的時候，我老師從來不會露出那種表情，」女孩一邊小心翼翼收琴一邊小聲說。「你老師在聽錯誤，」老陳說，「今晚我們在聽你。這不一樣，而且你的手比你的頭先知道。」她拉上琴盒拉鍊，停了一秒，又拉開檢查弓有沒有放好——像檢查一件你心愛的東西那樣。",
+          "text": "他女兒笑了，然後哭了一點，然後又笑了。隔天早上，她上班前來到公園，自己坐在第二張椅子上。她跟父親講辦公室的一個問題，他用他聽河的方式聽著，不急著修好任何事。",
           "link": null
         },
         {
-          "text": "沒有人鼓掌。阿美只是說：「明天再來一次？」女孩含著眼淚笑了，點點頭。老陳一路笑著看窗外回家。那天晚上，他把妻子的照片從架上拿下來，告訴她公車、雨，和那首一直都在空氣裡、等著有人停止阻擋它的音樂。",
+          "text": "現在榕樹下有四張椅子，有時五張。林先生還是第一個到，還是面對著水，還是留一個位子空著。他說那其實不是他的椅子、不是他能給的。它屬於今天需要坐下來的人，也屬於那個教他「沒有人應該獨自看河」的女人。",
           "link": null
         },
         {
-          "text": "💡 重點單字：soaked 濕透的／shield 盾牌／block 阻擋／pavement 人行道／shelter 遮蔽處、候車亭",
+          "text": "💡 重點單字：folding chair 折疊椅／egret 白鷺鷥／deadline 截止期限／thermos 保溫瓶／pause 暫停、停頓",
           "link": null
         },
         {
-          "text": "🤔 想一想：你聽歌的時候，有沒有哪一首是「不用用力、它自己進來」的？那種時候，你通常在做什麼？",
+          "text": "🤔 想一想：你生活裡有沒有一張「空椅子」——一個留給某個人、或某種可能的位置？它現在是空著，還是開始有人坐了？",
           "link": null
         }
       ]
