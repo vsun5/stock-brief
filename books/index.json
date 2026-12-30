@@ -59,6 +59,12 @@
           "title": "《連結》哈拉瑞 第9章〈民主制度──我們還能對話嗎？〉",
           "file": "books/nexus/chapter-09.json",
           "date": "2026-12-29"
+        },
+        {
+          "n": 10,
+          "title": "《連結》哈拉瑞 第10章〈極權主義──權力歸於演算法？〉",
+          "file": "books/nexus/chapter-10.json",
+          "date": "2026-12-30"
         }
       ]
     }
