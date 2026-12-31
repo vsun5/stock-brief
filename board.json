@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 08:44",
+  "updatedAt": "2026-12-31 09:24",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "12/31：GitHub Wrapped 2026 — 跨年這天正好玩：輸入 GitHub 帳號（不用登入、只讀公開資料），它把你 2026 年的 commits、最長連續天數、最忙的月份、星星和常用語言做成一支像 Spotify Wrapped 的小故事，最後還有一張卡可以存下來。你今年在 GitHub 上留下的足跡，今天看剛剛好",
+          "link": "https://git-wrapped.com/github-wrapped-2026"
+        },
+        {
           "text": "12/30：2027 公共領域日 — 後天 1/1 起，1931 年的作品在美國滿 95 年版權、正式變成大家的：卓別林《城市之光》、1931 版《科學怪人》和《德古拉》、賽珍珠《大地》、還有歌〈As Time Goes By〉〈All of Me〉〈Mood Indigo〉（詞曲版權到期，錄音是另一回事）；達利那幅融化的時鐘也是 1931 年的。每年元旦都有一整年的文化被「還給大家」，今年這批特別星光熠熠",
           "link": "https://getaugre.com/blog/public-domain-day-2027"
         },
@@ -59,10 +63,6 @@
         {
           "link": "https://yearoftravel.com",
           "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
-        },
-        {
-          "text": "12/22：Holmvarv — 瀏覽器裡開斯德哥爾摩真實街道，117 公里路、Cruise 自動駕駛配北歐音樂，免費兜風",
-          "link": "https://holmvarv.fikamon.chatgpt.site/grand-tour"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$3,802",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
+          "text": "台北 → 馬尼拉 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$3,802",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
+          "text": "高雄 → 東京 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
         },
         {
-          "text": "台北 → 香港 來回 NT$4,360",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261230/"
+          "text": "台北 → 香港 來回 NT$4,374",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
         },
         {
           "text": "即時排行看桌面 FlightRadar 面板。",
@@ -214,11 +214,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（熱／生活）：你家的電熱水壺功率 1,500 W，裝了 1 公升水（約 1 公斤），水溫 25°C，要燒到 100°C。水的比熱 4,200 J/(kg·°C)，假設熱量有 90% 真正進到水裡、10% 散掉。大約要燒幾分鐘？",
+          "text": "🧠 今日物理題（電／生活）：家裡電壓 110 V，一條迴路的斷路器上限是 15 A。你同時開吹風機（1,200 W）和電鍋（800 W），總電流大約是幾安培？會不會超過 15 A、讓斷路器跳掉？",
           "link": null
         },
         {
-          "text": "提示：先用 Q＝m×c×ΔT 算需要的焦耳；壺的有效功率＝1,500×0.9 W；時間＝Q÷有效功率，算出秒再換成分鐘。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：電流 I＝功率 P÷電壓 V。先把兩台的功率加起來，再除以 110。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -229,11 +229,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天力題（65 公斤爬五樓、升高 15 公尺、花 60 秒）對抗重力做了多少功、平均功率幾瓦？② 昨天空氣裡的音樂故事，單字 soaked／shield／block／pavement／shelter 是什麼意思？③ 昨天《連結》第9章〈民主制度──我們還能對話嗎？〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天熱題（1,500 W 熱水壺燒 1 公升水、25°C→100°C、效率 90%）大約要燒幾分鐘？② 昨天多出來的一把椅子故事，單字 folding chair／egret／deadline／thermos／pause 是什麼意思？③ 昨天《連結》第10章〈極權主義──權力歸於演算法？〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 9,555 J、159 W——功＝65×9.8×15＝9,555 J，功率＝9,555÷60≈159 W。② soaked 濕透的、shield 盾牌、block 阻擋、pavement 人行道、shelter 遮蔽處／候車亭。③ 第9章：民主靠自我修正活著，但監控、黑箱演算法和機器人對話正在侵蝕它；守得住靠善意、去中心化、互惠，還有讓人休息的空間。",
+          "text": "答案：① 約 3.9 分鐘——Q＝1×4,200×75＝315,000 J，有效功率 1,350 W，315,000÷1,350≈233 秒≈3.89 分鐘。② folding chair 折疊椅、egret 白鷺鷥、deadline 截止期限、thermos 保溫瓶、pause 暫停／停頓。③ 第10章：極權政權若把權力交給演算法，監控與控制可能比以往更集中、更難被質疑——民主與極權各自怎麼應付電腦網路，是這兩章的對照。",
           "link": null
         }
       ]
@@ -244,28 +244,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "link": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
-          "text": "民主黨排了場 AI 重磅聽證會：Musk、Altman、Amodei、Zuckerberg 等五位科技巨頭 2/9 將到國會作證，談 AI 監管"
+          "text": "TIME 回顧 2026 年的 11 個關鍵新聞時刻——哪些事定義了這一年、餘波還會延續",
+          "link": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
         },
         {
-          "link": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/",
-          "text": "川普打擊古巴，共和黨自家人反應分歧——有人批評、有人要求更多說明、也有人讚許"
+          "text": "美國打擊古巴合法嗎？TIME 找法律專家檢視這次攻擊的憲法與國際法依據",
+          "link": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
         },
         {
-          "link": "https://time.com/article/2026/12/29/americans-us-cuba-strike-attack-polls/",
-          "text": "早期民調顯示，多數美國人不支持美國打擊古巴"
+          "text": "TIME 對 2027 年 AI 的五個預測——新的一年，AI 會往哪裡走",
+          "link": "https://time.com/article/2026/12/30/ai-predictions-2027/"
         },
         {
-          "link": "https://time.com/article/2026/12/29/why-is-it-so-hard-for-americans-to-take-time-off-/",
-          "text": "為什麼美國人這麼難休假？TIME 探討請假文化背後的壓力"
+          "text": "法官裁定：付費搶先看川普 Truth Social 貼文的安排，很可能違反美國憲法",
+          "link": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
         },
         {
-          "link": "https://time.com/article/2026/12/28/grading-2026-ai-predictions/",
-          "text": "TIME 回頭給自己 2026 年的 AI 預測打分數——猜對了幾題、錯在哪"
+          "text": "據報以色列總理納坦雅胡拒絕搬離總理官邸，僵局還在延續",
+          "link": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/"
         },
         {
-          "link": "https://time.com/article/2026/12/28/the-most-anticipated-movies-of-2027/",
-          "text": "2027 年最受期待的電影清單——新的一年先把片單排好"
+          "text": "2027 年最受期待的 36 本書——新的一年，書單先排起來",
+          "link": "https://time.com/article/2026/12/29/most-anticipated-books-2027/"
         }
       ]
     },
@@ -314,51 +314,47 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Extra Chair 多出來的一把椅子",
+          "text": "📖 每日小故事 Daily Story — The Last Page of the Calendar 日曆的最後一頁",
           "link": null
         },
         {
-          "text": "When Mr. Lin retired, he bought a small folding chair and carried it to the river park every morning. He always set it in the same place, under the banyan tree, facing the water. Then he took out a second chair, unfolded it beside his own, and left it empty.",
+          "text": "On the last morning of the year, Mr. Chen stood in his kitchen and looked at the wall calendar. Only one page was left. December 31. The paper was thin, and the red number seemed to look back at him.",
           "link": null
         },
         {
-          "text": "People asked about the empty chair. \"For my wife,\" he said. \"She liked this view.\" His wife had died three years before. Some people nodded kindly. Some thought it was sad. Mr. Lin did not mind. He drank his tea, watched the egrets, and went home at ten.",
+          "text": "He had bought the calendar at a night market, almost by accident. All year he had written small things on it. Not important things. \"Rain.\" \"Good soup.\" \"Daughter called.\" \"Fixed the lamp.\" Some days were empty, and he no longer remembered why.",
           "link": null
         },
         {
-          "text": "One morning a young man with a laptop sat down on the empty chair without asking. He was on a video call, talking fast about deadlines. Mr. Lin said nothing. When the call ended, the young man finally noticed the old man beside him. \"Oh! Sorry. Was this seat taken?\"",
+          "text": "His wife came in with two cups of tea. \"You are staring at it again,\" she said. \"It is the last page,\" he said. \"Tomorrow I have to throw it away.\" She sat down. \"Then read it to me before you do.\"",
           "link": null
         },
         {
-          "text": "\"It was,\" said Mr. Lin, \"but she doesn't mind. She always liked company.\" The young man blinked. Then, slowly, he understood. He closed his laptop. For a while they both watched the river, and the silence between them was not uncomfortable at all.",
+          "text": "So he took the calendar down and read the year out loud, month by month. January: a cold morning and a broken umbrella. March: the first time he heard a song he could not stop playing. May: a hospital waiting room, and good news at the end of it.",
           "link": null
         },
         {
-          "text": "The next day the young man came back, this time with two cups of coffee. \"I quit my job yesterday,\" he said. \"Well, not quit. I asked for a month off. My boss said yes. I don't know what to do with a month.\" Mr. Lin accepted the coffee. \"Sit,\" he said. \"That's a start.\"",
+          "text": "June made them both laugh. He had written only one word: \"Mosquitoes.\" August was full of small repairs. September had a long line about a trip they almost took, and then did not take, and somehow that was fine too.",
           "link": null
         },
         {
-          "text": "After that, the empty chair began to have guests. A nurse finishing her night shift sat there and fell asleep for twenty minutes, and nobody woke her. A grandmother with a basket of oranges sat there and told Mr. Lin about her grandson in Canada. A boy whose kite was stuck in the banyan tree sat there to cry, and Mr. Lin helped him pull the string until the kite came free.",
+          "text": "\"We did not do very much,\" he said at last. His wife shook her head. \"We did the days,\" she said. \"That is not nothing. Most people only remember the big days. You wrote down the small ones, so we get to keep them.\"",
           "link": null
         },
         {
-          "text": "Mr. Lin started bringing a third chair. Then a small thermos of extra tea. The place under the banyan tree became a quiet little station where tired people stopped, the way trains stop, not because the journey is over but because everyone needs a pause.",
+          "text": "In the afternoon, he went to the bookstore to buy a new calendar. The young clerk asked if he wanted one with famous mountains or famous paintings. Mr. Chen chose the plainest one, with big empty squares. \"I need room to write,\" he said.",
           "link": null
         },
         {
-          "text": "One evening his daughter visited and saw the chairs by the door. \"Dad,\" she said gently, \"are you still setting a chair for Mom?\" Mr. Lin thought about it. \"At first, yes,\" he said. \"Now I think she would be annoyed if I kept it empty. She always said an empty chair is just furniture. A chair with someone in it is a conversation.\"",
+          "text": "That evening, before dinner, he hung the new calendar beside the old one. For one night, the two years would share the wall. Then he took a pen and, on the last page of the old calendar, wrote one more line: \"Tea with my wife. Read the whole year. It was enough.\"",
           "link": null
         },
         {
-          "text": "His daughter laughed, and then she cried a little, and then she laughed again. The next morning she came to the park before work and sat in the second chair herself. She told her father about a problem at her office, and he listened the way he listened to the river, without rushing to fix anything.",
+          "text": "At midnight, there were fireworks somewhere far away, and a song playing softly from the next room. Mr. Chen did not make a wish. He had learned that a wish is only a plan with better clothes. Instead, he turned the new calendar to January 1 and left the square empty.",
           "link": null
         },
         {
-          "text": "In the spring, the young man with the laptop came back from his month off with a sunburn and a strange new calm. He had walked along the coast, he said, and slept in small towns where nobody knew his name. \"I still don't know what I want,\" he told Mr. Lin, \"but now I know what I don't want, and that feels like enough for now.\" He left a bag of oranges on the empty chair and went to buy everyone tea.",
-          "link": null
-        },
-        {
-          "text": "Now there are four chairs under the banyan tree, and sometimes five. Mr. Lin still arrives first, still faces the water, still leaves one seat open. He says it is not really his chair to give. It belongs to whoever needs to sit down today, and to the woman who taught him that nobody should have to watch the river alone.",
+          "text": "Empty, he thought, is not the same as nothing. Empty is where the small things go. And tomorrow, if the soup was good, or the rain came, or his daughter called, he would write it down, one small line at a time, and the year would begin to fill.",
           "link": null
         },
         {
@@ -366,55 +362,51 @@
           "link": null
         },
         {
-          "text": "林先生退休後，買了一張小折疊椅，每天早上帶去河濱公園。他總是把它放在同一個地方，榕樹下，面對著水。然後他拿出第二張椅子，在自己旁邊打開，空著。",
+          "text": "一年最後一個早上，陳先生站在廚房裡，看著牆上的日曆。只剩最後一頁了。12 月 31 日。紙很薄，那個紅色的數字好像也在看著他。",
           "link": null
         },
         {
-          "text": "有人問那張空椅子。「給我太太的，」他說，「她喜歡這個景色。」他太太三年前過世了。有些人善意地點點頭，有些人覺得這很悲傷。林先生不在意。他喝他的茶，看白鷺鷥，十點回家。",
+          "text": "那本日曆是他在夜市幾乎隨手買的。一整年，他在上面寫些小事。不是重要的事。「下雨。」「湯很好喝。」「女兒打電話來。」「修好檯燈。」有些日子是空的，他已經不記得為什麼了。",
           "link": null
         },
         {
-          "text": "一天早上，一個帶著筆電的年輕人沒問就坐在那張空椅子上。他在視訊通話，飛快地談著截止期限。林先生什麼也沒說。通話結束後，年輕人終於注意到旁邊的老人。「啊！對不起，這個位子有人嗎？」",
+          "text": "他太太端著兩杯茶走進來。「你又盯著它看了，」她說。「這是最後一頁，」他說，「明天我得把它丟掉。」她坐下來。「那丟掉之前，念給我聽。」",
           "link": null
         },
         {
-          "text": "「本來有，」林先生說，「但她不介意。她一向喜歡有人陪。」年輕人眨了眨眼。然後，慢慢地，他懂了。他闔上筆電。有一陣子，他們兩個人一起看著河，兩人之間的沉默一點也不尷尬。",
+          "text": "於是他把日曆拿下來，把這一年一個月一個月念出來。一月：一個寒冷的早晨和一把壞掉的傘。三月：第一次聽到一首停不下來的歌。五月：醫院候診室，和最後的好消息。",
           "link": null
         },
         {
-          "text": "隔天年輕人又來了，這次帶了兩杯咖啡。「我昨天辭職了，」他說。「嗯，不是辭職。我請了一個月的假。老闆答應了。我不知道一個月要做什麼。」林先生接過咖啡。「坐著，」他說，「這是個開始。」",
+          "text": "六月讓兩個人都笑了。他只寫了一個詞：「蚊子。」八月滿是小修理。九月有一長行，寫著一趟他們差點去、後來沒去的旅行，而不知怎地，那樣也很好。",
           "link": null
         },
         {
-          "text": "從那以後，那張空椅子開始有客人。一位剛下夜班的護理師坐在那裡睡了二十分鐘，沒有人吵醒她。一位提著一籃橘子的阿嬤坐在那裡，跟林先生講她在加拿大的孫子。一個風箏卡在榕樹上的男孩坐在那裡哭，林先生幫他拉線，直到風箏脫困。",
+          "text": "「我們沒做什麼大事，」他最後說。他太太搖搖頭。「我們把日子過了，」她說。「那不是什麼都沒有。大多數人只記得大日子。你把小日子寫下來，所以我們留得住它們。」",
           "link": null
         },
         {
-          "text": "林先生開始帶第三張椅子。然後是一個裝著多餘茶水的小保溫瓶。榕樹下那個地方變成了一個安靜的小站，疲倦的人在那裡停下，像火車停靠一樣——不是因為旅程結束，而是因為每個人都需要一個暫停。",
+          "text": "下午，他去書店買新日曆。年輕店員問他要名山圖案的還是名畫圖案的。陳先生選了最樸素的一本，格子大大的、空空的。「我需要地方寫字，」他說。",
           "link": null
         },
         {
-          "text": "一天晚上，他女兒來訪，看見門邊的椅子。「爸，」她輕聲說，「你還在幫媽留椅子嗎？」林先生想了想。「一開始是，」他說。「現在我想，如果我一直讓它空著，她會生氣。她總是說，空椅子只是家具，有人坐的椅子才是一場對話。」",
+          "text": "那天晚上，晚餐前，他把新日曆掛在舊日曆旁邊。有一晚，兩個年份會共享這面牆。然後他拿起筆，在舊日曆的最後一頁又寫了一行：「和太太喝茶。念完整年。這樣就夠了。」",
           "link": null
         },
         {
-          "text": "他女兒笑了，然後哭了一點，然後又笑了。隔天早上，她上班前來到公園，自己坐在第二張椅子上。她跟父親講辦公室的一個問題，他用他聽河的方式聽著，不急著修好任何事。",
+          "text": "午夜，遠處某個地方有煙火，隔壁房間輕輕播著一首歌。陳先生沒有許願。他學會了，願望只是穿了比較好看衣服的計畫。取而代之，他把新日曆翻到 1 月 1 日，讓那個格子空著。",
           "link": null
         },
         {
-          "text": "春天，那個帶筆電的年輕人休完一個月的假回來，曬黑了，還帶著一種奇怪的新平靜。他說他沿著海岸走，睡在沒人知道他名字的小鎮裡。「我還是不知道我想要什麼，」他告訴林先生，「但現在我知道我不想要什麼，而那目前感覺就夠了。」他在空椅子上留下一袋橘子，去買茶給大家。",
+          "text": "空著，他想，不等於什麼都沒有。空著，是小事要放進去的地方。而明天，如果湯好喝，或下雨，或女兒打電話來，他會把它寫下來，一次一小行，這一年就會開始填滿。",
           "link": null
         },
         {
-          "text": "現在榕樹下有四張椅子，有時五張。林先生還是第一個到，還是面對著水，還是留一個位子空著。他說那其實不是他的椅子、不是他能給的。它屬於今天需要坐下來的人，也屬於那個教他「沒有人應該獨自看河」的女人。",
+          "text": "💡 重點單字：calendar 日曆／accident 意外、偶然／waiting room 候診室／plain 樸素的／empty 空的",
           "link": null
         },
         {
-          "text": "💡 重點單字：folding chair 折疊椅／egret 白鷺鷥／deadline 截止期限／thermos 保溫瓶／pause 暫停、停頓",
-          "link": null
-        },
-        {
-          "text": "🤔 想一想：你生活裡有沒有一張「空椅子」——一個留給某個人、或某種可能的位置？它現在是空著，還是開始有人坐了？",
+          "text": "🤔 想一想：今年你的日曆上，哪一個「小日子」最值得被寫下來、留到明年再念一次？",
           "link": null
         }
       ]
