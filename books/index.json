@@ -65,6 +65,12 @@
           "title": "《連結》哈拉瑞 第10章〈極權主義──權力歸於演算法？〉",
           "file": "books/nexus/chapter-10.json",
           "date": "2026-12-30"
+        },
+        {
+          "n": 11,
+          "title": "《連結》哈拉瑞 第11章〈矽幕──全球帝國、或是全球分裂？〉",
+          "file": "books/nexus/chapter-11.json",
+          "date": "2026-12-31"
         }
       ]
     }
