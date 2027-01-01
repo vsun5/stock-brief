@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 08:43",
+  "updatedAt": "2027-01-01 09:24",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "1/1：BPMDrop — 昨天才上 Hacker News 的免費小工具：把一首歌的檔案拖進瀏覽器，它就在本機算出 BPM（速度）、調性和 Camelot 代碼，零上傳、免註冊，還有範例歌可以先試。DJ 用 Camelot 找能接在一起的歌；你排歌單時如果想知道兩首歌接起來順不順、或一首歌到底多快，拖進去幾秒就有答案，檔案不出你的電腦",
+          "link": "https://bpmdrop.com"
+        },
+        {
           "text": "12/31：GitHub Wrapped 2026 — 跨年這天正好玩：輸入 GitHub 帳號（不用登入、只讀公開資料），它把你 2026 年的 commits、最長連續天數、最忙的月份、星星和常用語言做成一支像 Spotify Wrapped 的小故事，最後還有一張卡可以存下來。你今年在 GitHub 上留下的足跡，今天看剛剛好",
           "link": "https://git-wrapped.com/github-wrapped-2026"
         },
@@ -59,10 +63,6 @@
         {
           "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
           "link": "https://github.com/prvctice/note-mac"
-        },
-        {
-          "link": "https://yearoftravel.com",
-          "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
         }
       ]
     },
@@ -182,11 +182,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（電／生活）：家裡電壓 110 V，一條迴路的斷路器上限是 15 A。你同時開吹風機（1,200 W）和電鍋（800 W），總電流大約是幾安培？會不會超過 15 A、讓斷路器跳掉？",
+          "text": "🧠 今日物理題（力／生活）：公園的蹺蹺板，支點在正中間。你 30 公斤的孫子坐在離支點 2 公尺的一端。你體重 65 公斤，要坐在離支點多遠的地方，蹺蹺板才會平衡、不往任何一邊倒？（假設蹺蹺板本身重量忽略）",
           "link": null
         },
         {
-          "text": "提示：電流 I＝功率 P÷電壓 V。先把兩台的功率加起來，再除以 110。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：槓桿平衡時，兩邊的力矩相等：重量×距離＝重量×距離。體重不用換成牛頓，兩邊的 g 會消掉。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -197,11 +197,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天熱題（1,500 W 熱水壺燒 1 公升水、25°C→100°C、效率 90%）大約要燒幾分鐘？② 昨天多出來的一把椅子故事，單字 folding chair／egret／deadline／thermos／pause 是什麼意思？③ 昨天《連結》第10章〈極權主義──權力歸於演算法？〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天電題（吹風機 1,200 W＋電鍋 800 W、電壓 110 V、斷路器上限 15 A）總電流約幾安培、會不會跳？② 昨天日曆故事的單字 calendar／accident／waiting room／plain／empty 是什麼意思？③ 昨天《連結》第11章〈矽幕──全球帝國、或是全球分裂？〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 3.9 分鐘——Q＝1×4,200×75＝315,000 J，有效功率 1,350 W，315,000÷1,350≈233 秒≈3.89 分鐘。② folding chair 折疊椅、egret 白鷺鷥、deadline 截止期限、thermos 保溫瓶、pause 暫停／停頓。③ 第10章：極權政權若把權力交給演算法，監控與控制可能比以往更集中、更難被質疑——民主與極權各自怎麼應付電腦網路，是這兩章的對照。",
+          "text": "答案：① 約 18.2 A，會跳——總功率 2,000 W÷110 V≈18.2 A，超過 15 A 上限。② calendar 日曆、accident 意外／偶然、waiting room 候診室、plain 樸素的、empty 空的。③ 第11章：AI 與數位帝國可能把世界切成互不相通的「矽幕」兩邊——人類不是走向一個全球帝國，就是分裂成幾個由演算法治理的陣營，連真相都各說各話。",
           "link": null
         }
       ]
@@ -212,28 +212,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "TIME 回顧 2026 年的 11 個關鍵新聞時刻——哪些事定義了這一年、餘波還會延續",
-          "link": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
+          "text": "古巴總統放話「絕不投降」，美國駐哈瓦那大使館發布新警告，勸美國人考慮離開古巴",
+          "link": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/"
         },
         {
-          "text": "美國打擊古巴合法嗎？TIME 找法律專家檢視這次攻擊的憲法與國際法依據",
-          "link": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
+          "text": "為什麼 2027 年是歐洲的關鍵選舉年——多國大選接連登場，版圖可能重洗",
+          "link": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/"
         },
         {
-          "text": "TIME 對 2027 年 AI 的五個預測——新的一年，AI 會往哪裡走",
-          "link": "https://time.com/article/2026/12/30/ai-predictions-2027/"
+          "text": "美國 Medicaid 新的工作要求 1 月 1 日上路，數百萬人的醫療保障受影響",
+          "link": "https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/"
         },
         {
-          "text": "法官裁定：付費搶先看川普 Truth Social 貼文的安排，很可能違反美國憲法",
-          "link": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
+          "text": "中國寵物經濟為什麼越長越大——狗的婚禮、AI 伴侶，陪伴成了生意",
+          "link": "https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/"
         },
         {
-          "text": "據報以色列總理納坦雅胡拒絕搬離總理官邸，僵局還在延續",
-          "link": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/"
+          "text": "中國把微短劇捧紅了，現在又想管住它——AI 催生的爆發與成癮疑慮",
+          "link": "https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/"
         },
         {
-          "text": "2027 年最受期待的 36 本書——新的一年，書單先排起來",
-          "link": "https://time.com/article/2026/12/29/most-anticipated-books-2027/"
+          "text": "為什麼 Dario Amodei 是 TIME 2026 年度風雲人物——總編輯親自說明選擇理由",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
         }
       ]
     },
@@ -282,59 +282,59 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The Last Page of the Calendar 日曆的最後一頁",
+          "text": "📖 每日小故事 Daily Story — The First Song of the Year 今年的第一首歌",
           "link": null
         },
         {
-          "text": "On the last morning of the year, Mr. Chen stood in his kitchen and looked at the wall calendar. Only one page was left. December 31. The paper was thin, and the red number seemed to look back at him.",
+          "text": "On the first morning of the new year, Mr. Chen woke up before his wife. The house was quiet. Outside, the street was empty, and the light was the pale grey that comes before the sun makes up its mind.",
           "link": null
         },
         {
-          "text": "He had bought the calendar at a night market, almost by accident. All year he had written small things on it. Not important things. \"Rain.\" \"Good soup.\" \"Daughter called.\" \"Fixed the lamp.\" Some days were empty, and he no longer remembered why.",
+          "text": "He made tea and sat by the window with his earphones in his hand. For many years, he had a small rule: the first song of the year matters. Not because it brings luck. He did not believe in luck very much. But a first song is like a first step. It tells your feet which way the day is going.",
           "link": null
         },
         {
-          "text": "His wife came in with two cups of tea. \"You are staring at it again,\" she said. \"It is the last page,\" he said. \"Tomorrow I have to throw it away.\" She sat down. \"Then read it to me before you do.\"",
+          "text": "The trouble was choosing. His phone held more than a thousand songs he loved. Old songs, new songs, songs by singers who had vanished, songs he had found by accident at two in the morning. Every one of them wanted to be first.",
           "link": null
         },
         {
-          "text": "So he took the calendar down and read the year out loud, month by month. January: a cold morning and a broken umbrella. March: the first time he heard a song he could not stop playing. May: a hospital waiting room, and good news at the end of it.",
+          "text": "He scrolled and scrolled. A rock song, strong and loud. No, too early for drums. A sad song, beautiful and slow. No, not on the first morning. A song his daughter used to hum when she was small. He smiled, but he kept scrolling.",
           "link": null
         },
         {
-          "text": "June made them both laugh. He had written only one word: \"Mosquitoes.\" August was full of small repairs. September had a long line about a trip they almost took, and then did not take, and somehow that was fine too.",
+          "text": "His wife came into the kitchen, still half asleep. \"You are choosing again,\" she said. \"Every year you choose for an hour.\" \"This year I will be fast,\" he said. She poured her tea. \"You said that last year.\"",
           "link": null
         },
         {
-          "text": "\"We did not do very much,\" he said at last. His wife shook her head. \"We did the days,\" she said. \"That is not nothing. Most people only remember the big days. You wrote down the small ones, so we get to keep them.\"",
+          "text": "Then he remembered something. Last spring, in a small shop, an old woman had been singing while she folded paper bags. She was not singing for anyone. She was just singing, the way people breathe. He had stood there with his change in his hand, listening, and for a moment the whole shop had felt warm.",
           "link": null
         },
         {
-          "text": "October had a page he read twice. He had written the name of a singer he had just discovered, and under it, in smaller letters: \"Played all afternoon. Wife says too loud. She is right, but only a little.\" His wife laughed so hard she had to put her tea down.",
+          "text": "He could not remember the words. He could not even remember the tune, exactly. But he remembered the feeling: a song does not need an audience to be complete. It only needs one person who means it.",
           "link": null
         },
         {
-          "text": "November was the month of the broken network cable, the long phone call with the repair company, and the strange quiet after everything worked again. \"You see,\" she said, \"even the bad days become funny later. That is why you write them down.\"",
+          "text": "So Mr. Chen put his phone down. He took off the earphones. And in the quiet kitchen, in his old, rough voice, he sang the first song of the year himself. It was a song from his youth, half remembered, with two wrong notes and one line he had to invent.",
           "link": null
         },
         {
-          "text": "Mr. Chen looked at the empty days again. Now he understood them a little better. An empty day was not a lost day. Sometimes it only meant he had been too busy living it to stop and write. The calendar was a net, and nets always let some fish through.",
+          "text": "His wife did not laugh. She listened, holding her tea with both hands. When he finished, she said, \"Again. The wrong part too.\" So he sang it again, wrong notes and all, and this time she joined in on the last line, softly, the way she used to when they were young.",
           "link": null
         },
         {
-          "text": "In the afternoon, he went to the bookstore to buy a new calendar. The young clerk asked if he wanted one with famous mountains or famous paintings. Mr. Chen chose the plainest one, with big empty squares. \"I need room to write,\" he said.",
+          "text": "He thought about all the singers he had followed over the years. Some were famous, some sang to almost nobody, and some had disappeared without a word, taking hundreds of songs with them. He had learned to save what he loved, because the internet forgets faster than people do. But this morning's song could not be saved or downloaded. It existed only in the kitchen, and that was exactly why it felt safe.",
           "link": null
         },
         {
-          "text": "That evening, before dinner, he hung the new calendar beside the old one. For one night, the two years would share the wall. Then he took a pen and, on the last page of the old calendar, wrote one more line: \"Tea with my wife. Read the whole year. It was enough.\"",
+          "text": "\"Next year,\" his wife said, \"you will choose for an hour again.\" \"Maybe,\" he said. \"But now I know the trick. If I cannot choose, I can sing.\" She laughed. \"Then the neighbours will know it is New Year.\"",
           "link": null
         },
         {
-          "text": "At midnight, there were fireworks somewhere far away, and a song playing softly from the next room. Mr. Chen did not make a wish. He had learned that a wish is only a plan with better clothes. Instead, he turned the new calendar to January 1 and left the square empty.",
+          "text": "Later, he would listen to his thousand songs. There would be new singers to discover, and old favourites to return to, and perhaps one song this year that would stay with him for a thousand plays. He was looking forward to all of it.",
           "link": null
         },
         {
-          "text": "Empty, he thought, is not the same as nothing. Empty is where the small things go. And tomorrow, if the soup was good, or the rain came, or his daughter called, he would write it down, one small line at a time, and the year would begin to fill.",
+          "text": "But the first song was already done, and it had not come from a phone or a stage or a faraway singer. It had come from his own kitchen. Mr. Chen wrote one line in his new calendar: \"January 1. Sang first. Wife joined. Good start.\"",
           "link": null
         },
         {
@@ -342,63 +342,63 @@
           "link": null
         },
         {
-          "text": "一年最後一個早上，陳先生站在廚房裡，看著牆上的日曆。只剩最後一頁了。12 月 31 日。紙很薄，那個紅色的數字好像也在看著他。",
+          "text": "新年的第一個早上，陳先生比太太早醒。屋子很安靜。外面街道空空的，天光是太陽還沒拿定主意之前的那種淡灰色。",
           "link": null
         },
         {
-          "text": "那本日曆是他在夜市幾乎隨手買的。一整年，他在上面寫些小事。不是重要的事。「下雨。」「湯很好喝。」「女兒打電話來。」「修好檯燈。」有些日子是空的，他已經不記得為什麼了。",
+          "text": "他泡了茶，拿著耳機坐在窗邊。很多年來，他有一條小規矩：一年裡的第一首歌很重要。不是因為它帶來好運。他不太相信好運。但第一首歌像第一步，它告訴你的腳，今天要往哪個方向走。",
           "link": null
         },
         {
-          "text": "他太太端著兩杯茶走進來。「你又盯著它看了，」她說。「這是最後一頁，」他說，「明天我得把它丟掉。」她坐下來。「那丟掉之前，念給我聽。」",
+          "text": "麻煩在於選。他的手機裡有一千多首他愛的歌。老歌、新歌、已經消失的歌手唱的歌、凌晨兩點意外找到的歌。每一首都想當第一首。",
           "link": null
         },
         {
-          "text": "於是他把日曆拿下來，把這一年一個月一個月念出來。一月：一個寒冷的早晨和一把壞掉的傘。三月：第一次聽到一首停不下來的歌。五月：醫院候診室，和最後的好消息。",
+          "text": "他滑啊滑。一首搖滾，強勁大聲。不行，鼓還太早。一首悲歌，美麗緩慢。不行，不要在第一個早上。一首女兒小時候常哼的歌。他笑了，但繼續滑。",
           "link": null
         },
         {
-          "text": "六月讓兩個人都笑了。他只寫了一個詞：「蚊子。」八月滿是小修理。九月有一長行，寫著一趟他們差點去、後來沒去的旅行，而不知怎地，那樣也很好。",
+          "text": "他太太走進廚房，還半睡半醒。「你又在選了，」她說，「每年你都要選一個小時。」「今年我會很快，」他說。她倒了茶。「去年你也這樣說。」",
           "link": null
         },
         {
-          "text": "「我們沒做什麼大事，」他最後說。他太太搖搖頭。「我們把日子過了，」她說。「那不是什麼都沒有。大多數人只記得大日子。你把小日子寫下來，所以我們留得住它們。」",
+          "text": "然後他想起一件事。去年春天，在一間小店裡，一位老太太一邊摺紙袋一邊唱歌。她不是唱給誰聽，她只是唱著，像人呼吸一樣。他站在那裡，手裡拿著找的零錢，聽著，有那麼一刻，整間店都暖了起來。",
           "link": null
         },
         {
-          "text": "十月有一頁他念了兩次。他寫下一個剛發現的歌手名字，下面用小一點的字寫著：「播了一整個下午。太太說太大聲。她說得對，但只對一點點。」他太太笑得必須把茶放下。",
+          "text": "他記不得歌詞，甚至記不得旋律到底是什麼。但他記得那個感覺：一首歌不需要聽眾才完整，它只需要一個真心唱的人。",
           "link": null
         },
         {
-          "text": "十一月是網路線壞掉的月份、和維修公司講很久電話的月份，也是修好之後那種奇怪安靜的月份。「你看，」她說，「連壞日子後來都會變好笑。這就是為什麼你要寫下來。」",
+          "text": "於是陳先生放下手機，摘下耳機。在安靜的廚房裡，用他那把老而粗糙的嗓子，他自己唱了今年的第一首歌。那是年輕時的歌，記得一半，有兩個錯音，還有一句是他自己編的。",
           "link": null
         },
         {
-          "text": "陳先生又看了看那些空日子。現在他比較懂了。空日子不是失去的日子。有時候它只是表示，他忙著過那一天，沒停下來寫。日曆是一張網，而網總會漏掉一些魚。",
+          "text": "他太太沒有笑。她雙手捧著茶，聽著。他唱完，她說：「再一次。錯的地方也要。」於是他又唱了一遍，錯音全在，這一次她輕輕跟上了最後一句，像年輕時那樣。",
           "link": null
         },
         {
-          "text": "下午，他去書店買新日曆。年輕店員問他要名山圖案的還是名畫圖案的。陳先生選了最樸素的一本，格子大大的、空空的。「我需要地方寫字，」他說。",
+          "text": "他想起這些年追過的歌手。有些很有名，有些幾乎沒人聽，有些無聲無息消失，帶走幾百首歌。他學會了把愛的存下來，因為網路比人忘得更快。但今天早上這首歌不能存、不能下載，它只存在廚房裡，而正因如此，它讓人安心。",
           "link": null
         },
         {
-          "text": "那天晚上，晚餐前，他把新日曆掛在舊日曆旁邊。有一晚，兩個年份會共享這面牆。然後他拿起筆，在舊日曆的最後一頁又寫了一行：「和太太喝茶。念完整年。這樣就夠了。」",
+          "text": "「明年，」他太太說，「你又要選一個小時了。」「也許吧，」他說，「但我現在知道訣竅了。選不出來，就自己唱。」她笑了。「那鄰居就知道過年了。」",
           "link": null
         },
         {
-          "text": "午夜，遠處某個地方有煙火，隔壁房間輕輕播著一首歌。陳先生沒有許願。他學會了，願望只是穿了比較好看衣服的計畫。取而代之，他把新日曆翻到 1 月 1 日，讓那個格子空著。",
+          "text": "晚一點，他會去聽他那一千首歌。會有新歌手等著發現，有老愛歌等著重聽，也許今年還會有一首歌陪他聽上一千遍。這些他都很期待。",
           "link": null
         },
         {
-          "text": "空著，他想，不等於什麼都沒有。空著，是小事要放進去的地方。而明天，如果湯好喝，或下雨，或女兒打電話來，他會把它寫下來，一次一小行，這一年就會開始填滿。",
+          "text": "但第一首歌已經唱完了，它不是來自手機、舞台或遠方的歌手，它來自他自己的廚房。陳先生在新日曆上寫了一行：「1 月 1 日。自己先唱。太太跟上。好的開始。」",
           "link": null
         },
         {
-          "text": "💡 重點單字：calendar 日曆／accident 意外、偶然／waiting room 候診室／plain 樸素的／empty 空的",
+          "text": "💡 重點單字：earphones 耳機／audience 聽眾／rough 粗糙的／favourite 最愛的／discover 發現",
           "link": null
         },
         {
-          "text": "🤔 想一想：今年你的日曆上，哪一個「小日子」最值得被寫下來、留到明年再念一次？",
+          "text": "🤔 想一想：如果今年的第一首歌由你自己選，你會選哪一首？為什麼是它？",
           "link": null
         }
       ]
