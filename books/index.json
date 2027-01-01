@@ -4,7 +4,7 @@
       "id": "nexus",
       "title": "連結",
       "author": "哈拉瑞",
-      "status": "reading",
+      "status": "finished",
       "chapters": [
         {
           "n": 1,
@@ -71,6 +71,12 @@
           "title": "《連結》哈拉瑞 第11章〈矽幕──全球帝國、或是全球分裂？〉",
           "file": "books/nexus/chapter-11.json",
           "date": "2026-12-31"
+        },
+        {
+          "n": 99,
+          "title": "《連結》哈拉瑞 結語〈打造自我修正機制〉",
+          "file": "books/nexus/chapter-99.json",
+          "date": "2027-01-01"
         }
       ]
     }
