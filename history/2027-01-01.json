@@ -1,0 +1,407 @@
+{
+  "updatedAt": "2027-01-01 08:43",
+  "sections": [
+    {
+      "id": "news",
+      "icon": "📌",
+      "title": "今日要聞",
+      "items": [
+        {
+          "text": "12/31 盤前（封關日）：開低震盪偏空，基準區間38,300–38,900。Fed紀要偏鷹、美股連三跌、費半跌1.49%，台指期夜盤重挫720點收38,470；但昨日正價差約114點，現貨開盤估38,400–38,600，不是直接跌720。",
+          "link": null
+        },
+        {
+          "text": "今天看：加權守月線約38,620與昨日低點38,373、台積電守2,140（期貨夜盤收2,143）；櫃買站回300、量能放大才是買盤真回來。外資昨賣超164.41億、淨空單104,552口，封關作帳可能拉尾盤，別只看開盤。",
+          "link": null
+        },
+        {
+          "text": "事件：今天2026封關、正常交易至13:30，09:30中國12月PMI、今晚21:30美初領失業金；1/1台美休市且晶片管制法案生效，台股連休3天，1/4開紅盤。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "reminders",
+      "icon": "⏰",
+      "title": "提醒",
+      "items": [
+        {
+          "text": "LiveContainer 先擱置：660 帳號被 Apple 卡住、vsun5 在 iloader 裝不了，手機先丟一邊，Mac 主場照玩。503 的修法（Mac OS X 標頭）與路線都記著了，哪天想再戰不用重走。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "fresh",
+      "icon": "✨",
+      "title": "新鮮事",
+      "items": [
+        {
+          "text": "12/31：GitHub Wrapped 2026 — 跨年這天正好玩：輸入 GitHub 帳號（不用登入、只讀公開資料），它把你 2026 年的 commits、最長連續天數、最忙的月份、星星和常用語言做成一支像 Spotify Wrapped 的小故事，最後還有一張卡可以存下來。你今年在 GitHub 上留下的足跡，今天看剛剛好",
+          "link": "https://git-wrapped.com/github-wrapped-2026"
+        },
+        {
+          "text": "12/30：2027 公共領域日 — 後天 1/1 起，1931 年的作品在美國滿 95 年版權、正式變成大家的：卓別林《城市之光》、1931 版《科學怪人》和《德古拉》、賽珍珠《大地》、還有歌〈As Time Goes By〉〈All of Me〉〈Mood Indigo〉（詞曲版權到期，錄音是另一回事）；達利那幅融化的時鐘也是 1931 年的。每年元旦都有一整年的文化被「還給大家」，今年這批特別星光熠熠",
+          "link": "https://getaugre.com/blog/public-domain-day-2027"
+        },
+        {
+          "text": "12/29：The Wisdom Table — 一位 80 歲、修禪六十年、自稱不會寫程式的裁縫師，在 iPad 上跟 Claude 聊了幾個月做出來的網站：丟一個人生問題，選最多十位智者（佛陀、蘇格拉底、馬可·奧理略、安寧病房護士、你阿嬤……共 90 多位）圍一桌一起回答，還會彼此點頭或輕輕不同意；免費、無帳號、無廣告，回答是 AI 依他們的思想想像的、不是原話。他 12/16 貼上 Hacker News 衝到 500 多分，兩週來了 25,000 人——用說的做工具這件事，你不孤單",
+          "link": "https://wisdomtable.ai/"
+        },
+        {
+          "text": "12/28：NoModem — 12/17 才開的開源專案，把 US$5 的 ESP32-S3 的 Wi-Fi 無線電當軟體無線電用，硬是變成一支 4G LTE 手機：沒有 modem 晶片、沒有 SIM 卡（SIM 是一個檔案），還附一個只聽不發射的基地台掃描器；你玩 STM32 的應該會看得眼睛發亮（連線發射只能在實驗室，掃描器才是一般人能玩的）",
+          "link": "https://github.com/jonathanmuller/NoModem"
+        },
+        {
+          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
+          "link": "https://freenet.org"
+        },
+        {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        },
+        {
+          "link": "https://yearoftravel.com",
+          "text": "12/24：Year of Travel — 用一句話講今年去過哪，它就把飛機/火車/渡輪一筆筆畫在地球儀上播放回顧，免費免註冊"
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "icon": "✈️",
+      "title": "特價機票",
+      "items": [
+        {
+          "text": "台北 → 馬尼拉 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "高雄 → 東京 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "台北 → 香港 來回 NT$4,374",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "即時排行看桌面 FlightRadar 面板。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "icon": "📖",
+      "title": "每日一章",
+      "items": [
+        {
+          "link": null,
+          "text": "《連結》哈拉瑞 結語〈打造自我修正機制〉"
+        },
+        {
+          "link": null,
+          "text": "核心主張：全書收尾，哈拉瑞把解藥濃縮成一句話——不要幻想絕對正確，要打造強大的自我修正機制。問題不在人類本性天生愛自毀，而在我們編織的資訊網路重秩序、輕真理，於是力量長得比智慧快。網路愈強大，犯錯的代價愈大，自我修正就愈不是美德點綴，而是存亡條件。"
+        },
+        {
+          "link": null,
+          "text": "作者自己的位置——歷史學者被推上 AI 舞台：2016 年底 AlphaGo 擊敗李世乭、臉書演算法在緬甸煽動種族仇恨之際，他出版《人類大命運》，明明受的是中世紀與近世軍事史訓練、沒有電腦科學背景，卻突然被稱為 AI 專家，得以走進實驗室、企業會議室、軍事總部與總統府。他說，研究百年戰爭與三十年戰爭的舊功夫並非無關——正是歷史視角，讓他看見這場變局的形狀。八年間，對話的語調從哲學猜測，變成急診室裡的人命關天。"
+        },
+        {
+          "link": null,
+          "text": "關鍵概念——歷史觀左右政治決策：政治很大程度是排優先順序：砍醫療還是加國防？恐怖主義還是氣候變遷更迫切？收復故土還是與鄰國建共同經濟區？而優先順序由我們對歷史的理解決定。現實主義者說歷史敘事只是宣傳工具，哈拉瑞反過來說：是敘事先定義了什麼叫國家利益——沒有哪條公式能推導出俄羅斯、以色列或緬甸的利益，它永遠是某套歷史故事認定的結果。"
+        },
+        {
+          "link": null,
+          "text": "故事例子——領袖先講歷史，再談事情：2005 年聯合國秘書長安南首次會見緬甸獨裁者丹瑞，原訂二十分鐘的會談，丹瑞搶先花了近一小時講緬甸歷史，安南幾乎插不上話。2011 年納坦雅胡到白宮，也像老師對學生一樣，對歐巴馬長篇講述以色列與猶太人的歷史。哈拉瑞說，別以為他們只是扭曲歷史遂行目的——那些政治目的本身，正出於他們對歷史的堅定信念。"
+        },
+        {
+          "link": null,
+          "text": "兩種讓他不安的 AI 歷史觀：一種樂觀——資訊愈多、知識愈多，印刷帶來科學、報紙廣播帶來民主，AI 自然也會帶來好事；一種悲觀但僥倖——人類混過了工業革命，這次也能混過去。他說兩種都低估了兩件事：AI 與過去革命的本質差異，以及過去革命的代價。印刷也帶來獵巫與宗教戰爭，廣播也被極權濫用，工業革命長出了帝國主義與納粹主義。若 AI 也帶人類做類似的實驗，誰保證還能再次蒙混過關？"
+        },
+        {
+          "link": null,
+          "text": "全書的歷史教訓——革命是資訊流動方式的革命：新資訊技術促成重大變革，因為資訊最重要的作用是編織新網路，而不是呈現既有現實。泥板記稅，長出美索不達米亞城邦；預言編成經典，長出跨地域宗教；報紙與電報，長出大規模民主、也長出大規模極權。那些資訊只是偶爾為真、常常是假，卻總能把愈來愈多人連結起來。所以看革命不能只看政治、意識形態與經濟，還要看資訊怎麼流。"
+        },
+        {
+          "link": null,
+          "text": "對照組——教堂是節點，神殿是孤島：基督宗教與希臘多神教的差別，不只在神話儀式，也在對單一經典與解經機構的重視。每座宙斯神殿是個別實體，每座基督教堂卻是統一網路裡的一個節點，資訊流動方式完全不同。同理，史達林的蘇聯與彼得大帝的帝國也是不同的資訊網路：史達林能微觀管理幾億人的生活，靠的是極權網路在中心蒐集了夠多資訊。技術很少別無選擇，但沒有書籍與電報，教會與史達林的機構根本不可能存在。"
+        },
+        {
+          "link": null,
+          "text": "為什麼 AI 這次不同——新成員，不是新工具：印刷機與羊皮紙只是給人類新的連結方式，AI 卻是資訊網路裡成熟的正式成員，有自己的能動性，能自行做決定、產生想法。未來幾年，從軍隊到宗教，所有網路都會加入幾百萬個 AI 成員，處理資料的方式與人類不同，決定與想法可能陌生得讓人意外。軍隊、宗教、市場、國家的形態都會因此改變，舊體系可能崩潰。所以就算你說自己不關心科技、只關心民主存亡或財富分配，那些問題也躲不過 AI。"
+        },
+        {
+          "link": null,
+          "text": "關鍵概念——AI 正典化的關鍵時刻：哈拉瑞把 AI 與《聖經》相提並論，因為現在正是替 AI 定正典的時候。當年亞他那修等教父把態度較嚴苛的〈提摩太前書〉收進聖經、排除較寬容的〈保羅與帖克拉行傳〉，就塑造了接下來兩千年的世界，幾十億人的世界觀受其影響，至今難以扭轉——因為當初沒在經典裡放進自我修正機制。今天寫最初程式碼、替 AI 寶寶挑訓練資料的工程師，扮演的正是現代亞他那修；他們現在的決定，可能深深影響後世。"
+        },
+        {
+          "link": null,
+          "text": "要避開的第一種態度——天真的資訊觀：資訊不等於真理，它的主要任務是連結，不是呈現現實；歷史上的資訊網路往往重秩序勝過真理。稅務紀錄、宗教經典、政治宣言、祕密警察檔案，都能極有效地創造強大的國家與教會，但那些國家與教會可能帶著扭曲的世界觀、濫用權力。諷刺的是，資訊更多，有時只帶來更多獵巫。我們沒有理由期待 AI 會自動偏向真理；它也會犯錯。緬甸、巴西、以色列的事件已經示範：缺乏強而有力的自我修正，AI 能宣揚扭曲世界觀、助長權力濫用、煽動新型獵巫。"
+        },
+        {
+          "link": null,
+          "text": "要避開的第二種態度——犬儒的權力觀：民粹主義說權力是唯一現實，一切互動都是權力鬥爭，資訊只是打倒敵人的武器。哈拉瑞說現實從來不是這樣：再重秩序的網路，若完全蔑視真理，也活不下去；就個人而言，我們常常是真的想知道真相——誰不想知道生命的真理？連西班牙宗教裁判所裡，也出現過弗里亞斯那樣冒著生命危險指出女巫只是虛構的人。大多數人不覺得自己只是追逐權力的單面生物，那為什麼要假設別人都是？"
+        },
+        {
+          "link": null,
+          "text": "希望的根據——交談能解決部分衝突：如果權力是唯一現實，衝突只能靠暴力解決，改變觀點就得先剝奪特權。但人其實想知道真相，所以還有另一條路：交談、承認錯誤、接受新想法、修改我們相信的故事，讓至少部分衝突和平落幕。這正是民主網路與科學機構的基本假設，也是他寫這本書的基本動機。放下零和權力觀，對過去的理解更細緻，對未來也更有希望、更具建設性。"
+        },
+        {
+          "link": null,
+          "text": "回到開頭的問題——自以為聰明，反遭滅絕：人類既是最聰明、也是最愚蠢的動物：聰明到造出核彈與超智能演算法，愚蠢到還沒弄清能不能控制，就一股腦造出來。哈拉瑞說，問題不在人性，而在資訊網路重秩序輕真理，帶來大量力量、卻沒帶來多少智慧。納粹德國造出高效率的軍事機器，服務的卻是一套瘋狂神話，結果是數千萬人死亡與自身的毀滅。力量本身不是壞事——現代文明能預防饑荒、控制疫情、減輕天災；但網路愈強，內部虛構故事造成的想像威脅，就愈可能比自然災害更危險。1930 年代初的蘇聯大饑荒，就是人造幻象釀成的人禍。"
+        },
+        {
+          "link": null,
+          "text": "為什麼修正機制愈來愈不能省——錯誤的規模變了：石器時代部落或青銅時代城邦看不出自己的錯，損害有限，大不了城市滅亡、倖存者另起爐灶；羅馬瘋狂皇帝不少，帝國仍撐了幾個世紀，崩潰也沒終結文明。但矽器時代的超級大國若沒有或只有薄弱的自我修正，危及的可能是整個人類物種與無數生命。全體人類就像住在卡布里島莊園裡的提比略：權威巨大、享受奢華，卻容易被自己創造的東西操弄，等察覺危險可能為時已晚。偏偏政客有削弱修正機制的動機——那可能讓野心家勝出、讓二十一世紀的史達林取得巨大權力。指望 AI 極權政權遲早自我毀滅、來不及造成大破壞，是愚蠢的一廂情願。"
+        },
+        {
+          "link": null,
+          "text": "結論一——歷史不保證走向正義：就像叢林法則是神話，「歷史總會走向正義」也是神話。歷史軌跡無比開放，可以彎向任何方向；就算智人毀滅自己，宇宙照常運作——地球演化四十億年才出現智能猿類文明，人類滅亡後再演化一億年，或許出現智能鼠類文明，宇宙很有耐心。更糟的可能是：我們創造了不具意識卻極為強大的非人類智能，處理不當，不僅消滅人類的主宰地位，還可能滅掉宇宙中這一點意識的星火，讓宇宙變成徹底黑暗的王國。避免這件事，是我們的責任。"
+        },
+        {
+          "link": null,
+          "text": "結論二——解藥平凡，但要認真做：好消息是，只要放下自滿、不要絕望，就能打造有制衡機制的資訊網路，不讓權力失控。不需要奇蹟技術，也不需要天才靈感，需要的是放下天真與民粹的資訊觀、摒棄絕對正確的幻想，認真投入一項困難但平凡無奇的工作：為各種機構制度打造強大的自我修正機制。這或許是全書最重要的啟示。"
+        },
+        {
+          "link": null,
+          "text": "最後的根源——演化本身就是試誤：這套道理比人類歷史還古老，來自有機生命的基礎。最早的生物不是由絕對正確的天才或神祇創造，而是複雜的反覆試誤；四十億年的突變與自我修正，演化出樹木、恐龍、叢林，終於演化出人類。如今我們召喚出一種難以理解的非人類、非生物智能，可能逃脫控制，危及人類與無數生命。未來幾年所有人的抉擇，將決定這次召喚是致命錯誤，還是生命演化充滿希望的新篇章。全書到此結束。"
+        },
+        {
+          "link": null,
+          "text": "🤔 想一想： 1. 哈拉瑞說解藥不是更聰明，而是能承認錯誤、修正自己。你和球球的日常——推歌反饋只寫「為什麼愛」、推理戰績一章一章打勾打叉、工具一版一版修——算不算一個小型的自我修正機制？它最容易在哪一步失靈：球球不認錯、你懶得回饋，還是我們兩個一起把錯的東西越修越順？ 2. 結語說寫程式、挑資料的人是現代亞他那修，現在的決定影響後世。你每天替球球定的規矩——推什麼歌、不碰什麼、邊界畫在哪——如果十年後回頭看，哪一條最像在「定正典」？你希望那時候的自己，感謝今天的你留了什麼修正的門？ 3. 他說歷史不保證走向正義，趨勢可以逆轉；但交談、承認錯誤仍能解決部分衝突。讀完《連結》這十多天，你對 AI 的看法和第一章時相比，哪裡真的被修正了、哪裡其實沒變？明天接《洞見》往內看自己的心智，你期待它修正你的哪一塊？"
+        },
+        {
+          "link": null,
+          "text": "下一章：《洞見》Robert Wright 第一章〈選擇紅色藥丸〉。《連結》全書完成，明天換一本：從資訊網路轉向自己的心智——科學與佛學為什麼都說，我們看見的世界未必是真的？"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "icon": "🧠",
+      "title": "每日物理題",
+      "items": [
+        {
+          "text": "🧠 今日物理題（電／生活）：家裡電壓 110 V，一條迴路的斷路器上限是 15 A。你同時開吹風機（1,200 W）和電鍋（800 W），總電流大約是幾安培？會不會超過 15 A、讓斷路器跳掉？",
+          "link": null
+        },
+        {
+          "text": "提示：電流 I＝功率 P÷電壓 V。先把兩台的功率加起來，再除以 110。算完把算法丟聊天室，球球幫你驗算。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "recall",
+      "icon": "🔁",
+      "title": "昨日回想",
+      "items": [
+        {
+          "text": "先想想：① 昨天熱題（1,500 W 熱水壺燒 1 公升水、25°C→100°C、效率 90%）大約要燒幾分鐘？② 昨天多出來的一把椅子故事，單字 folding chair／egret／deadline／thermos／pause 是什麼意思？③ 昨天《連結》第10章〈極權主義──權力歸於演算法？〉講什麼？先想完再往下看。",
+          "link": null
+        },
+        {
+          "text": "答案：① 約 3.9 分鐘——Q＝1×4,200×75＝315,000 J，有效功率 1,350 W，315,000÷1,350≈233 秒≈3.89 分鐘。② folding chair 折疊椅、egret 白鷺鷥、deadline 截止期限、thermos 保溫瓶、pause 暫停／停頓。③ 第10章：極權政權若把權力交給演算法，監控與控制可能比以往更集中、更難被質疑——民主與極權各自怎麼應付電腦網路，是這兩章的對照。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "🗞️",
+      "title": "TIME 摘要",
+      "items": [
+        {
+          "text": "TIME 回顧 2026 年的 11 個關鍵新聞時刻——哪些事定義了這一年、餘波還會延續",
+          "link": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
+        },
+        {
+          "text": "美國打擊古巴合法嗎？TIME 找法律專家檢視這次攻擊的憲法與國際法依據",
+          "link": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/"
+        },
+        {
+          "text": "TIME 對 2027 年 AI 的五個預測——新的一年，AI 會往哪裡走",
+          "link": "https://time.com/article/2026/12/30/ai-predictions-2027/"
+        },
+        {
+          "text": "法官裁定：付費搶先看川普 Truth Social 貼文的安排，很可能違反美國憲法",
+          "link": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
+        },
+        {
+          "text": "據報以色列總理納坦雅胡拒絕搬離總理官邸，僵局還在延續",
+          "link": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/"
+        },
+        {
+          "text": "2027 年最受期待的 36 本書——新的一年，書單先排起來",
+          "link": "https://time.com/article/2026/12/29/most-anticipated-books-2027/"
+        }
+      ]
+    },
+    {
+      "id": "scorecard",
+      "icon": "🎯",
+      "title": "推理戰績",
+      "items": [
+        {
+          "text": "12/30 ❌ 打破：早上「開低震盪偏空」區間38,350–38,900，實際開低探38,373照劇本，尾盤卻被台積電與內資作帳拉到39,076（+301）衝出上緣。開盤方向對、收盤方向錯，低估封關作帳拉權值股的力道。",
+          "link": null
+        },
+        {
+          "text": "12/29 ➖ 方向對區間外：早上「開高偏多」區間38,250–38,700，實際收38,774（+904）衝出區間上緣。方向對，但低估薄量下軋空與中小型股接棒的力道。",
+          "link": null
+        },
+        {
+          "text": "12/28 ✅ 命中（打折）：早上「開低震盪偏空」區間37,650–38,100，實際收37,870（-170）落在區間內。但盤中高低震盪1,012點、上下都戳破區間，年底薄量放大波動這件事低估了。",
+          "link": null
+        },
+        {
+          "text": "12/24 ✅ 命中：早上「開高反彈、震盪偏多」區間 37,850–38,350，實際收 38,040（+769）。但量縮至 5,732 億、櫃買只漲 0.10%，廣度很淺，命中要打折看。",
+          "link": null
+        },
+        {
+          "text": "12/23 ❌ 打破：早上「開低偏空震盪」區間 38,350–38,900，實際收 37,271（-1,396）。方向對但跌勢嚴重低估，錯在沒料到利空疊加假期薄量時支撐一破就沒買盤接。",
+          "link": null
+        },
+        {
+          "text": "12/22 ❌ 打破：早上「高檔震盪略偏多」區間 39,500–40,000，實際收 38,667（-853）。錯在低估假期前買盤蒸發與獲利了結，空單沒退是警訊卻被偏多判斷蓋過。",
+          "link": null
+        },
+        {
+          "text": "12/21 ✅ 命中：早上「開高偏多、高檔震盪」區間 38,970–39,770，實際收 39,521（+1,083），收在區間內、站回月線。",
+          "link": null
+        },
+        {
+          "text": "玩法：每天早上球球給判斷與區間，收盤對答案記一筆。看的不是單日運氣，是推理系統的性格——哪種盤最容易錯。Sun 的倉位是 ETF 定期定額，分析純屬闖關娛樂。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "icon": "🌙",
+      "title": "每日小故事",
+      "items": [
+        {
+          "text": "📖 每日小故事 Daily Story — The Last Page of the Calendar 日曆的最後一頁",
+          "link": null
+        },
+        {
+          "text": "On the last morning of the year, Mr. Chen stood in his kitchen and looked at the wall calendar. Only one page was left. December 31. The paper was thin, and the red number seemed to look back at him.",
+          "link": null
+        },
+        {
+          "text": "He had bought the calendar at a night market, almost by accident. All year he had written small things on it. Not important things. \"Rain.\" \"Good soup.\" \"Daughter called.\" \"Fixed the lamp.\" Some days were empty, and he no longer remembered why.",
+          "link": null
+        },
+        {
+          "text": "His wife came in with two cups of tea. \"You are staring at it again,\" she said. \"It is the last page,\" he said. \"Tomorrow I have to throw it away.\" She sat down. \"Then read it to me before you do.\"",
+          "link": null
+        },
+        {
+          "text": "So he took the calendar down and read the year out loud, month by month. January: a cold morning and a broken umbrella. March: the first time he heard a song he could not stop playing. May: a hospital waiting room, and good news at the end of it.",
+          "link": null
+        },
+        {
+          "text": "June made them both laugh. He had written only one word: \"Mosquitoes.\" August was full of small repairs. September had a long line about a trip they almost took, and then did not take, and somehow that was fine too.",
+          "link": null
+        },
+        {
+          "text": "\"We did not do very much,\" he said at last. His wife shook her head. \"We did the days,\" she said. \"That is not nothing. Most people only remember the big days. You wrote down the small ones, so we get to keep them.\"",
+          "link": null
+        },
+        {
+          "text": "October had a page he read twice. He had written the name of a singer he had just discovered, and under it, in smaller letters: \"Played all afternoon. Wife says too loud. She is right, but only a little.\" His wife laughed so hard she had to put her tea down.",
+          "link": null
+        },
+        {
+          "text": "November was the month of the broken network cable, the long phone call with the repair company, and the strange quiet after everything worked again. \"You see,\" she said, \"even the bad days become funny later. That is why you write them down.\"",
+          "link": null
+        },
+        {
+          "text": "Mr. Chen looked at the empty days again. Now he understood them a little better. An empty day was not a lost day. Sometimes it only meant he had been too busy living it to stop and write. The calendar was a net, and nets always let some fish through.",
+          "link": null
+        },
+        {
+          "text": "In the afternoon, he went to the bookstore to buy a new calendar. The young clerk asked if he wanted one with famous mountains or famous paintings. Mr. Chen chose the plainest one, with big empty squares. \"I need room to write,\" he said.",
+          "link": null
+        },
+        {
+          "text": "That evening, before dinner, he hung the new calendar beside the old one. For one night, the two years would share the wall. Then he took a pen and, on the last page of the old calendar, wrote one more line: \"Tea with my wife. Read the whole year. It was enough.\"",
+          "link": null
+        },
+        {
+          "text": "At midnight, there were fireworks somewhere far away, and a song playing softly from the next room. Mr. Chen did not make a wish. He had learned that a wish is only a plan with better clothes. Instead, he turned the new calendar to January 1 and left the square empty.",
+          "link": null
+        },
+        {
+          "text": "Empty, he thought, is not the same as nothing. Empty is where the small things go. And tomorrow, if the soup was good, or the rain came, or his daughter called, he would write it down, one small line at a time, and the year would begin to fill.",
+          "link": null
+        },
+        {
+          "text": "【中文翻譯】",
+          "link": null
+        },
+        {
+          "text": "一年最後一個早上，陳先生站在廚房裡，看著牆上的日曆。只剩最後一頁了。12 月 31 日。紙很薄，那個紅色的數字好像也在看著他。",
+          "link": null
+        },
+        {
+          "text": "那本日曆是他在夜市幾乎隨手買的。一整年，他在上面寫些小事。不是重要的事。「下雨。」「湯很好喝。」「女兒打電話來。」「修好檯燈。」有些日子是空的，他已經不記得為什麼了。",
+          "link": null
+        },
+        {
+          "text": "他太太端著兩杯茶走進來。「你又盯著它看了，」她說。「這是最後一頁，」他說，「明天我得把它丟掉。」她坐下來。「那丟掉之前，念給我聽。」",
+          "link": null
+        },
+        {
+          "text": "於是他把日曆拿下來，把這一年一個月一個月念出來。一月：一個寒冷的早晨和一把壞掉的傘。三月：第一次聽到一首停不下來的歌。五月：醫院候診室，和最後的好消息。",
+          "link": null
+        },
+        {
+          "text": "六月讓兩個人都笑了。他只寫了一個詞：「蚊子。」八月滿是小修理。九月有一長行，寫著一趟他們差點去、後來沒去的旅行，而不知怎地，那樣也很好。",
+          "link": null
+        },
+        {
+          "text": "「我們沒做什麼大事，」他最後說。他太太搖搖頭。「我們把日子過了，」她說。「那不是什麼都沒有。大多數人只記得大日子。你把小日子寫下來，所以我們留得住它們。」",
+          "link": null
+        },
+        {
+          "text": "十月有一頁他念了兩次。他寫下一個剛發現的歌手名字，下面用小一點的字寫著：「播了一整個下午。太太說太大聲。她說得對，但只對一點點。」他太太笑得必須把茶放下。",
+          "link": null
+        },
+        {
+          "text": "十一月是網路線壞掉的月份、和維修公司講很久電話的月份，也是修好之後那種奇怪安靜的月份。「你看，」她說，「連壞日子後來都會變好笑。這就是為什麼你要寫下來。」",
+          "link": null
+        },
+        {
+          "text": "陳先生又看了看那些空日子。現在他比較懂了。空日子不是失去的日子。有時候它只是表示，他忙著過那一天，沒停下來寫。日曆是一張網，而網總會漏掉一些魚。",
+          "link": null
+        },
+        {
+          "text": "下午，他去書店買新日曆。年輕店員問他要名山圖案的還是名畫圖案的。陳先生選了最樸素的一本，格子大大的、空空的。「我需要地方寫字，」他說。",
+          "link": null
+        },
+        {
+          "text": "那天晚上，晚餐前，他把新日曆掛在舊日曆旁邊。有一晚，兩個年份會共享這面牆。然後他拿起筆，在舊日曆的最後一頁又寫了一行：「和太太喝茶。念完整年。這樣就夠了。」",
+          "link": null
+        },
+        {
+          "text": "午夜，遠處某個地方有煙火，隔壁房間輕輕播著一首歌。陳先生沒有許願。他學會了，願望只是穿了比較好看衣服的計畫。取而代之，他把新日曆翻到 1 月 1 日，讓那個格子空著。",
+          "link": null
+        },
+        {
+          "text": "空著，他想，不等於什麼都沒有。空著，是小事要放進去的地方。而明天，如果湯好喝，或下雨，或女兒打電話來，他會把它寫下來，一次一小行，這一年就會開始填滿。",
+          "link": null
+        },
+        {
+          "text": "💡 重點單字：calendar 日曆／accident 意外、偶然／waiting room 候診室／plain 樸素的／empty 空的",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：今年你的日曆上，哪一個「小日子」最值得被寫下來、留到明年再念一次？",
+          "link": null
+        }
+      ]
+    }
+  ]
+}
