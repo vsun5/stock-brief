@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 08:43",
+  "updatedAt": "2027-01-02 09:25",
   "sections": [
     {
       "id": "news",
@@ -37,6 +37,10 @@
       "title": "新鮮事",
       "items": [
         {
+          "text": "1/2：Blood Ouroboros — 元旦釋出的程式奇觀：一個程式印出下一種語言的程式、再印下一種……作者宣稱這樣串了 9,502 種程式語言，最後一種印回第一支、逐字節一模一樣（舊紀錄是 128 種）。裡面從 COBOL、組合語言到 Brainfuck 都有，是一群 AI agent 寫的；瀏覽器裡有互動視覺化可以點開每種語言看。提醒一句：獨立查核指出，發表當下的快照裡「完整連跑一圈」的驗證還沒跑完，所以先當壯觀的宣稱看、別急著當定論——這份保留，剛好是你讀《連結》練出來的功夫",
+          "link": "https://ghuntley.com/quine/"
+        },
+        {
           "text": "1/1：BPMDrop — 昨天才上 Hacker News 的免費小工具：把一首歌的檔案拖進瀏覽器，它就在本機算出 BPM（速度）、調性和 Camelot 代碼，零上傳、免註冊，還有範例歌可以先試。DJ 用 Camelot 找能接在一起的歌；你排歌單時如果想知道兩首歌接起來順不順、或一首歌到底多快，拖進去幾秒就有答案，檔案不出你的電腦",
           "link": "https://bpmdrop.com"
         },
@@ -59,10 +63,6 @@
         {
           "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
           "link": "https://freenet.org"
-        },
-        {
-          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
-          "link": "https://github.com/prvctice/note-mac"
         }
       ]
     },
@@ -72,16 +72,16 @@
       "title": "特價機票",
       "items": [
         {
-          "text": "台北 → 馬尼拉 來回 NT$3,635",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+          "text": "台北 → 馬尼拉 來回 NT$3,887",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20270102/"
         },
         {
-          "text": "高雄 → 東京 來回 NT$3,635",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+          "text": "高雄 → 東京 來回 NT$3,887",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20270102/"
         },
         {
-          "text": "台北 → 香港 來回 NT$4,374",
-          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+          "text": "台北 → 沖繩 來回 NT$4,128",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20270102/"
         },
         {
           "text": "即時排行看桌面 FlightRadar 面板。",
@@ -198,11 +198,11 @@
       "title": "每日物理題",
       "items": [
         {
-          "text": "🧠 今日物理題（力／生活）：公園的蹺蹺板，支點在正中間。你 30 公斤的孫子坐在離支點 2 公尺的一端。你體重 65 公斤，要坐在離支點多遠的地方，蹺蹺板才會平衡、不往任何一邊倒？（假設蹺蹺板本身重量忽略）",
+          "text": "🧠 今日物理題（熱／生活）：你有一杯 300 公克、80°C 的熱咖啡，丟進 50 公克、0°C 的冰塊。假設杯子本身不吸熱、也沒有熱散失到空氣中，冰全部融化後，整杯咖啡最後大約幾度？（水的比熱 4,200 J/(kg·°C)；冰的融化潛熱 334,000 J/kg，融化時溫度維持 0°C，融化後的水再跟著升溫）",
           "link": null
         },
         {
-          "text": "提示：槓桿平衡時，兩邊的力矩相等：重量×距離＝重量×距離。體重不用換成牛頓，兩邊的 g 會消掉。算完把算法丟聊天室，球球幫你驗算。",
+          "text": "提示：咖啡放出的熱＝冰融化需要的熱＋融化後那 50 公克水升溫需要的熱。設最後溫度為 T，列一條方程式解 T。算完把算法丟聊天室，球球幫你驗算。",
           "link": null
         }
       ]
@@ -213,11 +213,11 @@
       "title": "昨日回想",
       "items": [
         {
-          "text": "先想想：① 昨天電題（吹風機 1,200 W＋電鍋 800 W、電壓 110 V、斷路器上限 15 A）總電流約幾安培、會不會跳？② 昨天日曆故事的單字 calendar／accident／waiting room／plain／empty 是什麼意思？③ 昨天《連結》第11章〈矽幕──全球帝國、或是全球分裂？〉講什麼？先想完再往下看。",
+          "text": "先想想：① 昨天力題（30 公斤的孫子坐在離支點 2 公尺處、你 65 公斤）你要坐離支點多遠，蹺蹺板才平衡？② 昨天第一首歌故事的單字 earphones／audience／rough／favourite／discover 是什麼意思？③ 昨天《連結》結語〈打造自我修正機制〉講什麼？先想完再往下看。",
           "link": null
         },
         {
-          "text": "答案：① 約 18.2 A，會跳——總功率 2,000 W÷110 V≈18.2 A，超過 15 A 上限。② calendar 日曆、accident 意外／偶然、waiting room 候診室、plain 樸素的、empty 空的。③ 第11章：AI 與數位帝國可能把世界切成互不相通的「矽幕」兩邊——人類不是走向一個全球帝國，就是分裂成幾個由演算法治理的陣營，連真相都各說各話。",
+          "text": "答案：① 約 0.92 公尺——30×2＝65×距離，距離＝60÷65≈0.92 公尺，重的坐近一點。② earphones 耳機、audience 聽眾、rough 粗糙的、favourite 最愛的、discover 發現。③ 結語：問題不在人性，而在資訊網路重秩序輕真相、權力跑得比智慧快；解方是打造強而有力的自我修正機制，讓錯誤能被指出、被改掉。",
           "link": null
         }
       ]
@@ -228,28 +228,28 @@
       "title": "TIME 摘要",
       "items": [
         {
-          "text": "古巴總統放話「絕不投降」，美國駐哈瓦那大使館發布新警告，勸美國人考慮離開古巴",
-          "link": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/"
+          "text": "南加州遭強力風暴襲擊、面臨危險洪水，豪雨迫使居民撤離，也打亂了跨年慶祝",
+          "link": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/"
         },
         {
           "text": "為什麼 2027 年是歐洲的關鍵選舉年——多國大選接連登場，版圖可能重洗",
           "link": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/"
         },
         {
-          "text": "美國 Medicaid 新的工作要求 1 月 1 日上路，數百萬人的醫療保障受影響",
-          "link": "https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/"
+          "text": "TIME 對 2027 年 AI 的五個預測——新的一年，AI 的走向先被攤開來猜一輪",
+          "link": "https://time.com/article/2026/12/30/ai-predictions-2027/"
         },
         {
-          "text": "中國寵物經濟為什麼越長越大——狗的婚禮、AI 伴侶，陪伴成了生意",
-          "link": "https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/"
+          "text": "塑造 2026 年的 11 個新聞時刻——回頭看這一年，哪些瞬間真的改變了走向",
+          "link": "https://time.com/article/2026/12/30/2026-news-moments-defining/"
         },
         {
           "text": "中國把微短劇捧紅了，現在又想管住它——AI 催生的爆發與成癮疑慮",
           "link": "https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/"
         },
         {
-          "text": "為什麼 Dario Amodei 是 TIME 2026 年度風雲人物——總編輯親自說明選擇理由",
-          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+          "text": "古巴總統放話「絕不投降」，美國駐哈瓦那大使館發布新警告，勸美國人考慮離開古巴",
+          "link": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/"
         }
       ]
     },
@@ -298,59 +298,59 @@
       "title": "每日小故事",
       "items": [
         {
-          "text": "📖 每日小故事 Daily Story — The First Song of the Year 今年的第一首歌",
+          "text": "📖 每日小故事 Daily Story — The Photograph He Almost Deleted 他差點刪掉的照片",
           "link": null
         },
         {
-          "text": "On the first morning of the new year, Mr. Chen woke up before his wife. The house was quiet. Outside, the street was empty, and the light was the pale grey that comes before the sun makes up its mind.",
+          "text": "On the second morning of the new year, Mr. Chen decided to clean his phone. A small message had been warning him for weeks: storage almost full. He made tea, sat down, and opened his photos with the serious face of a man going to war.",
           "link": null
         },
         {
-          "text": "He made tea and sat by the window with his earphones in his hand. For many years, he had a small rule: the first song of the year matters. Not because it brings luck. He did not believe in luck very much. But a first song is like a first step. It tells your feet which way the day is going.",
+          "text": "Most of them were easy to delete. Blurry receipts. Screenshots of train times he no longer needed. Five photographs of the same sunset, taken one after another, as if the sun might change its mind. He deleted them quickly and felt lighter with every tap.",
           "link": null
         },
         {
-          "text": "The trouble was choosing. His phone held more than a thousand songs he loved. Old songs, new songs, songs by singers who had vanished, songs he had found by accident at two in the morning. Every one of them wanted to be first.",
+          "text": "Then he stopped. The photograph was from last autumn, at the morning market. His wife was turning towards him, laughing, one hand half covering her face. The light was too bright. One of her eyes was closed. As a photograph, it was honestly quite bad.",
           "link": null
         },
         {
-          "text": "He scrolled and scrolled. A rock song, strong and loud. No, too early for drums. A sad song, beautiful and slow. No, not on the first morning. A song his daughter used to hum when she was small. He smiled, but he kept scrolling.",
+          "text": "He remembered the moment. A vegetable seller had given them an extra bunch of spring onions and said, \"For the young couple.\" His wife had laughed so hard that she had to hold on to his arm. He had taken the picture without thinking, the way you catch something falling.",
           "link": null
         },
         {
-          "text": "His wife came into the kitchen, still half asleep. \"You are choosing again,\" she said. \"Every year you choose for an hour.\" \"This year I will be fast,\" he said. She poured her tea. \"You said that last year.\"",
+          "text": "His finger moved towards the delete button, and then it stopped. In his album there were many perfect photographs: trips, birthdays, his daughter in her graduation gown, his wife standing straight and smiling for the camera. Those pictures showed where they had been.",
           "link": null
         },
         {
-          "text": "Then he remembered something. Last spring, in a small shop, an old woman had been singing while she folded paper bags. She was not singing for anyone. She was just singing, the way people breathe. He had stood there with his change in his hand, listening, and for a moment the whole shop had felt warm.",
+          "text": "But this blurry one showed something else. It showed how they had been. The laugh before the pose. The hand before it remembered to be tidy. He thought that a perfect photograph keeps the place, but an imperfect one sometimes keeps the person.",
           "link": null
         },
         {
-          "text": "He could not remember the words. He could not even remember the tune, exactly. But he remembered the feeling: a song does not need an audience to be complete. It only needs one person who means it.",
+          "text": "His wife came in with two oranges. \"Still cleaning?\" she asked. He showed her the picture. \"Delete that,\" she said at once. \"My hair is a mess.\" \"No,\" he said. \"This one stays.\" She looked at it again, longer this time, and her face changed a little.",
           "link": null
         },
         {
-          "text": "So Mr. Chen put his phone down. He took off the earphones. And in the quiet kitchen, in his old, rough voice, he sang the first song of the year himself. It was a song from his youth, half remembered, with two wrong notes and one line he had to invent.",
+          "text": "\"The spring onions,\" she said. \"He called us young.\" \"We were young,\" said Mr. Chen. \"We were sixty,\" she said, and they both laughed, there in the kitchen, almost the way she was laughing in the photograph.",
           "link": null
         },
         {
-          "text": "His wife did not laugh. She listened, holding her tea with both hands. When he finished, she said, \"Again. The wrong part too.\" So he sang it again, wrong notes and all, and this time she joined in on the last line, softly, the way she used to when they were young.",
+          "text": "He went back to cleaning. He deleted two hundred screenshots, a year of receipts, and four of the five sunsets. The warning message went away. Then he put the market photograph into his favourites, where the best things lived.",
           "link": null
         },
         {
-          "text": "He thought about all the singers he had followed over the years. Some were famous, some sang to almost nobody, and some had disappeared without a word, taking hundreds of songs with them. He had learned to save what he loved, because the internet forgets faster than people do. But this morning's song could not be saved or downloaded. It existed only in the kitchen, and that was exactly why it felt safe.",
+          "text": "In the evening, he printed it small and put it on the fridge with a magnet. His wife pretended to complain every time she opened the fridge, but she never took it down. Some mornings she touched the corner of it while the kettle boiled, the way you check that a thing is still there.",
           "link": null
         },
         {
-          "text": "\"Next year,\" his wife said, \"you will choose for an hour again.\" \"Maybe,\" he said. \"But now I know the trick. If I cannot choose, I can sing.\" She laughed. \"Then the neighbours will know it is New Year.\"",
+          "text": "Mr. Chen thought about all the things he kept: songs, photographs, old notebooks, tools he might never use again. Keeping everything, he knew, is another way of losing things, because nothing can be found. But deleting everything imperfect is a way of losing them too.",
           "link": null
         },
         {
-          "text": "Later, he would listen to his thousand songs. There would be new singers to discover, and old favourites to return to, and perhaps one song this year that would stay with him for a thousand plays. He was looking forward to all of it.",
+          "text": "So he made a small rule for the year. Delete what only takes space. Keep what still makes a sound when you touch it, even if it is blurry, even if one eye is closed.",
           "link": null
         },
         {
-          "text": "But the first song was already done, and it had not come from a phone or a stage or a faraway singer. It had come from his own kitchen. Mr. Chen wrote one line in his new calendar: \"January 1. Sang first. Wife joined. Good start.\"",
+          "text": "Outside, the street was quiet, and the new year was only two days old. On the fridge, his wife laughed forever at being called young, and the photograph, bad as it was, had never looked better.",
           "link": null
         },
         {
@@ -358,63 +358,63 @@
           "link": null
         },
         {
-          "text": "新年的第一個早上，陳先生比太太早醒。屋子很安靜。外面街道空空的，天光是太陽還沒拿定主意之前的那種淡灰色。",
+          "text": "新年的第二個早上，陳先生決定清理他的手機。一個小訊息已經警告他好幾週了：儲存空間快滿了。他泡了茶，坐下來，用一副要上戰場的認真表情打開相簿。",
           "link": null
         },
         {
-          "text": "他泡了茶，拿著耳機坐在窗邊。很多年來，他有一條小規矩：一年裡的第一首歌很重要。不是因為它帶來好運。他不太相信好運。但第一首歌像第一步，它告訴你的腳，今天要往哪個方向走。",
+          "text": "大多數照片都很容易刪。模糊的收據。不再需要的火車時刻截圖。同一個夕陽連拍五張，好像太陽會改變主意似的。他刪得很快，每點一下都覺得輕一點。",
           "link": null
         },
         {
-          "text": "麻煩在於選。他的手機裡有一千多首他愛的歌。老歌、新歌、已經消失的歌手唱的歌、凌晨兩點意外找到的歌。每一首都想當第一首。",
+          "text": "然後他停住了。這張照片是去年秋天在早市拍的。他太太正轉向他，大笑著，一隻手半遮著臉。光太亮了，她一隻眼睛閉著。作為一張照片，它老實說拍得相當差。",
           "link": null
         },
         {
-          "text": "他滑啊滑。一首搖滾，強勁大聲。不行，鼓還太早。一首悲歌，美麗緩慢。不行，不要在第一個早上。一首女兒小時候常哼的歌。他笑了，但繼續滑。",
+          "text": "他記得那個時刻。一位賣菜的老闆多送了他們一把蔥，說：「給這對年輕夫妻。」他太太笑得太厲害，不得不扶著他的手臂。他想都沒想就拍了下來，像接住一樣正在掉落的東西。",
           "link": null
         },
         {
-          "text": "他太太走進廚房，還半睡半醒。「你又在選了，」她說，「每年你都要選一個小時。」「今年我會很快，」他說。她倒了茶。「去年你也這樣說。」",
+          "text": "他的手指移向刪除鍵，然後停住了。他的相簿裡有很多完美的照片：旅行、生日、女兒穿著畢業袍、太太站得筆直對著鏡頭微笑。那些照片記錄了他們去過哪裡。",
           "link": null
         },
         {
-          "text": "然後他想起一件事。去年春天，在一間小店裡，一位老太太一邊摺紙袋一邊唱歌。她不是唱給誰聽，她只是唱著，像人呼吸一樣。他站在那裡，手裡拿著找的零錢，聽著，有那麼一刻，整間店都暖了起來。",
+          "text": "但這張模糊的記錄了別的東西。它記錄了他們當時是什麼樣子。擺姿勢之前的笑。手還沒想起要整理好之前的樣子。他想，完美的照片留住地方，不完美的，有時留住人。",
           "link": null
         },
         {
-          "text": "他記不得歌詞，甚至記不得旋律到底是什麼。但他記得那個感覺：一首歌不需要聽眾才完整，它只需要一個真心唱的人。",
+          "text": "他太太拿著兩顆橘子走進來。「還在清？」她問。他把照片給她看。「刪掉那張，」她立刻說，「我頭髮亂死了。」「不要，」他說，「這張留著。」她又看了一次，這次看得久一點，臉上的表情微微變了。",
           "link": null
         },
         {
-          "text": "於是陳先生放下手機，摘下耳機。在安靜的廚房裡，用他那把老而粗糙的嗓子，他自己唱了今年的第一首歌。那是年輕時的歌，記得一半，有兩個錯音，還有一句是他自己編的。",
+          "text": "「那把蔥，」她說。「他叫我們年輕。」「我們本來就年輕，」陳先生說。「我們都六十了，」她說，兩個人在廚房裡笑了起來，幾乎就像她在照片裡笑的那樣。",
           "link": null
         },
         {
-          "text": "他太太沒有笑。她雙手捧著茶，聽著。他唱完，她說：「再一次。錯的地方也要。」於是他又唱了一遍，錯音全在，這一次她輕輕跟上了最後一句，像年輕時那樣。",
+          "text": "他回去繼續清理。他刪了兩百張截圖、一年的收據、五個夕陽裡的四個。警告訊息消失了。然後他把早市那張照片放進他的最愛裡，最好的東西都住在那裡。",
           "link": null
         },
         {
-          "text": "他想起這些年追過的歌手。有些很有名，有些幾乎沒人聽，有些無聲無息消失，帶走幾百首歌。他學會了把愛的存下來，因為網路比人忘得更快。但今天早上這首歌不能存、不能下載，它只存在廚房裡，而正因如此，它讓人安心。",
+          "text": "晚上，他把照片印成小張，用磁鐵貼在冰箱上。他太太每次開冰箱都假裝抱怨，但從來沒有把它拿下來。有些早上，水壺燒著的時候，她會摸一下照片的角，像確認一樣東西還在那裡。",
           "link": null
         },
         {
-          "text": "「明年，」他太太說，「你又要選一個小時了。」「也許吧，」他說，「但我現在知道訣竅了。選不出來，就自己唱。」她笑了。「那鄰居就知道過年了。」",
+          "text": "陳先生想著他留著的所有東西：歌、照片、舊筆記本、可能再也不會用的工具。他知道，什麼都留，是另一種失去，因為什麼都找不到。但把不完美的都刪掉，也是一種失去。",
           "link": null
         },
         {
-          "text": "晚一點，他會去聽他那一千首歌。會有新歌手等著發現，有老愛歌等著重聽，也許今年還會有一首歌陪他聽上一千遍。這些他都很期待。",
+          "text": "於是他為這一年定了一條小規矩。刪掉只佔空間的。留住摸上去還會發出聲音的，哪怕它模糊，哪怕一隻眼睛閉著。",
           "link": null
         },
         {
-          "text": "但第一首歌已經唱完了，它不是來自手機、舞台或遠方的歌手，它來自他自己的廚房。陳先生在新日曆上寫了一行：「1 月 1 日。自己先唱。太太跟上。好的開始。」",
+          "text": "外面街道很安靜，新年才過了兩天。冰箱上，他太太永遠在為被叫年輕而大笑，而那張照片，差歸差，從來沒有這麼好看過。",
           "link": null
         },
         {
-          "text": "💡 重點單字：earphones 耳機／audience 聽眾／rough 粗糙的／favourite 最愛的／discover 發現",
+          "text": "💡 重點單字：storage 儲存空間／blurry 模糊的／screenshot 截圖／pose 姿勢／imperfect 不完美的",
           "link": null
         },
         {
-          "text": "🤔 想一想：如果今年的第一首歌由你自己選，你會選哪一首？為什麼是它？",
+          "text": "🤔 想一想：你的手機裡，有沒有一張拍得不好、卻捨不得刪的照片？它留住的是什麼？",
           "link": null
         }
       ]
