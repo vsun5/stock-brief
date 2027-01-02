@@ -79,6 +79,20 @@
           "date": "2027-01-01"
         }
       ]
+    },
+    {
+      "id": "why-buddhism-is-true",
+      "title": "洞見",
+      "author": "Robert Wright",
+      "status": "reading",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "《洞見》Robert Wright 第1章〈選擇紅色藥丸〉",
+          "file": "books/why-buddhism-is-true/chapter-01.json",
+          "date": "2027-01-02"
+        }
+      ]
     }
   ]
 }
