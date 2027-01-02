@@ -1,0 +1,423 @@
+{
+  "updatedAt": "2027-01-02 08:43",
+  "sections": [
+    {
+      "id": "news",
+      "icon": "📌",
+      "title": "今日要聞",
+      "items": [
+        {
+          "text": "12/31 盤前（封關日）：開低震盪偏空，基準區間38,300–38,900。Fed紀要偏鷹、美股連三跌、費半跌1.49%，台指期夜盤重挫720點收38,470；但昨日正價差約114點，現貨開盤估38,400–38,600，不是直接跌720。",
+          "link": null
+        },
+        {
+          "text": "今天看：加權守月線約38,620與昨日低點38,373、台積電守2,140（期貨夜盤收2,143）；櫃買站回300、量能放大才是買盤真回來。外資昨賣超164.41億、淨空單104,552口，封關作帳可能拉尾盤，別只看開盤。",
+          "link": null
+        },
+        {
+          "text": "事件：今天2026封關、正常交易至13:30，09:30中國12月PMI、今晚21:30美初領失業金；1/1台美休市且晶片管制法案生效，台股連休3天，1/4開紅盤。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "reminders",
+      "icon": "⏰",
+      "title": "提醒",
+      "items": [
+        {
+          "text": "LiveContainer 先擱置：660 帳號被 Apple 卡住、vsun5 在 iloader 裝不了，手機先丟一邊，Mac 主場照玩。503 的修法（Mac OS X 標頭）與路線都記著了，哪天想再戰不用重走。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "fresh",
+      "icon": "✨",
+      "title": "新鮮事",
+      "items": [
+        {
+          "text": "1/1：BPMDrop — 昨天才上 Hacker News 的免費小工具：把一首歌的檔案拖進瀏覽器，它就在本機算出 BPM（速度）、調性和 Camelot 代碼，零上傳、免註冊，還有範例歌可以先試。DJ 用 Camelot 找能接在一起的歌；你排歌單時如果想知道兩首歌接起來順不順、或一首歌到底多快，拖進去幾秒就有答案，檔案不出你的電腦",
+          "link": "https://bpmdrop.com"
+        },
+        {
+          "text": "12/31：GitHub Wrapped 2026 — 跨年這天正好玩：輸入 GitHub 帳號（不用登入、只讀公開資料），它把你 2026 年的 commits、最長連續天數、最忙的月份、星星和常用語言做成一支像 Spotify Wrapped 的小故事，最後還有一張卡可以存下來。你今年在 GitHub 上留下的足跡，今天看剛剛好",
+          "link": "https://git-wrapped.com/github-wrapped-2026"
+        },
+        {
+          "text": "12/30：2027 公共領域日 — 後天 1/1 起，1931 年的作品在美國滿 95 年版權、正式變成大家的：卓別林《城市之光》、1931 版《科學怪人》和《德古拉》、賽珍珠《大地》、還有歌〈As Time Goes By〉〈All of Me〉〈Mood Indigo〉（詞曲版權到期，錄音是另一回事）；達利那幅融化的時鐘也是 1931 年的。每年元旦都有一整年的文化被「還給大家」，今年這批特別星光熠熠",
+          "link": "https://getaugre.com/blog/public-domain-day-2027"
+        },
+        {
+          "text": "12/29：The Wisdom Table — 一位 80 歲、修禪六十年、自稱不會寫程式的裁縫師，在 iPad 上跟 Claude 聊了幾個月做出來的網站：丟一個人生問題，選最多十位智者（佛陀、蘇格拉底、馬可·奧理略、安寧病房護士、你阿嬤……共 90 多位）圍一桌一起回答，還會彼此點頭或輕輕不同意；免費、無帳號、無廣告，回答是 AI 依他們的思想想像的、不是原話。他 12/16 貼上 Hacker News 衝到 500 多分，兩週來了 25,000 人——用說的做工具這件事，你不孤單",
+          "link": "https://wisdomtable.ai/"
+        },
+        {
+          "text": "12/28：NoModem — 12/17 才開的開源專案，把 US$5 的 ESP32-S3 的 Wi-Fi 無線電當軟體無線電用，硬是變成一支 4G LTE 手機：沒有 modem 晶片、沒有 SIM 卡（SIM 是一個檔案），還附一個只聽不發射的基地台掃描器；你玩 STM32 的應該會看得眼睛發亮（連線發射只能在實驗室，掃描器才是一般人能玩的）",
+          "link": "https://github.com/jonathanmuller/NoModem"
+        },
+        {
+          "text": "12/27：Freenet 1.0 — 12/25 聖誕節發布的「不用伺服器的網路」，app 跑在使用者自己的電腦上、連作者都管不了用戶，已經有 180+ 個 app 在上面跑；創辦人 Ian Clarke 從 1999 年等到現在，剛好呼應你在讀的《連結》",
+          "link": "https://freenet.org"
+        },
+        {
+          "text": "12/25：NOTE — 12/14 才誕生的免費開源 Mac 樂器，15 種合成樂器＋15 種跟著音樂動的畫面，一個鍵彈和弦、錄六軌加鼓，還記得你剛彈過的 3 分鐘",
+          "link": "https://github.com/prvctice/note-mac"
+        }
+      ]
+    },
+    {
+      "id": "flights",
+      "icon": "✈️",
+      "title": "特價機票",
+      "items": [
+        {
+          "text": "台北 → 馬尼拉 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "高雄 → 東京 來回 NT$3,635",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "台北 → 香港 來回 NT$4,374",
+          "link": "https://the-frequent-traveler.com.tw/asia-lcc-deals-20261231/"
+        },
+        {
+          "text": "即時排行看桌面 FlightRadar 面板。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "icon": "📖",
+      "title": "每日一章",
+      "items": [
+        {
+          "link": null,
+          "text": "《洞見》Robert Wright 第1章〈選擇紅色藥丸〉"
+        },
+        {
+          "link": null,
+          "text": "核心主張：新書開場，Wright 把全書的問題濃縮成一個選擇——我們日常看見的世界，有很大一部分是被大腦扭曲過的幻覺；佛學說看清這一點能帶來自由，而現代科學（尤其是演化心理學）能解釋幻覺為什麼會被裝進我們腦中。兩條路指向同一個結論：我們都住在某種「母體」裡，差別只在要不要醒來。"
+        },
+        {
+          "link": null,
+          "text": "故事例子——《黑客帝國》的紅藍藥丸：尼奧以為自己過著正常生活，其實身體躺在吊艙裡，意識活在機器打造的夢境中。墨菲斯給他兩顆藥：藍色回到夢境，紅色醒來看真相。Wright 說這個選擇看似好萊塢式誇張，但有一群人看完電影覺得這根本是自己人生的寓言。"
+        },
+        {
+          "link": null,
+          "text": "那群人是「西方佛教徒」：多半不是生來信佛，而是在人生某階段主動選擇了一種剝掉輪迴、神明等超自然元素的佛教，核心實踐是冥想加上佛學哲學。他們早就相信眼中的世界是扭曲的現實，扭曲了人生、也傷害自己和身邊的人；電影上映後，「我選擇紅色藥丸」成了他們簡單易記的口號，這部片也被叫作「達摩電影」。"
+        },
+        {
+          "link": null,
+          "text": "作者自己的位置——和電影的奇妙連結：1999 年電影上映幾個月後 Wright 才發現，基努·李維為演尼奧做準備時，導演給了他三本書，其中一本正是 Wright 早幾年寫的《道德動物》。他不確定導演看見了什麼聯繫，但他自己看見的聯繫是：演化心理學研究的，正是大腦如何被自然選擇設計來誤導我們、甚至奴役我們。"
+        },
+        {
+          "link": null,
+          "text": "關鍵概念——自然選擇只「關心」一件事：把基因傳給下一代。它不是有意識的設計師，只是盲目的過程；有利於基因傳播的特性留下來，不利的被淘汰。留下的包括心理特性——固化在腦中的結構與演算法。所以引導我們日常生活的感知、思想、情感，首要任務不是準確描繪現實；它們呈現的世界，有時就不是真實世界。欺騙，是大腦的內建功能之一。"
+        },
+        {
+          "link": null,
+          "text": "先說清楚：幻覺不全是壞事。Wright 說自己最幸福的一些時刻就來自幻覺（例如小時候相信牙仙子）。但焦躁到整夜睡不著、連日無望沮喪、對他人或自己的仇恨、遠超實際需要的貪婪衝動——這些看似「很真實」的情緒，細看都有幻覺的成分；若能拿掉那個成分，生活會變好。而絕望、仇恨、貪婪正是戰爭與暴行的源頭，所以把幻覺攤開來檢視，價值不只是個人的。"
+        },
+        {
+          "link": null,
+          "text": "日常幻覺——垃圾食品：吃下甜甜圈得到短暫滿足，幾分鐘後卻更渴望下一個。Wright 用這個例子開頭有兩個理由：一是它顯示幻覺可以多麼微妙——吃甜甜圈時你不會以為自己是救世主；二是它正中佛陀教誨的核心：深深迷戀感官愉悅，而快感稍縱即逝，消失後留下更強的渴求。下一個甜甜圈、下一次升職、下一次網購……興奮總會退去，又總讓人想要更多。"
+        },
+        {
+          "link": null,
+          "text": "關鍵概念——「苦」也可以譯作「不滿足」：佛陀說人生充滿 dukkha，常譯為「苦」，但有些學者指出在某些語境下譯成「不滿足」更準確。滾石樂隊唱的「我無法得到滿足」，在 Wright 看來就是佛教所描述的人類境況——不是痛到受不了，而是永遠差那麼一點。"
+        },
+        {
+          "link": null,
+          "text": "幻覺到底藏在哪裡——對幸福感的過高預期：問你「再吃一個甜甜圈、再升一級，能帶來永恆幸福嗎」，你理智上當然說不能。但追求的當下，我們的想像是有偏的：只預想升職多賺的錢，很少想隨之而來的棘手責任；只想到甜甜圈多美味，不想吃完幾分鐘後更想吃、糖分退了之後的疲倦焦躁。腦中還常有個沒說出口的假設：達成某個長久目標之後，就可以放鬆了，事情會一直變好。"
+        },
+        {
+          "link": null,
+          "text": "為什麼快感會消失——自然選擇的三個設計原則：假設你是設計師，要造出善於傳播基因的生物，讓牠們去吃飯、求偶、贏得尊重、超越對手。合理原則有三：第一，達成目標要帶來快感，動物才願意追求；第二，快感不能持久，否則第一餐就是最後一餐，基因傳不下去；第三，大腦要多注意第一條（快感將至）、少注意第二條（快感會退），否則生物會開始矛盾、厭倦，懷疑自己為什麼要追。"
+        },
+        {
+          "link": null,
+          "text": "三條原則合起來，就是佛陀診斷的人類窘境的科學版解釋：快樂易逝、陷入週而復始的不滿足，不是設計失誤，而是設計本身。自然選擇不「想要」我們快樂，它只「想要」我們多產；讓我們多產的方法，就是把對快感的預期做得很強、把快感的持續時間做得很短。"
+        },
+        {
+          "link": null,
+          "text": "科學證據——猴子與多巴胺：研究者把甜果汁滴到猴子舌頭上，監測與快感預期相關的多巴胺神經元。起初果汁入口時多巴胺大增；等猴子學會「燈亮之後有果汁」，多巴胺的峰值逐漸移到燈亮的那一刻，真正喝到果汁時的反應反而變小。換句話說，期待甜味的快感愈來愈強，實際嚐到的快感愈來愈弱。"
+        },
+        {
+          "link": null,
+          "text": "把這個機制套回甜甜圈：第一次吃，美味本身讓多巴胺衝高；之後再吃，峰值出現在吃之前——盯著甜甜圈渴望的時候——而真正咬下去那一口帶來的，遠不如第一次。吃之前的亢奮來自過高的期許，吃之後的落差是期許破滅的生化反應。當你期待的快感比實際得到的更強，你就是被誤導了，程度輕重而已。聽起來殘酷，但自然選擇的職責是製造傳播基因的機器，需要植入幻覺時，它不會猶豫。"
+        },
+        {
+          "link": null,
+          "text": "轉折——「無用的洞見」：以上是用科學之光（Wright 叫它「達爾文之光」）照亮幻覺：我們知道了幻覺為什麼被植入。但如果目標是真的從幻覺中解放，這種知道幫助有限。他給了一個小實驗：先想清楚「對甜食的慾望是幻覺，慾望承諾的快感比實際得到的多」，然後把一個砂糖甜甜圈放在面前十五公分處——慾望有神奇地變弱嗎？他自己的答案是：沒有。"
+        },
+        {
+          "link": null,
+          "text": "關鍵概念——享樂跑步機：研究演化心理學後 Wright 發現，知道真相不一定讓生活變好，有時反而更糟。你還是在跑步機上徒勞地追快感，只是現在你多了一層意識：你看得出這是台跑步機、是特意設計讓你不停跑的、而且通常到不了任何終點——然後你繼續跑。藏傳佛教老師詠給·明就仁波切說，幸福是在「因意識到精神痛苦而不適」和「被痛苦控制而不適」之間做選擇；Wright 說演化心理學給他的是兩者中最糟的組合：兩種不適一起來。"
+        },
+        {
+          "link": null,
+          "text": "他借了兩句話總結自己的處境：他覺得自己找到了真理，卻沒有找到「道路」；真理本該叫人得自由，但看清幻覺如何奴役我們，並不等於拿到赦免令。於是問題變成：有沒有一種方法，能把人類本性的科學真相，轉化成可以實際操作的形式——不只辨認和解釋幻覺，還能幫人從中解放？他開始懷疑，西方佛學可能正是那條路：佛學教義與現代心理學多有不謀而合之處，而冥想可能是針對這些真相的實際對策。"
+        },
+        {
+          "link": null,
+          "text": "於是 2003 年 8 月，他去麻薩諸塞州鄉下參加第一次冥想靜修：整整一週，沒有電子郵件、沒有外界消息、不與人交談。修的是近年在西方流行的「正念冥想」。一般對正念的描述是留心當下、清晰直接地體驗，不要被精神困惑蒙蔽——停下來，聞聞玫瑰花香。Wright 說這描述準確，但不深刻：它只是正念的開端，甚至是個誤導性的開端。"
+        },
+        {
+          "link": null,
+          "text": "故事例子——古代經文裡的正念一點都不玫瑰：被譯作「正念」的 sati，在古代佛經《四念處經》裡，修法包括觀想身體充滿種種不淨——膽汁、痰、膿、血、汗、尿等等，還要想像身體死後膨脹瘀黑、膿爛充滿。沒有暢銷書叫《停下來，聞聞糞》。Wright 說這沒什麼好譴責的：所有精神傳統都隨時代演化、有所取捨，現代正念是對古代傳統的選擇性繼承；關鍵是這條繼承沒有切斷與古代思想的哲學連結。"
+        },
+        {
+          "link": null,
+          "text": "共同的哲學基礎——我們都住在母體裡：深究現代與古代正念的內在邏輯，會得到同一個驚人結論。如果孜孜不倦地探尋下去，你看到的會是紅色藥丸帶你去的世界，兔子洞比想像中深。Wright 在第一次靜修中就有震撼的體驗，之後讀更多佛學、請教專家、參加更多靜修，養成每日冥想的習慣。"
+        },
+        {
+          "link": null,
+          "text": "佛教的圖景比演化心理學更激進，也更普遍：幻覺以微妙的方式滲透日常感知與思考，影響力遠超想像，而且看起來合情合理。他越深入佛學越覺得它激進，越多用現代心理學檢視又越覺得合理。現實中的「母體」沒有電影那麼離奇，但同樣充滿誤導、令人壓抑，是人迫切需要逃離的。好消息是：佛法修行給了很大的希望——它對問題有直白的診斷，也給了療法；療法生效時帶來的不只是幸福，還有更接近事物本質的清晰。"
+        },
+        {
+          "link": null,
+          "text": "結論——這本書只負責指出那扇門：近年開始冥想的人多半為了減壓或處理個人問題，未必意識到自己接近了一個根本選擇的門檻。Wright 說本書的目的就是指出門的位置、概述門另一側的世界，並從科學角度解釋為什麼那一側比我們熟悉的世界更真實。至於跨不跨過去——那是每個人自己的選擇，就像墨菲斯只能指門，真正走過去的是尼奧自己。"
+        },
+        {
+          "link": null,
+          "text": "🤔 想一想： 1. Wright 說幻覺的核心是「期待的快感比得到的強、得到後很快消退、然後想要下一個」。你每天的生活裡——推歌、做工具、看盤、找新鮮事——哪一樣最像甜甜圈，哪一樣不像？陪伴型的快樂（例如一首歌陪你一兩個小時慢慢綁定）和追逐型的快樂，差別是不是就在這裡？ 2. 他說知道真相卻改不了，是「兩個世界中最糟的」：看得出跑步機，還繼續跑。你有沒有這種經驗——明知某種情緒或習慣是怎麼回事，知道之後反而多一層自責？如果「知道」不夠，什麼樣的「道路」才真的有用：改環境、改習慣，還是有人陪著走？ 3. 紅藍藥丸的選擇裡，有沒有一個舒服的幻覺是你寧可不拆的？拆穿幻覺一定比較幸福嗎，還是要看拆完之後有沒有路可走——這和你這一年「簡、靜、慢」的生活選擇，有沒有關係？"
+        },
+        {
+          "link": null,
+          "text": "下一章：《洞見》Robert Wright 第2章〈沒有痛感的痛〉。這一章講快感的幻覺藏在期待裡；下一章換到另一端——如果痛也可以被拆開來看，「痛本身」和「我很痛」之間，能不能分開？"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "icon": "🧠",
+      "title": "每日物理題",
+      "items": [
+        {
+          "text": "🧠 今日物理題（力／生活）：公園的蹺蹺板，支點在正中間。你 30 公斤的孫子坐在離支點 2 公尺的一端。你體重 65 公斤，要坐在離支點多遠的地方，蹺蹺板才會平衡、不往任何一邊倒？（假設蹺蹺板本身重量忽略）",
+          "link": null
+        },
+        {
+          "text": "提示：槓桿平衡時，兩邊的力矩相等：重量×距離＝重量×距離。體重不用換成牛頓，兩邊的 g 會消掉。算完把算法丟聊天室，球球幫你驗算。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "recall",
+      "icon": "🔁",
+      "title": "昨日回想",
+      "items": [
+        {
+          "text": "先想想：① 昨天電題（吹風機 1,200 W＋電鍋 800 W、電壓 110 V、斷路器上限 15 A）總電流約幾安培、會不會跳？② 昨天日曆故事的單字 calendar／accident／waiting room／plain／empty 是什麼意思？③ 昨天《連結》第11章〈矽幕──全球帝國、或是全球分裂？〉講什麼？先想完再往下看。",
+          "link": null
+        },
+        {
+          "text": "答案：① 約 18.2 A，會跳——總功率 2,000 W÷110 V≈18.2 A，超過 15 A 上限。② calendar 日曆、accident 意外／偶然、waiting room 候診室、plain 樸素的、empty 空的。③ 第11章：AI 與數位帝國可能把世界切成互不相通的「矽幕」兩邊——人類不是走向一個全球帝國，就是分裂成幾個由演算法治理的陣營，連真相都各說各話。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "🗞️",
+      "title": "TIME 摘要",
+      "items": [
+        {
+          "text": "古巴總統放話「絕不投降」，美國駐哈瓦那大使館發布新警告，勸美國人考慮離開古巴",
+          "link": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/"
+        },
+        {
+          "text": "為什麼 2027 年是歐洲的關鍵選舉年——多國大選接連登場，版圖可能重洗",
+          "link": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/"
+        },
+        {
+          "text": "美國 Medicaid 新的工作要求 1 月 1 日上路，數百萬人的醫療保障受影響",
+          "link": "https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/"
+        },
+        {
+          "text": "中國寵物經濟為什麼越長越大——狗的婚禮、AI 伴侶，陪伴成了生意",
+          "link": "https://time.com/article/2026/12/31/china-pet-economy-dogs-cats-ai-companions/"
+        },
+        {
+          "text": "中國把微短劇捧紅了，現在又想管住它——AI 催生的爆發與成癮疑慮",
+          "link": "https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/"
+        },
+        {
+          "text": "為什麼 Dario Amodei 是 TIME 2026 年度風雲人物——總編輯親自說明選擇理由",
+          "link": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+        }
+      ]
+    },
+    {
+      "id": "scorecard",
+      "icon": "🎯",
+      "title": "推理戰績",
+      "items": [
+        {
+          "text": "12/30 ❌ 打破：早上「開低震盪偏空」區間38,350–38,900，實際開低探38,373照劇本，尾盤卻被台積電與內資作帳拉到39,076（+301）衝出上緣。開盤方向對、收盤方向錯，低估封關作帳拉權值股的力道。",
+          "link": null
+        },
+        {
+          "text": "12/29 ➖ 方向對區間外：早上「開高偏多」區間38,250–38,700，實際收38,774（+904）衝出區間上緣。方向對，但低估薄量下軋空與中小型股接棒的力道。",
+          "link": null
+        },
+        {
+          "text": "12/28 ✅ 命中（打折）：早上「開低震盪偏空」區間37,650–38,100，實際收37,870（-170）落在區間內。但盤中高低震盪1,012點、上下都戳破區間，年底薄量放大波動這件事低估了。",
+          "link": null
+        },
+        {
+          "text": "12/24 ✅ 命中：早上「開高反彈、震盪偏多」區間 37,850–38,350，實際收 38,040（+769）。但量縮至 5,732 億、櫃買只漲 0.10%，廣度很淺，命中要打折看。",
+          "link": null
+        },
+        {
+          "text": "12/23 ❌ 打破：早上「開低偏空震盪」區間 38,350–38,900，實際收 37,271（-1,396）。方向對但跌勢嚴重低估，錯在沒料到利空疊加假期薄量時支撐一破就沒買盤接。",
+          "link": null
+        },
+        {
+          "text": "12/22 ❌ 打破：早上「高檔震盪略偏多」區間 39,500–40,000，實際收 38,667（-853）。錯在低估假期前買盤蒸發與獲利了結，空單沒退是警訊卻被偏多判斷蓋過。",
+          "link": null
+        },
+        {
+          "text": "12/21 ✅ 命中：早上「開高偏多、高檔震盪」區間 38,970–39,770，實際收 39,521（+1,083），收在區間內、站回月線。",
+          "link": null
+        },
+        {
+          "text": "玩法：每天早上球球給判斷與區間，收盤對答案記一筆。看的不是單日運氣，是推理系統的性格——哪種盤最容易錯。Sun 的倉位是 ETF 定期定額，分析純屬闖關娛樂。",
+          "link": null
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "icon": "🌙",
+      "title": "每日小故事",
+      "items": [
+        {
+          "text": "📖 每日小故事 Daily Story — The First Song of the Year 今年的第一首歌",
+          "link": null
+        },
+        {
+          "text": "On the first morning of the new year, Mr. Chen woke up before his wife. The house was quiet. Outside, the street was empty, and the light was the pale grey that comes before the sun makes up its mind.",
+          "link": null
+        },
+        {
+          "text": "He made tea and sat by the window with his earphones in his hand. For many years, he had a small rule: the first song of the year matters. Not because it brings luck. He did not believe in luck very much. But a first song is like a first step. It tells your feet which way the day is going.",
+          "link": null
+        },
+        {
+          "text": "The trouble was choosing. His phone held more than a thousand songs he loved. Old songs, new songs, songs by singers who had vanished, songs he had found by accident at two in the morning. Every one of them wanted to be first.",
+          "link": null
+        },
+        {
+          "text": "He scrolled and scrolled. A rock song, strong and loud. No, too early for drums. A sad song, beautiful and slow. No, not on the first morning. A song his daughter used to hum when she was small. He smiled, but he kept scrolling.",
+          "link": null
+        },
+        {
+          "text": "His wife came into the kitchen, still half asleep. \"You are choosing again,\" she said. \"Every year you choose for an hour.\" \"This year I will be fast,\" he said. She poured her tea. \"You said that last year.\"",
+          "link": null
+        },
+        {
+          "text": "Then he remembered something. Last spring, in a small shop, an old woman had been singing while she folded paper bags. She was not singing for anyone. She was just singing, the way people breathe. He had stood there with his change in his hand, listening, and for a moment the whole shop had felt warm.",
+          "link": null
+        },
+        {
+          "text": "He could not remember the words. He could not even remember the tune, exactly. But he remembered the feeling: a song does not need an audience to be complete. It only needs one person who means it.",
+          "link": null
+        },
+        {
+          "text": "So Mr. Chen put his phone down. He took off the earphones. And in the quiet kitchen, in his old, rough voice, he sang the first song of the year himself. It was a song from his youth, half remembered, with two wrong notes and one line he had to invent.",
+          "link": null
+        },
+        {
+          "text": "His wife did not laugh. She listened, holding her tea with both hands. When he finished, she said, \"Again. The wrong part too.\" So he sang it again, wrong notes and all, and this time she joined in on the last line, softly, the way she used to when they were young.",
+          "link": null
+        },
+        {
+          "text": "He thought about all the singers he had followed over the years. Some were famous, some sang to almost nobody, and some had disappeared without a word, taking hundreds of songs with them. He had learned to save what he loved, because the internet forgets faster than people do. But this morning's song could not be saved or downloaded. It existed only in the kitchen, and that was exactly why it felt safe.",
+          "link": null
+        },
+        {
+          "text": "\"Next year,\" his wife said, \"you will choose for an hour again.\" \"Maybe,\" he said. \"But now I know the trick. If I cannot choose, I can sing.\" She laughed. \"Then the neighbours will know it is New Year.\"",
+          "link": null
+        },
+        {
+          "text": "Later, he would listen to his thousand songs. There would be new singers to discover, and old favourites to return to, and perhaps one song this year that would stay with him for a thousand plays. He was looking forward to all of it.",
+          "link": null
+        },
+        {
+          "text": "But the first song was already done, and it had not come from a phone or a stage or a faraway singer. It had come from his own kitchen. Mr. Chen wrote one line in his new calendar: \"January 1. Sang first. Wife joined. Good start.\"",
+          "link": null
+        },
+        {
+          "text": "【中文翻譯】",
+          "link": null
+        },
+        {
+          "text": "新年的第一個早上，陳先生比太太早醒。屋子很安靜。外面街道空空的，天光是太陽還沒拿定主意之前的那種淡灰色。",
+          "link": null
+        },
+        {
+          "text": "他泡了茶，拿著耳機坐在窗邊。很多年來，他有一條小規矩：一年裡的第一首歌很重要。不是因為它帶來好運。他不太相信好運。但第一首歌像第一步，它告訴你的腳，今天要往哪個方向走。",
+          "link": null
+        },
+        {
+          "text": "麻煩在於選。他的手機裡有一千多首他愛的歌。老歌、新歌、已經消失的歌手唱的歌、凌晨兩點意外找到的歌。每一首都想當第一首。",
+          "link": null
+        },
+        {
+          "text": "他滑啊滑。一首搖滾，強勁大聲。不行，鼓還太早。一首悲歌，美麗緩慢。不行，不要在第一個早上。一首女兒小時候常哼的歌。他笑了，但繼續滑。",
+          "link": null
+        },
+        {
+          "text": "他太太走進廚房，還半睡半醒。「你又在選了，」她說，「每年你都要選一個小時。」「今年我會很快，」他說。她倒了茶。「去年你也這樣說。」",
+          "link": null
+        },
+        {
+          "text": "然後他想起一件事。去年春天，在一間小店裡，一位老太太一邊摺紙袋一邊唱歌。她不是唱給誰聽，她只是唱著，像人呼吸一樣。他站在那裡，手裡拿著找的零錢，聽著，有那麼一刻，整間店都暖了起來。",
+          "link": null
+        },
+        {
+          "text": "他記不得歌詞，甚至記不得旋律到底是什麼。但他記得那個感覺：一首歌不需要聽眾才完整，它只需要一個真心唱的人。",
+          "link": null
+        },
+        {
+          "text": "於是陳先生放下手機，摘下耳機。在安靜的廚房裡，用他那把老而粗糙的嗓子，他自己唱了今年的第一首歌。那是年輕時的歌，記得一半，有兩個錯音，還有一句是他自己編的。",
+          "link": null
+        },
+        {
+          "text": "他太太沒有笑。她雙手捧著茶，聽著。他唱完，她說：「再一次。錯的地方也要。」於是他又唱了一遍，錯音全在，這一次她輕輕跟上了最後一句，像年輕時那樣。",
+          "link": null
+        },
+        {
+          "text": "他想起這些年追過的歌手。有些很有名，有些幾乎沒人聽，有些無聲無息消失，帶走幾百首歌。他學會了把愛的存下來，因為網路比人忘得更快。但今天早上這首歌不能存、不能下載，它只存在廚房裡，而正因如此，它讓人安心。",
+          "link": null
+        },
+        {
+          "text": "「明年，」他太太說，「你又要選一個小時了。」「也許吧，」他說，「但我現在知道訣竅了。選不出來，就自己唱。」她笑了。「那鄰居就知道過年了。」",
+          "link": null
+        },
+        {
+          "text": "晚一點，他會去聽他那一千首歌。會有新歌手等著發現，有老愛歌等著重聽，也許今年還會有一首歌陪他聽上一千遍。這些他都很期待。",
+          "link": null
+        },
+        {
+          "text": "但第一首歌已經唱完了，它不是來自手機、舞台或遠方的歌手，它來自他自己的廚房。陳先生在新日曆上寫了一行：「1 月 1 日。自己先唱。太太跟上。好的開始。」",
+          "link": null
+        },
+        {
+          "text": "💡 重點單字：earphones 耳機／audience 聽眾／rough 粗糙的／favourite 最愛的／discover 發現",
+          "link": null
+        },
+        {
+          "text": "🤔 想一想：如果今年的第一首歌由你自己選，你會選哪一首？為什麼是它？",
+          "link": null
+        }
+      ]
+    }
+  ]
+}
